@@ -1,6 +1,6 @@
 // Data + on-device state.
-// Flow: show cached copy instantly → fetch WordPress in background →
-// re-render if anything changed. Falls back to bundled demo data.
+// Flow: show cached copy instantly → fetch the live content API in background →
+// re-render if anything changed. Falls back to bundled official content.
 import { CONFIG } from './config.js';
 
 const K = (k) => CONFIG.STORAGE_PREFIX + k;
@@ -9,7 +9,7 @@ const write = (k, v) => { try { localStorage.setItem(K(k), JSON.stringify(v)); }
 
 export const store = {
   data: null,
-  source: 'none',          // 'live' | 'cache' | 'demo'
+  source: 'none',          // 'live' | 'cache' | 'bundled'
   saved: read('saved', []),         // session ids
   bookmarks: read('bookmarks', []), // abstract ids
   seenNotices: read('seen_notices', []),
@@ -31,15 +31,15 @@ async function fetchJSON(url) {
   const r = await fetch(url, { cache: 'no-store' });
   if (!r.ok) throw new Error(r.status);
   const j = await r.json();
-  if (!j || !j.event) throw new Error('bad payload');
+  if (!j?.event || j.isDemo) throw new Error('bad payload');
   return j;
 }
 
 export async function loadData() {
-  const cached = read('bundle', null);
-  if (cached) { store.data = normalise(cached); store.source = 'cache'; }
+  const cached = read('official_bundle', null);
+  if (cached?.event && !cached.isDemo) { store.data = normalise(cached); store.source = 'cache'; }
   else {
-    try { store.data = normalise(await fetchJSON(CONFIG.FALLBACK_URL)); store.source = 'demo'; }
+    try { store.data = normalise(await fetchJSON(CONFIG.FALLBACK_URL)); store.source = 'bundled'; }
     catch { store.data = normalise({}); }
   }
   refresh(); // don't await – UI renders immediately
@@ -49,8 +49,8 @@ export async function refresh(manual = false) {
   if (!CONFIG.API_URL) return false;
   try {
     const live = await fetchJSON(CONFIG.API_URL);
-    const changed = JSON.stringify(live) !== JSON.stringify(read('bundle', null));
-    write('bundle', live);
+    const changed = JSON.stringify(live) !== JSON.stringify(read('official_bundle', null));
+    write('official_bundle', live);
     store.source = 'live';
     if (changed || manual) { store.data = normalise(live); emit(); }
     return true;

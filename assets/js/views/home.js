@@ -1,7 +1,8 @@
 import { icon } from '../icons.js';
 import { esc, fmt, sectionTitle } from '../utils.js';
 import { store } from '../store.js';
-import { sessionCard, personTile, demoNotice } from '../components.js';
+import { isInstalled } from '../pwa.js';
+import { sessionCard, personTile } from '../components.js';
 
 function countdown(start) {
   const [y, m, d] = start.split('-').map(Number);
@@ -13,9 +14,11 @@ function countdown(start) {
 }
 
 function upNext(sessions) {
-  const now = new Date();
-  const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
-  const next = sessions.filter((s) => s.date + s.end >= stamp);
+  const stamp = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Asia/Karachi', year: 'numeric', month: '2-digit',
+    day: '2-digit', hour: '2-digit', minute: '2-digit',
+  }).format(new Date()).replace(' ', '');
+  const next = sessions.filter((s) => s.date + (s.end || s.start) >= stamp);
   return (next.length ? next : sessions).slice(0, 3);
 }
 
@@ -40,6 +43,7 @@ export function home() {
         <div class="hero-actions">
           ${ev.registerUrl ? `<a class="btn light" href="${esc(ev.registerUrl)}" target="_blank" rel="noopener">${icon('ticket')} Register now</a>` : ''}
           <a class="btn glass" href="#/programme">${icon('calendar')} View programme</a>
+          ${isInstalled() ? '' : `<a class="btn glass" href="#/install">${icon('install')} Install app</a>`}
         </div>
         ${cd ? `<span class="countdown">${icon('clock')} ${cd}</span>` : ''}
       </div>
@@ -64,13 +68,12 @@ export function home() {
           <div class="tile-grid">${intl.slice(0, 6).map(personTile).join('')}</div>
           <div class="highlight-card">
             <span class="topic">${icon('sparkle')} 2026 highlights</span>
-            <h3>Where precision meets innovation</h3>
+            <h3>Conference highlights</h3>
             <p>${esc(ev.highlights || '')}</p>
-            ${ev.abstractUrl ? `<a class="btn outline" href="${esc(ev.abstractUrl)}" target="_blank" rel="noopener">${icon('file')} Submit abstract / e-poster</a>` : ''}
+            ${ev.abstractUrl && !ev.abstractStatus ? `<a class="btn outline" href="${esc(ev.abstractUrl)}" target="_blank" rel="noopener">${icon('file')} Submit abstract / e-poster</a>` : ''}
           </div>
         </div>
       </div>
-      ${demoNotice(d, 'Programme, session times, exhibitors and abstracts are sample data until the official content is added in WordPress.')}
     </div>`,
   };
 }

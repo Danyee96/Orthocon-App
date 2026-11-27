@@ -2,6 +2,7 @@
 import { toast } from './utils.js';
 
 let deferred = null;
+let installed = false;
 const subs = new Set();
 export const onInstallChange = (fn) => subs.add(fn);
 const notify = () => subs.forEach((fn) => fn());
@@ -9,16 +10,25 @@ const notify = () => subs.forEach((fn) => fn());
 export const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
 export const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 export const canPrompt = () => !!deferred;
+export const isInstalled = () => installed || isStandalone();
 
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; notify(); });
-window.addEventListener('appinstalled', () => { deferred = null; notify(); toast('ORTHOCON installed on your device'); });
+window.addEventListener('appinstalled', () => { installed = true; deferred = null; notify(); toast('ORTHOCON installed on your device'); });
 
 export async function promptInstall() {
-  if (!deferred) return false;
-  deferred.prompt();
-  const { outcome } = await deferred.userChoice;
-  deferred = null; notify();
-  return outcome === 'accepted';
+  const event = deferred;
+  if (!event) return false;
+  deferred = null;
+  try {
+    await event.prompt();
+    const { outcome } = await event.userChoice;
+    if (outcome === 'accepted') installed = true;
+    return installed;
+  } catch {
+    return false;
+  } finally {
+    notify();
+  }
 }
 
 export function registerSW() {

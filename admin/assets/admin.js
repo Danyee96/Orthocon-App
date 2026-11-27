@@ -42,7 +42,7 @@
         { k: 'title', label: 'Session title', required: true },
         { k: 'date', label: 'Date', type: 'date', required: true, third: true },
         { k: 'start', label: 'Start', type: 'time', required: true, third: true },
-        { k: 'end', label: 'End', type: 'time', required: true, third: true },
+        { k: 'end', label: 'End', type: 'time', help: 'Leave blank if the published programme gives only a start time.', third: true },
         { k: 'hall', label: 'Hall / room', half: true, suggest: 'sessions.hall' },
         { k: 'type', label: 'Session type', half: true, suggest: 'sessions.type', help: 'e.g. Plenary, Workshop, Free papers' },
         { k: 'track', label: 'Track (used for filters)', suggest: 'sessions.track' },
@@ -179,7 +179,7 @@
     el.className = 'status ' + kind; el.textContent = text;
     clearTimeout(stTimer); if (kind === 'ok') stTimer = setTimeout(() => { el.className = 'status'; el.textContent = lastSaved(); }, 3500);
   }
-  const lastSaved = () => (S.content?.updated && S.savedOnServer ? 'Last saved ' + new Date(S.content.updated).toLocaleString() : 'Not saved yet. Showing sample data');
+  const lastSaved = () => (S.content?.updated && S.savedOnServer ? 'Last saved ' + new Date(S.content.updated).toLocaleString() : 'Showing bundled conference content');
 
   async function upload(file) {
     const fd = new FormData(); fd.append('file', file);
@@ -226,7 +226,6 @@
     else if (sec.key === 'import') return renderImport(body);
     else if (sec.key === 'backups') return renderBackups(body);
     else if (sec.key === 'account') return renderAccount(body);
-    bindDashboard(body);
   }
 
   /* ───────── Dashboard ───────── */
@@ -234,8 +233,7 @@
     const c = S.content;
     const cards = SECTIONS.filter((s) => s.path && s.key !== 'floorPlans').map((s) => `<a class="stat" href="#${s.key}"><span>${s.icon}</span><b>${list(s).length}</b><small>${s.label}</small></a>`).join('');
     return `
-      ${c.isDemo ? `<div class="banner warn"><div><b>Sample-data notices are ON.</b> The app shows “sample data” notes on programme, abstracts and exhibitors. Turn this off once real content is in.</div><button class="btn" id="demo-off">Turn off notices</button></div>` : ''}
-      ${!S.savedOnServer ? `<div class="banner"><div><b>Welcome!</b> The dashboard has been pre-filled with sample content. Edit or replace it, and the first save makes it live.</div></div>` : ''}
+      ${!S.savedOnServer ? `<div class="banner"><div><b>Welcome!</b> The dashboard has been pre-filled with official conference content. Edit or replace it, and the first save makes it live.</div></div>` : ''}
       <div class="stats">${cards}</div>
       <div class="cards2">
         <div class="panel"><h3>Quick actions</h3>
@@ -247,14 +245,8 @@
         <div class="panel"><h3>How updates reach attendees</h3>
           <p>Every save goes live immediately. Open apps pick up changes when they are reopened, brought back to the foreground, or every 10 minutes.</p>
           <p>Attendees keep a copy on their phone, so the app still works offline at the venue.</p>
-          <label class="check"><input type="checkbox" id="demo-toggle" ${c.isDemo ? 'checked' : ''}> Show “sample data” notices in the app</label>
         </div>
       </div>`;
-  }
-  function bindDashboard(body) {
-    const off = async (v) => { S.content.isDemo = v; await save(v ? 'Sample notices turned on' : 'Sample notices turned off'); render(); };
-    $('#demo-off', body)?.addEventListener('click', () => off(false));
-    $('#demo-toggle', body)?.addEventListener('change', (e) => off(e.target.checked));
   }
 
   /* ───────── Field rendering ───────── */
@@ -422,12 +414,6 @@
     abstracts: ['title', 'authors', 'field', 'kind', 'body'],
     exhibitors: ['name', 'category', 'booth', 'website', 'description'],
   };
-  const SAMPLE = {
-    sessions: ['2026-12-17', '09:00', '10:00', 'Opening ceremony', 'Main Hall', 'Plenary', 'General', 'Prof. M. Shoaib; Prof. M. Arif Khan', 'Welcome address'],
-    speakers: ['Prof. Jane Doe', 'Spine Surgery', 'UK', 'International', 'Short biography'],
-    abstracts: ['Outcomes of ...', 'A. Khan, B. Ali', 'Spine', 'Oral', 'Abstract text'],
-    exhibitors: ['Company name', 'Implants', 'Stall 12', 'https://example.com', 'About the company'],
-  };
 
   function parseCSV(text) {
     const rows = []; let row = [], cell = '', q = false;
@@ -462,7 +448,7 @@
     let parsed = null;
     $('#tpl').onclick = () => {
       const t = $('#imp-type').value;
-      const csv = [TEMPLATES[t], SAMPLE[t]].map((r) => r.map((c) => `"${String(c).replace(/"/g, '""')}"`).join(',')).join('\r\n');
+      const csv = [TEMPLATES[t]].map((r) => r.map((c) => `"${String(c).replace(/"/g, '""')}"`).join(',')).join('\r\n');
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv' })); a.download = `orthocon-${t}-template.csv`; a.click();
     };
     const preview = () => {

@@ -17,7 +17,7 @@ export function sessionCard(s, { showDate = false } = {}) {
     <a class="session-time" href="#/session/${esc(s.id)}">${showDate ? `<em>${esc(fmt.short(s.date))}</em>` : ''}<b>${esc(s.start)}</b><span>${esc(s.end)}</span></a>
     <a class="session-body" href="#/session/${esc(s.id)}">
       <h3>${esc(s.title)}</h3>
-      <p>${icon('pin')} ${esc(s.hall || 'TBA')}</p>
+      ${s.hall ? `<p>${icon('pin')} ${esc(s.hall)}</p>` : ''}
       ${names.length ? `<p class="session-speakers">${icon('user')} ${esc(names.join(', '))}</p>` : ''}
       <span class="tag ${tone(s.track)}">${esc(s.type || s.track || 'Session')}</span>
     </a>
@@ -49,8 +49,4 @@ export function linkRow(ic, title, sub, href, ext = false) {
 
 export function searchBox(id, placeholder, value = '') {
   return `<label class="searchbox">${icon('search')}<input id="${id}" type="search" placeholder="${esc(placeholder)}" value="${esc(value)}" autocomplete="off" enterkeyhint="search"></label>`;
-}
-
-export function demoNotice(data, text) {
-  return data?.isDemo ? `<div class="notice">${icon('info')}<span>${esc(text)}</span></div>` : '';
 }

@@ -22,7 +22,7 @@ assets/
   js/views/*.js         One file per group of screens (home, programme, people, research, expo, more)
   js/components.js      Shared cards (session card, speaker row…)
   icons/, fonts/        App icons + self-hosted fonts (offline-safe)
-data/demo.json          Sample content (used until the first save in /admin)
+data/official.json          Official conference content (used until the first save in /admin)
 api/content.php         Public read-only feed the app loads
 admin/                  Admin Dashboard (login, editor, uploads, CSV import, backups)
 storage/                LIVE content, admin login, backups  ← not in Git
@@ -74,7 +74,7 @@ Go to `/admin` and sign in. Everything saves instantly and goes live.
 
 **Programme PDF workflow:** upload the new PDF in *Event settings → Full programme PDF*. For the interactive programme, put the sessions in a sheet using the CSV template and import it (choose *Replace* when a fully new programme arrives).
 
-When the real content is in, turn off **"Show sample data notices"** on the Dashboard.
+The bundled content is sourced from the official conference website and its linked timetable and workshop flyers.
 
 ---
 
@@ -97,5 +97,5 @@ Change colours in the `:root` block at the top of `assets/css/app.css`. To chang
 
 ## 5. How attendees install it
 
-- **Android (Chrome):** open the link → *Install app* prompt, or menu ⋮ → *Install app*. The app's Profile tab also shows an **Install** button.
+- **Android (Chrome):** share the app’s HTTPS address with `#/install` appended, for example `https://YOUR-DOMAIN/app/#/install`. Open it in Chrome, tap **Install app**, then confirm. If Chrome offers installation through its ⋮ menu, choose **Install app** or **Add to Home screen** there.
 - **iPhone (Safari):** Share button → *Add to Home Screen* (the Profile tab shows this hint on iPhone).

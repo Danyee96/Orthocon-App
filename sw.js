@@ -2,12 +2,12 @@
    ▸ Bump VERSION every time you push code changes (CSS/JS/HTML).
      Installed apps then show "A new version is available → Update".
    ▸ Content edits made in /admin do NOT need a version bump. */
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.0.2';
 const SHELL = `orthocon-shell-${VERSION}`;
 const RUNTIME = 'orthocon-runtime';
 
 const ASSETS = [
-  './', './index.html', './manifest.webmanifest', './data/demo.json',
+  './', './index.html', './manifest.webmanifest', './data/official.json',
   './assets/css/app.css',
   './assets/js/app.js', './assets/js/config.js', './assets/js/icons.js', './assets/js/store.js',
   './assets/js/utils.js', './assets/js/components.js', './assets/js/pwa.js',

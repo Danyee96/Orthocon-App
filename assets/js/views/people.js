@@ -51,11 +51,15 @@ export function speakerDetail({ id }) {
 
 export function committee() {
   const list = store.data.speakers.filter((s) => s.category === 'Committee');
+  const groups = store.data.event.committees || [];
   return {
     html: `<div class="page narrow">
       <h1 class="page-title">Organizing committee</h1>
       <p class="lead">The organizing committee welcomes national and international colleagues to ORTHOCON 2026.</p>
-      ${list.map(personRow).join('') || empty('Committee coming soon', 'Committee members will be listed here.', 'users')}
+      ${list.map(personRow).join('')}
+      ${groups.map((group) => `<details class="accordion"><summary>${esc(group.title)}${icon('chevron')}</summary>
+        <ul>${group.people.map((person) => `<li>${esc(person.name)}${person.role === 'Member' ? '' : ` <small>${esc(person.role)}</small>`}</li>`).join('')}</ul>
+      </details>`).join('')}
     </div>`,
   };
 }

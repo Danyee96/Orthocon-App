@@ -12,7 +12,7 @@ define('UPLOADS', ROOT . '/uploads');
 define('CONTENT_FILE', STORAGE . '/content.json');
 define('AUTH_FILE', STORAGE . '/admin.json');
 define('BACKUP_DIR', STORAGE . '/backups');
-define('DEMO_FILE', ROOT . '/data/demo.json');
+define('OFFICIAL_FILE', ROOT . '/data/official.json');
 define('MAX_BACKUPS', 40);
 define('MAX_UPLOAD_MB', 20);
 
@@ -74,9 +74,13 @@ function record_fail(): void {
 function clear_fails(): void { @unlink(throttle_file()); }
 
 function load_content(): array {
-    $src = file_exists(CONTENT_FILE) ? CONTENT_FILE : DEMO_FILE;
-    $j = json_decode((string) @file_get_contents($src), true);
-    return is_array($j) ? $j : ['event' => []];
+    if (is_file(CONTENT_FILE)) {
+        $content = json_decode((string) file_get_contents(CONTENT_FILE), true);
+        if (is_array($content['event'] ?? null) && empty($content['isDemo'])) {
+            return $content;
+        }
+    }
+    return json_decode((string) file_get_contents(OFFICIAL_FILE), true) ?? ['event' => []];
 }
 
 function save_content(array $data): string {

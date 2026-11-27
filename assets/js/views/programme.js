@@ -1,7 +1,7 @@
 import { icon } from '../icons.js';
 import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js';
 import { store, isSaved, speaker } from '../store.js';
-import { sessionCard, personRow, searchBox, demoNotice } from '../components.js';
+import { sessionCard, personRow, searchBox } from '../components.js';
 
 // Filter state survives navigation (back to programme keeps your filters).
 const ui = { day: null, track: 'All', hall: 'All', q: '' };
@@ -31,7 +31,7 @@ export function programme() {
   return {
     html: `<div class="page">
       <div class="page-head">
-        <div><h1 class="page-title">Scientific programme</h1><p class="lead">Browse sessions by day, filter by track and star the talks you want in My Agenda.</p></div>
+        <div><h1 class="page-title">Scientific programme</h1><p class="lead">All times are in Pakistan Standard Time. Star a session to add it to My Agenda.</p></div>
         ${pdf ? `<a class="btn outline" href="${esc(pdf)}" target="_blank" rel="noopener">${icon('download')} Full programme (PDF)</a>` : ''}
       </div>
       <div class="chips" role="tablist">${days.map((x) => `<button class="chip day ${x === ui.day ? 'active' : ''}" data-day="${x}" role="tab" aria-selected="${x === ui.day}"><small>${fmt.dayName(x)}</small><b>${fmt.dayNum(x)}</b></button>`).join('')}</div>
@@ -42,7 +42,6 @@ export function programme() {
       </div>
       <p class="subheader">${esc(fmt.long(ui.day))}</p>
       <div id="prog-list">${list()}</div>
-      ${demoNotice(d, 'These are sample sessions. The official programme will appear here once it is added in WordPress.')}
     </div>`,
     mount(root) {
       const reList = () => ($('#prog-list', root).innerHTML = list());
@@ -60,7 +59,7 @@ export function session({ id }) {
   if (!s) return { html: `<div class="page">${empty('Session not found', 'It may have been removed from the programme.', 'calendar')}</div>` };
   const people = (s.speakers || []).map(speaker).filter(Boolean);
   const on = isSaved(s.id);
-  const sameSlot = d.sessions.filter((x) => x.id !== s.id && x.date === s.date && x.start < s.end && x.end > s.start);
+  const sameSlot = d.sessions.filter((x) => x.id !== s.id && x.date === s.date && s.end && x.end && x.start < s.end && x.end > s.start);
   return {
     title: 'Session',
     html: `<div class="page narrow">
@@ -68,8 +67,8 @@ export function session({ id }) {
         <span class="tag on-dark">${esc(s.type || s.track)}</span>
         <h1>${esc(s.title)}</h1>
         <p>${icon('calendar')} ${esc(fmt.long(s.date))}</p>
-        <p>${icon('clock')} ${esc(s.start)} – ${esc(s.end)}</p>
-        <p>${icon('pin')} ${esc(s.hall || 'TBA')} · ${esc(d.event.venue || '')}</p>
+        <p>${icon('clock')} ${esc(s.start)}${s.end ? ' – ' + esc(s.end) : ''}</p>
+        <p>${icon('pin')} ${esc([s.hall, d.event.venue].filter(Boolean).join(' · '))}</p>
       </section>
       <button class="btn block ${on ? 'outline' : ''}" data-save="${esc(s.id)}" data-rerender>${on ? `${icon('x')} Remove from My Agenda` : `${icon('star')} Add to My Agenda`}</button>
       ${s.description ? `<div class="card"><h3>About this session</h3><p>${esc(s.description)}</p></div>` : ''}

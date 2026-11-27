@@ -9,7 +9,7 @@ import { programme, session } from './views/programme.js';
 import { speakers, speakerDetail, committee } from './views/people.js';
 import { abstracts, abstractDetail } from './views/research.js';
 import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js';
-import { agenda, explore, venue, search, notifications, info, faq, profile } from './views/more.js';
+import { agenda, explore, venue, search, notifications, info, faq, install, profile } from './views/more.js';
 
 /* ───────── Routes ─────────
    path → { view, title, tab (bottom-nav highlight), top (top-level screen) } */
@@ -31,6 +31,7 @@ const ROUTES = [
   ['/faq', faq, 'FAQs', 'explore'],
   ['/agenda', agenda, 'My Agenda', 'agenda', true],
   ['/profile', profile, 'Profile', 'profile', true],
+  ['/install', install, 'Install ORTHOCON', 'profile'],
   ['/search', search, 'Search', ''],
   ['/notifications', notifications, 'Announcements', ''],
 ].map(([path, view, title, tab, top]) => ({ path, view, title, tab, top: !!top, re: new RegExp('^' + path.replace(/:(\w+)/g, '(?<$1>[^/]+)') + '/?$') }));
@@ -171,7 +172,9 @@ document.addEventListener('click', (e) => {
   render();
   document.body.classList.add('ready');
   onChange(() => { window.__rerender(); });
-  onInstallChange(() => { if (location.hash.startsWith('#/profile')) window.__rerender(); });
+  onInstallChange(() => {
+    if (['/profile', '/install'].includes(match(parseHash().path).route.path)) window.__rerender();
+  });
   setInterval(() => refresh(), CONFIG.REFRESH_MINUTES * 60000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(); });
   registerSW();

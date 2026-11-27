@@ -1,13 +1,14 @@
 import { icon } from '../icons.js';
 import { esc, empty, $, debounce } from '../utils.js';
 import { store } from '../store.js';
-import { exhibitorRow, searchBox, demoNotice } from '../components.js';
+import { exhibitorRow, searchBox } from '../components.js';
 
 const ui = { q: '' };
 
 function results() {
   const q = ui.q.toLowerCase().trim();
   const list = store.data.exhibitors.filter((x) => !q || `${x.name} ${x.category} ${x.booth}`.toLowerCase().includes(q));
+  if (!store.data.exhibitors.length) return empty('Exhibitor list unavailable', 'The conference site has not published an exhibitor list.', 'store');
   return list.length ? `<div class="card-grid">${list.map(exhibitorRow).join('')}</div>` : empty('No exhibitors found', 'Try another search.', 'store');
 }
 
@@ -18,7 +19,6 @@ export function exhibitors() {
       <p class="lead">Explore the exhibition and discover solutions from the orthopaedic industry.</p>
       <div class="filters">${searchBox('ex-q', 'Search exhibitors…', ui.q)}</div>
       <div id="ex-list">${results()}</div>
-      ${demoNotice(store.data, 'Exhibitor names and booths shown here are placeholders.')}
     </div>`,
     mount(root) { $('#ex-q', root).oninput = debounce((e) => { ui.q = e.target.value; $('#ex-list', root).innerHTML = results(); }); },
   };
@@ -56,6 +56,6 @@ export function sponsors() {
         const ss = list.filter((s) => s.tier === t);
         return ss.length ? `<div class="card"><h3>${esc(t)} partners</h3><div class="logo-grid">${ss.map((s) => `<a class="logo-cell" ${s.website ? `href="${esc(s.website)}" target="_blank" rel="noopener"` : ''}>${s.logo ? `<img src="${esc(s.logo)}" alt="${esc(s.name)}" loading="lazy">` : `<b>${esc(s.name)}</b>`}</a>`).join('')}</div></div>` : '';
       }).join('')
-    : `<div class="highlight-card center">${icon('award', 'big')}<h3>Our partners make it possible</h3><p>Sponsor logos will appear here once the official partners are confirmed.</p></div>`;
+    : `<div class="highlight-card center">${icon('award', 'big')}<h3>Sponsor list unavailable</h3><p>The conference site has not published a sponsor list.</p></div>`;
   return { html: `<div class="page narrow"><h1 class="page-title">Sponsors & partners</h1><p class="lead">The organisations supporting ORTHOCON 2026.</p>${body}</div>` };
 }

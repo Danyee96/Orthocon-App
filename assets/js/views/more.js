@@ -2,7 +2,7 @@ import { icon } from '../icons.js';
 import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js';
 import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js';
 import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js';
-import { isStandalone, isIOS, canPrompt, promptInstall } from '../pwa.js';
+import { isInstalled, isIOS, canPrompt, promptInstall } from '../pwa.js';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };
@@ -15,7 +15,7 @@ export function agenda() {
   // Group by day
   const byDay = {};
   shown.forEach((s) => (byDay[s.date] ||= []).push(s));
-  const clash = (s) => mine.some((x) => x.id !== s.id && x.date === s.date && x.start < s.end && x.end > s.start);
+  const clash = (s) => mine.some((x) => x.id !== s.id && x.date === s.date && s.end && x.end && x.start < s.end && x.end > s.start);
   return {
     html: `<div class="page narrow">
       <h1 class="page-title">My Agenda</h1>
@@ -60,13 +60,7 @@ export function venue() {
       ${sectionTitle('Floor plans')}
       ${plans.length
         ? plans.map((p) => `<figure class="card plan"><figcaption>${esc(p.name)}</figcaption><a href="${esc(p.image)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.name)} floor plan" loading="lazy"></a></figure>`).join('')
-        : `<div class="card floor">
-            <p class="subheader">Illustrative layout</p>
-            <div class="floor-map"><div class="room">Ballroom A</div><div class="room main">MAIN<br>HALL</div><div class="room">Ballroom B</div></div>
-            <div class="mini-map"><div class="room green">Exhibition area</div><div class="room">Registration & help</div><div class="room">Entrance</div><div class="room green">Networking lounge</div></div>
-            <p class="muted center">↑ Main entrance</p>
-          </div>
-          <div class="notice">${icon('info')}<span>This is a conceptual layout. Official floor plans will appear here once uploaded in WordPress.</span></div>`}
+        : empty('Floor plans unavailable', 'The conference site has not published a floor plan.', 'pin')}
     </div>`,
   };
 }
@@ -116,6 +110,8 @@ export function notifications() {
 /* ───────── Conference info ───────── */
 export function info() {
   const ev = store.data.event, sec = ev.secretariat || {};
+  const registration = ev.registration;
+  const external = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
   return {
     html: `<div class="page narrow">
       <section class="detail-hero">
@@ -126,6 +122,20 @@ export function info() {
       </section>
       ${sectionTitle('Theme')}<div class="card"><p><b>${esc(ev.theme || '')}</b></p></div>
       ${ev.highlights ? sectionTitle('Conference focus') + `<div class="card"><p>${esc(ev.highlights)}</p></div>` : ''}
+      ${registration ? `${sectionTitle('Registration')}
+      <div class="card">
+        <dl>${(registration.fees || []).map((fee) => `<dt><b>${esc(fee.category)}</b></dt><dd>${esc(fee.amount)}</dd>`).join('')}</dl>
+        <p>${esc(registration.package)}</p>
+        <p>${esc(registration.breakfast)}</p>
+        ${ev.registerUrl ? `<p>${external(ev.registerUrl, 'Official registration form and payment instructions')}</p>` : ''}
+      </div>` : ''}
+      ${ev.workshops?.length ? `<div id="workshops">${sectionTitle('Pre-conference workshops')}
+        ${ev.workshops.map((w) => `<article class="card"><h3>${esc(w.title)}</h3><p>${esc(w.description)}</p><p>${external(w.url, 'Official workshop flyer')}</p></article>`).join('')}
+      </div>` : ''}
+      ${ev.organisations?.length ? `${sectionTitle('About the organisers')}
+        ${ev.organisations.map((o) => `<article class="card"><h3>${esc(o.name)}</h3><p>${esc(o.description)}</p></article>`).join('')}` : ''}
+      ${ev.links?.length ? `${sectionTitle('Official conference resources')}
+        <ul class="card">${ev.links.map((link) => `<li>${external(link.url, link.title)}</li>`).join('')}</ul>` : ''}
       ${sectionTitle('Conference secretariat')}
       <div class="card contact">
         ${sec.address ? `<p>${icon('pin')} ${esc(sec.address)}</p>` : ''}
@@ -147,14 +157,33 @@ export function faq() {
 
 /* ───────── Profile / app ───────── */
 function installCard() {
-  if (isStandalone()) return `<div class="card ok">${icon('install')}<div><b>App installed</b><p>You're using ORTHOCON as an installed app.</p></div></div>`;
+  if (isInstalled()) return `<div class="card ok">${icon('install')}<div><b>App installed</b><p>Open ORTHOCON from your device’s app launcher.</p></div></div>`;
   if (canPrompt()) return `<div class="card install">${icon('install')}<div><b>Install the ORTHOCON app</b><p>Add it to your home screen for one-tap, full-screen access, including offline.</p><button class="btn" data-install>${icon('download')} Install app</button></div></div>`;
   if (isIOS()) return `<div class="card install">${icon('install')}<div><b>Add to your iPhone home screen</b><p>Tap the <b>Share</b> button ${icon('share')} in Safari, then choose <b>Add to Home Screen</b>.</p></div></div>`;
-  return `<div class="card install">${icon('install')}<div><b>Install the app</b><p>Open this page on your phone and use your browser menu → <b>Install app</b> / <b>Add to Home screen</b>.</p></div></div>`;
+  return `<div class="card install">${icon('install')}<div><b>Install from your browser</b><p>On Android, open this link in Chrome. In the ⋮ menu, choose <b>Install app</b> or <b>Add to Home screen</b> and confirm.</p></div></div>`;
+}
+
+function bindInstall(root) {
+  const button = root.querySelector('[data-install]');
+  button?.addEventListener('click', () => {
+    button.disabled = true;
+    void promptInstall();
+  });
+}
+
+export function install() {
+  return {
+    html: `<div class="page narrow">
+      <h1 class="page-title">Install ORTHOCON 2026</h1>
+      ${installCard()}
+      <a class="btn outline mt" href="#/">Open conference app</a>
+    </div>`,
+    mount: bindInstall,
+  };
 }
 
 export function profile() {
-  const src = { live: 'Live content', cache: 'Saved copy on this device', demo: 'Sample data' }[store.source] || '—';
+  const src = { live: 'Live content', cache: 'Saved copy on this device', bundled: 'Bundled conference content' }[store.source] || '—';
   return {
     html: `<div class="page narrow">
       <div class="profile-head"><span class="avatar xl">${icon('user')}</span><div><h1 class="page-title">My ORTHOCON</h1><p class="lead">Your agenda and app settings</p></div></div>
@@ -171,7 +200,7 @@ export function profile() {
       <p class="muted center small">ORTHOCON 2026 · ${esc(store.data.event.edition || '')}</p>
     </div>`,
     mount(root) {
-      root.querySelector('[data-install]')?.addEventListener('click', async () => { await promptInstall(); window.__rerender(); });
+      bindInstall(root);
       root.querySelector('[data-refresh]').onclick = async () => { toast('Checking for updates…'); const ok = await refresh(true); toast(ok ? 'Conference data is up to date' : 'Offline. Showing the saved copy'); window.__rerender(); };
       root.querySelector('[data-clear]').onclick = async () => {
         if (await confirmSheet({ title: 'Clear My Agenda?', text: 'This removes all saved sessions from this device.', ok: 'Clear agenda', danger: true })) { clearSaved(); toast('My Agenda cleared'); window.__rerender(); }
