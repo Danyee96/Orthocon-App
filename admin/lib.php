@@ -1,0 +1,110 @@
+<?php
+/**
+ * ORTHOCON Admin · shared helpers
+ * Content lives in /storage/content.json (ignored by Git, so deploys never overwrite it).
+ */
+declare(strict_types=1);
+require_once __DIR__ . '/config.php';
+
+define('ROOT', dirname(__DIR__));
+define('STORAGE', ROOT . '/storage');
+define('UPLOADS', ROOT . '/uploads');
+define('CONTENT_FILE', STORAGE . '/content.json');
+define('AUTH_FILE', STORAGE . '/admin.json');
+define('BACKUP_DIR', STORAGE . '/backups');
+define('DEMO_FILE', ROOT . '/data/demo.json');
+define('MAX_BACKUPS', 40);
+define('MAX_UPLOAD_MB', 20);
+
+function ensure_dirs(): void {
+    foreach ([STORAGE, BACKUP_DIR, UPLOADS] as $d) {
+        if (!is_dir($d)) @mkdir($d, 0755, true);
+    }
+    // Safety nets in case the committed .htaccess files are missing.
+    if (!file_exists(STORAGE . '/.htaccess')) @file_put_contents(STORAGE . '/.htaccess', "Require all denied\nDeny from all\n");
+    if (!file_exists(UPLOADS . '/.htaccess')) @file_put_contents(UPLOADS . '/.htaccess', "<FilesMatch \"\\.(php|phtml|phar|pl|py|cgi|sh)$\">\n  Require all denied\n</FilesMatch>\nOptions -Indexes -ExecCGI\n");
+}
+
+function start_session(): void {
+    if (session_status() === PHP_SESSION_ACTIVE) return;
+    $secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+    session_name('orthocon_admin');
+    session_set_cookie_params(['lifetime' => 0, 'path' => '/', 'secure' => $secure, 'httponly' => true, 'samesite' => 'Strict']);
+    session_start();
+    if (empty($_SESSION['csrf'])) $_SESSION['csrf'] = bin2hex(random_bytes(24));
+}
+
+function csrf(): string { return $_SESSION['csrf'] ?? ''; }
+
+function auth_data(): ?array {
+    if (!file_exists(AUTH_FILE)) return null;
+    $j = json_decode((string) file_get_contents(AUTH_FILE), true);
+    return is_array($j) ? $j : null;
+}
+
+function is_setup(): bool { return auth_data() !== null; }
+
+function is_logged_in(): bool {
+    return !empty($_SESSION['admin']) && ($_SESSION['admin_until'] ?? 0) > time();
+}
+
+function touch_session(): void { $_SESSION['admin_until'] = time() + 60 * 60 * 8; } // 8h idle timeout
+
+function set_password(string $username, string $password): void {
+    $data = ['username' => $username, 'hash' => password_hash($password, PASSWORD_DEFAULT), 'updated' => date('c')];
+    file_put_contents(AUTH_FILE, json_encode($data, JSON_PRETTY_PRINT), LOCK_EX);
+    @chmod(AUTH_FILE, 0600);
+}
+
+/** Simple brute-force protection: 8 failed attempts per IP → 15 min lock. */
+function throttle_file(): string { return STORAGE . '/throttle-' . md5($_SERVER['REMOTE_ADDR'] ?? 'x') . '.json'; }
+function is_throttled(): bool {
+    $f = throttle_file();
+    if (!file_exists($f)) return false;
+    $t = json_decode((string) file_get_contents($f), true) ?: [];
+    return ($t['count'] ?? 0) >= 8 && ($t['since'] ?? 0) > time() - 900;
+}
+function record_fail(): void {
+    $f = throttle_file();
+    $t = file_exists($f) ? (json_decode((string) file_get_contents($f), true) ?: []) : [];
+    if (($t['since'] ?? 0) < time() - 900) $t = ['count' => 0, 'since' => time()];
+    $t['count']++;
+    file_put_contents($f, json_encode($t));
+}
+function clear_fails(): void { @unlink(throttle_file()); }
+
+function load_content(): array {
+    $src = file_exists(CONTENT_FILE) ? CONTENT_FILE : DEMO_FILE;
+    $j = json_decode((string) @file_get_contents($src), true);
+    return is_array($j) ? $j : ['event' => []];
+}
+
+function save_content(array $data): string {
+    ensure_dirs();
+    if (file_exists(CONTENT_FILE)) {
+        copy(CONTENT_FILE, BACKUP_DIR . '/content-' . date('Ymd-His') . '.json');
+        $files = glob(BACKUP_DIR . '/content-*.json') ?: [];
+        rsort($files);
+        foreach (array_slice($files, MAX_BACKUPS) as $old) @unlink($old);
+    }
+    $data['updated'] = gmdate('c');
+    $json = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    $tmp = CONTENT_FILE . '.tmp';
+    file_put_contents($tmp, $json, LOCK_EX);
+    rename($tmp, CONTENT_FILE); // atomic swap → app never reads a half-written file
+    return $data['updated'];
+}
+
+function json_out($data, int $code = 200): void {
+    http_response_code($code);
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: no-store');
+    echo json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+
+function base_url(): string {
+    // URL path of the app root, e.g. "/" or "/app/"
+    $script = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/admin/index.php');
+    return rtrim(dirname(dirname($script)), '/') . '/';
+}

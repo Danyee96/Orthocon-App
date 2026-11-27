@@ -1,0 +1,5 @@
+# Uploaded images/PDFs only. Block any script execution.
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh|htaccess)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI

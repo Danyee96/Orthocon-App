@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ORTHOCON 2026 · 37th International Pak Orthocon</title>
+  <meta name="description" content="Official companion app for ORTHOCON 2026: programme, speakers, abstracts, venue and your personal agenda. 17–20 December 2026, Serena Hotel Islamabad.">
+  <meta name="theme-color" content="#092a42">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ORTHOCON">
+
+  <!-- Social preview -->
+  <meta property="og:title" content="ORTHOCON 2026">
+  <meta property="og:description" content="37th International Pak Orthocon · 17–20 December 2026 · Serena Hotel, Islamabad">
+  <meta property="og:image" content="assets/icons/icon-512.png">
+
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="is-top is-home">
+  <div class="splash" aria-hidden="true"><img src="assets/icons/icon-192.png" alt=""></div>
+  <div id="app"></div>
+  <div id="toast" aria-live="polite"></div>
+  <div id="sheet"></div>
+  <noscript><p style="padding:24px;font-family:sans-serif">Please enable JavaScript to use the ORTHOCON 2026 app.</p></noscript>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

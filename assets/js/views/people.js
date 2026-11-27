@@ -1,0 +1,61 @@
+import { icon } from '../icons.js';
+import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js';
+import { store } from '../store.js';
+import { sessionCard, personRow, personTile, searchBox } from '../components.js';
+
+const ui = { cat: 'All', q: '' };
+
+function results() {
+  const q = ui.q.toLowerCase().trim();
+  const list = store.data.speakers.filter((s) => (ui.cat === 'All' || s.category === ui.cat) && (!q || `${s.name} ${s.role} ${s.country}`.toLowerCase().includes(q)));
+  return list.length ? `<div class="tile-grid wide">${list.map(personTile).join('')}</div>` : empty('No speakers found', 'Try a different name or filter.', 'users');
+}
+
+export function speakers() {
+  const cats = ['All', ...new Set(store.data.speakers.map((s) => s.category).filter(Boolean))];
+  const label = (c) => (c === 'Committee' ? 'Organizing committee' : c === 'All' ? 'All' : `${c} faculty`);
+  return {
+    html: `<div class="page">
+      <h1 class="page-title">Faculty & speakers</h1>
+      <p class="lead">Meet the international faculty and the conference organizing committee.</p>
+      <div class="filters">${searchBox('sp-q', 'Search a speaker…', ui.q)}</div>
+      <div class="chips">${cats.map((c) => `<button class="chip ${ui.cat === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div>
+      <div id="sp-list">${results()}</div>
+    </div>`,
+    mount(root) {
+      $('#sp-q', root).oninput = debounce((e) => { ui.q = e.target.value; $('#sp-list', root).innerHTML = results(); });
+      root.querySelectorAll('[data-cat]').forEach((b) => (b.onclick = () => { ui.cat = b.dataset.cat; window.__rerender(); }));
+    },
+  };
+}
+
+export function speakerDetail({ id }) {
+  const s = store.data.speakers.find((x) => String(x.id) === id);
+  if (!s) return { html: `<div class="page">${empty('Speaker not found', 'This profile may have been removed.', 'users')}</div>` };
+  const talks = store.data.sessions.filter((x) => (x.speakers || []).map(String).includes(String(s.id)));
+  return {
+    title: 'Speaker',
+    html: `<div class="page narrow">
+      <section class="detail-hero center">
+        ${avatar(s, 'xl')}
+        <h1>${esc(s.name)}</h1>
+        <p class="center-p">${esc([s.role, s.country].filter(Boolean).join(' · '))}</p>
+        <span class="tag on-dark">${esc(s.category === 'Committee' ? 'Organizing committee' : `${s.category || ''} faculty`)}</span>
+      </section>
+      ${s.bio ? `<div class="card"><h3>Biography</h3><p>${esc(s.bio)}</p></div>` : ''}
+      ${sectionTitle('Sessions')}
+      ${talks.map((t) => sessionCard(t, { showDate: true })).join('') || empty('Sessions coming soon', 'This speaker’s schedule will appear once the programme is published.', 'calendar')}
+    </div>`,
+  };
+}
+
+export function committee() {
+  const list = store.data.speakers.filter((s) => s.category === 'Committee');
+  return {
+    html: `<div class="page narrow">
+      <h1 class="page-title">Organizing committee</h1>
+      <p class="lead">The organizing committee welcomes national and international colleagues to ORTHOCON 2026.</p>
+      ${list.map(personRow).join('') || empty('Committee coming soon', 'Committee members will be listed here.', 'users')}
+    </div>`,
+  };
+}

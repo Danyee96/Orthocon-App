@@ -1,0 +1,3 @@
+# Content & admin login live here. Never serve this folder publicly.
+Require all denied
+Deny from all

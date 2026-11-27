@@ -1,0 +1,5 @@
+# Only index.php and api.php are entry points.
+<FilesMatch "^(lib|config)\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

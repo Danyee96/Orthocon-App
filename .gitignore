@@ -1,0 +1,8 @@
+# Live content, admin login and backups (edited on the server via /admin)
+storage/*
+!storage/.htaccess
+# Files uploaded through /admin
+uploads/*
+!uploads/.htaccess
+.DS_Store
+node_modules/

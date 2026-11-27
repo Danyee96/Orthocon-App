@@ -1,0 +1,88 @@
+// Data + on-device state.
+// Flow: show cached copy instantly → fetch WordPress in background →
+// re-render if anything changed. Falls back to bundled demo data.
+import { CONFIG } from './config.js';
+
+const K = (k) => CONFIG.STORAGE_PREFIX + k;
+const read = (k, d) => { try { const v = localStorage.getItem(K(k)); return v ? JSON.parse(v) : d; } catch { return d; } };
+const write = (k, v) => { try { localStorage.setItem(K(k), JSON.stringify(v)); } catch {} };
+
+export const store = {
+  data: null,
+  source: 'none',          // 'live' | 'cache' | 'demo'
+  saved: read('saved', []),         // session ids
+  bookmarks: read('bookmarks', []), // abstract ids
+  seenNotices: read('seen_notices', []),
+  listeners: new Set(),
+};
+
+export function onChange(fn) { store.listeners.add(fn); }
+function emit() { store.listeners.forEach((fn) => fn()); }
+
+function normalise(d) {
+  d.speakers ||= []; d.sessions ||= []; d.abstracts ||= []; d.exhibitors ||= [];
+  d.sponsors ||= []; d.announcements ||= []; d.faqs ||= []; d.event ||= {};
+  d.sessions.sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
+  d._speakerMap = Object.fromEntries(d.speakers.map((s) => [String(s.id), s]));
+  return d;
+}
+
+async function fetchJSON(url) {
+  const r = await fetch(url, { cache: 'no-store' });
+  if (!r.ok) throw new Error(r.status);
+  const j = await r.json();
+  if (!j || !j.event) throw new Error('bad payload');
+  return j;
+}
+
+export async function loadData() {
+  const cached = read('bundle', null);
+  if (cached) { store.data = normalise(cached); store.source = 'cache'; }
+  else {
+    try { store.data = normalise(await fetchJSON(CONFIG.FALLBACK_URL)); store.source = 'demo'; }
+    catch { store.data = normalise({}); }
+  }
+  refresh(); // don't await – UI renders immediately
+}
+
+export async function refresh(manual = false) {
+  if (!CONFIG.API_URL) return false;
+  try {
+    const live = await fetchJSON(CONFIG.API_URL);
+    const changed = JSON.stringify(live) !== JSON.stringify(read('bundle', null));
+    write('bundle', live);
+    store.source = 'live';
+    if (changed || manual) { store.data = normalise(live); emit(); }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function toggleSaved(id) {
+  id = String(id);
+  store.saved = store.saved.includes(id) ? store.saved.filter((x) => x !== id) : [...store.saved, id];
+  write('saved', store.saved);
+  return store.saved.includes(id);
+}
+export function isSaved(id) { return store.saved.includes(String(id)); }
+
+export function toggleBookmark(id) {
+  id = String(id);
+  store.bookmarks = store.bookmarks.includes(id) ? store.bookmarks.filter((x) => x !== id) : [...store.bookmarks, id];
+  write('bookmarks', store.bookmarks);
+  return store.bookmarks.includes(id);
+}
+export function isBookmarked(id) { return store.bookmarks.includes(String(id)); }
+
+export function clearSaved() { store.saved = []; write('saved', []); }
+
+export function unreadCount() {
+  return (store.data?.announcements || []).filter((n) => !store.seenNotices.includes(String(n.id))).length;
+}
+export function markNoticesSeen() {
+  store.seenNotices = (store.data?.announcements || []).map((n) => String(n.id));
+  write('seen_notices', store.seenNotices);
+}
+
+export function speaker(id) { return store.data?._speakerMap[String(id)]; }
