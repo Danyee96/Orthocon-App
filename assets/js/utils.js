@@ -1,4 +1,4 @@
-import { icon } from './icons.js?v1.0.4';
+import { icon } from './icons.js?v1.0.5';
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

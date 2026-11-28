@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.4';
-import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.4';
-import { store, isSaved, speaker } from '../store.js?v1.0.4';
-import { sessionCard, personRow, searchBox } from '../components.js?v1.0.4';
+import { icon } from '../icons.js?v1.0.5';
+import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.5';
+import { store, isSaved, speaker } from '../store.js?v1.0.5';
+import { sessionCard, personRow, searchBox } from '../components.js?v1.0.5';
 
 // Filter state survives navigation (back to programme keeps your filters).
 const ui = { day: null, track: 'All', hall: 'All', q: '' };

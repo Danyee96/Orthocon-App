@@ -1,15 +1,15 @@
 // ORTHOCON 2026 · App entry: layout, router and global interactions.
-import { icon, iconFilled } from './icons.js?v1.0.4';
-import { $, esc, toast } from './utils.js?v1.0.4';
-import { store, loadData, onChange, toggleSaved, toggleBookmark, isSaved, unreadCount, refresh } from './store.js?v1.0.4';
-import { CONFIG } from './config.js?v1.0.4';
-import { registerSW, onInstallChange } from './pwa.js?v1.0.4';
-import { home } from './views/home.js?v1.0.4';
-import { programme, session } from './views/programme.js?v1.0.4';
-import { speakers, speakerDetail, committee } from './views/people.js?v1.0.4';
-import { abstracts, abstractDetail } from './views/research.js?v1.0.4';
-import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js?v1.0.4';
-import { agenda, explore, venue, search, notifications, info, faq, install, profile } from './views/more.js?v1.0.4';
+import { icon, iconFilled } from './icons.js?v1.0.5';
+import { $, esc, toast } from './utils.js?v1.0.5';
+import { store, loadData, onChange, toggleSaved, toggleBookmark, isSaved, unreadCount, refresh } from './store.js?v1.0.5';
+import { CONFIG } from './config.js?v1.0.5';
+import { registerSW, onInstallChange } from './pwa.js?v1.0.5';
+import { home } from './views/home.js?v1.0.5';
+import { programme, session } from './views/programme.js?v1.0.5';
+import { speakers, speakerDetail, committee } from './views/people.js?v1.0.5';
+import { abstracts, abstractDetail } from './views/research.js?v1.0.5';
+import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js?v1.0.5';
+import { agenda, explore, venue, search, notifications, info, faq, install, profile } from './views/more.js?v1.0.5';
 
 /* ───────── Routes ─────────
    path → { view, title, tab (bottom-nav highlight), top (top-level screen) } */
@@ -115,6 +115,7 @@ function render({ keepScroll = false, restore = false } = {}) {
   document.title = route.path === '/' ? 'ORTHOCON 2026 · 37th International Pak Orthocon' : `${title} · ORTHOCON 2026`;
   document.body.classList.toggle('is-top', route.top);
   document.body.classList.toggle('is-home', route.path === '/');
+  document.body.classList.toggle('is-install', route.path === '/install');
   document.querySelectorAll('[data-tab]').forEach((t) => t.classList.toggle('active', t.dataset.tab === route.tab));
   const base = '#' + (path.match(/^\/[^/]*/)?.[0] || '/');
   document.querySelectorAll('[data-nav]').forEach((a) => {

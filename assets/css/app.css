@@ -375,3 +375,34 @@ body:not(.is-top) .mobile-brand { display: none; }
 .install-address { padding: 7px 10px; border-radius: 8px; background: white; overflow-wrap: anywhere; }
 .install-sheet, .install-confirm { display: grid; gap: 8px; width: 100%; max-width: 360px; }
 .install-sheet-handle { justify-self: center; width: 36px; height: 4px; border-radius: 4px; background: #8496a5; }
+
+body.is-install { background: #263c40; }
+.is-install .sidebar, .is-install .topbar, .is-install .tabbar { display: none; }
+.is-install .main { margin: 0; padding: 0; }
+.install-screen {
+  --install-inset: clamp(10px, 3vw, 24px);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 24px;
+  min-height: calc(100vh - 2 * var(--install-inset));
+  min-height: calc(100dvh - 2 * var(--install-inset));
+  margin: var(--install-inset);
+  padding: clamp(18px, 5vw, 44px);
+  background: var(--deep);
+  color: #fff;
+}
+.install-content { align-self: center; width: min(100%, 480px); margin-inline: auto; text-align: center; }
+.install-logo { width: clamp(68px, 18vw, 100px); height: auto; margin: 0 auto 24px; border-radius: 24%; }
+.install-content h1 { margin: 0 0 28px; font: 800 clamp(28px, 7vw, 46px)/1.15 var(--head); }
+.install-options { display: grid; gap: 12px; max-width: 420px; margin-inline: auto; }
+.install-options .install-platform { min-height: 52px; width: 100%; justify-content: center; background: var(--green-d); color: #fff; }
+.install-options a.install-platform { background: #123a52; border-color: #7094a8; }
+.install-options .install-platform[aria-current="step"], .install-options .install-platform[aria-pressed="true"] { border-color: var(--lime); }
+.install-screen .card { color: var(--ink); text-align: start; }
+.install-browser-guide { text-align: start; }
+.install-browser-guide h2, .install-screen .card h2 { margin: 4px 0; font-size: 18px; line-height: 1.3; }
+.install-browser-guide .btn-row .btn { flex-basis: 120px; }
+.install-browser-guide .install-steps { padding-inline-start: 20px; }
+.install-browser-guide .install-steps > li::marker { color: var(--lime); }
+.install-footer { text-align: center; }
+.install-footer a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: underline; text-underline-offset: 4px; }

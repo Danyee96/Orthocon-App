@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.4';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.4';
-import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.4';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.4';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.4';
+import { icon } from '../icons.js?v1.0.5';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.5';
+import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.5';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.5';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.5';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };
@@ -214,18 +214,20 @@ export function install(_params, query) {
   const device = query.get('device');
   const browser = query.get('browser');
   return {
-    html: `<div class="page narrow">
-      <h1 class="page-title">Install ORTHOCON 2026</h1>
-      ${isInstalled() ? `<div class="card ok">${icon('install')}<div><b>App installed</b><p>Open ORTHOCON from your device’s app launcher.</p></div></div>` : `
-        <p class="lead">Which phone are you using?</p>
-        <div class="btn-row">
-          <button class="btn ${device === 'android' ? '' : 'outline'}" type="button" data-android aria-pressed="${device === 'android'}">Install on Android</button>
-          <a class="btn ${device === 'iphone' ? '' : 'outline'}" href="#/install?device=iphone" ${device === 'iphone' ? 'aria-current="step"' : ''}>Install on iPhone</a>
-        </div>
-        ${device === 'android' ? androidInstructions() : ''}
-        ${device === 'iphone' ? `<h2>Which browser are you using?</h2>${iphoneInstructions(browser)}` : ''}
-      `}
-      <a class="btn outline mt" href="#/">Open conference app</a>
+    html: `<div class="install-screen">
+      <div class="install-content">
+        <img class="install-logo" src="assets/icons/icon-192.png" width="84" height="84" alt="">
+        <h1>ORTHOCON 2026</h1>
+        ${isInstalled() ? `<div class="card ok">${icon('install')}<div><b>App installed</b><p>Open ORTHOCON from your device’s app launcher.</p></div></div>` : `
+          <div class="install-options">
+            <button class="btn install-platform" type="button" data-android aria-pressed="${device === 'android'}">${icon('download')} Install on Android</button>
+            ${device === 'android' ? androidInstructions() : ''}
+            <a class="btn install-platform" href="#/install?device=iphone" ${device === 'iphone' ? 'aria-current="step"' : ''}>${icon('phone')} Install on iPhone</a>
+            ${device === 'iphone' ? `<section class="install-browser-guide"><h2>Which browser are you using?</h2>${iphoneInstructions(browser)}</section>` : ''}
+          </div>
+        `}
+      </div>
+      <footer class="install-footer"><a href="#/">Back to conference app</a></footer>
     </div>`,
     mount(root) {
       root.querySelectorAll('[data-android]').forEach((button) => button.addEventListener('click', () => {
