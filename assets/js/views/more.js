@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.5';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.5';
-import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.5';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.5';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.5';
+import { icon } from '../icons.js?v1.0.6';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.6';
+import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.6';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.6';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.6';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };
@@ -201,9 +201,6 @@ function iphoneInstructions(browser) {
 }
 
 function androidInstructions() {
-  if (canPrompt()) return `<div class="card install">${icon('install')}<div><h2>Install on Android</h2>
-    <p>Tap install and confirm in the browser prompt.</p><button class="btn" type="button" data-android>Install app</button>
-  </div></div>`;
   return `<div class="card install">${icon('install')}<div><h2>Install from Chrome’s menu</h2>
     <p>Open this page in Chrome on Android. Tap <b>⋮</b>, then choose <b>Add to Home screen</b> or <b>Install app</b> and confirm.</p>
     <p>If you opened the link inside a messaging app, use its menu to open the page in Chrome first.</p>
@@ -221,7 +218,7 @@ export function install(_params, query) {
         ${isInstalled() ? `<div class="card ok">${icon('install')}<div><b>App installed</b><p>Open ORTHOCON from your device’s app launcher.</p></div></div>` : `
           <div class="install-options">
             <button class="btn install-platform" type="button" data-android aria-pressed="${device === 'android'}">${icon('download')} Install on Android</button>
-            ${device === 'android' ? androidInstructions() : ''}
+            ${device === 'android' && !canPrompt() ? androidInstructions() : ''}
             <a class="btn install-platform" href="#/install?device=iphone" ${device === 'iphone' ? 'aria-current="step"' : ''}>${icon('phone')} Install on iPhone</a>
             ${device === 'iphone' ? `<section class="install-browser-guide"><h2>Which browser are you using?</h2>${iphoneInstructions(browser)}</section>` : ''}
           </div>
@@ -230,18 +227,19 @@ export function install(_params, query) {
       <footer class="install-footer"><a href="#/">Back to conference app</a></footer>
     </div>`,
     mount(root) {
-      root.querySelectorAll('[data-android]').forEach((button) => button.addEventListener('click', () => {
-        // The browser needs the original tap to open its native prompt.
-        if (canPrompt()) {
-          root.querySelectorAll('[data-android]').forEach((option) => { option.disabled = true; });
-          const installRoute = location.hash;
-          void promptInstall().then((accepted) => {
-            if (!accepted && location.hash === installRoute) location.hash = '#/install?device=android';
-          });
-        } else {
+      const button = root.querySelector('[data-android]');
+      button?.addEventListener('click', () => {
+        if (!canPrompt()) {
           location.hash = '#/install?device=android';
+          return;
         }
-      }));
+        // Invoke the native prompt in the original tap handler.
+        button.disabled = true;
+        const installRoute = location.hash;
+        void promptInstall().then((accepted) => {
+          if (!accepted && location.hash === installRoute) location.hash = '#/install?device=android';
+        });
+      });
     },
   };
 }

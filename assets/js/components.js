@@ -1,7 +1,7 @@
 // Reusable UI pieces shared by several screens.
-import { icon, iconFilled } from './icons.js?v1.0.5';
-import { esc, avatar, fmt } from './utils.js?v1.0.5';
-import { isSaved, isBookmarked, speaker } from './store.js?v1.0.5';
+import { icon, iconFilled } from './icons.js?v1.0.6';
+import { esc, avatar, fmt } from './utils.js?v1.0.6';
+import { isSaved, isBookmarked, speaker } from './store.js?v1.0.6';
 
 const TRACK_TONE = { Trauma: 'gold', Arthroplasty: 'gold', Spine: 'blue', Research: 'purple', Paediatrics: 'pink' };
 export const tone = (track) => TRACK_TONE[track] || '';
