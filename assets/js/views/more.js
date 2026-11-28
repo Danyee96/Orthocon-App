@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.3';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.3';
-import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.3';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.3';
-import { isInstalled, isIOS, canPrompt, promptInstall } from '../pwa.js?v1.0.3';
+import { icon } from '../icons.js?v1.0.4';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.4';
+import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.4';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.4';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.4';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };
@@ -156,29 +156,91 @@ export function faq() {
 }
 
 /* ───────── Profile / app ───────── */
-function installCard() {
-  if (isInstalled()) return `<div class="card ok">${icon('install')}<div><b>App installed</b><p>Open ORTHOCON from your device’s app launcher.</p></div></div>`;
-  if (canPrompt()) return `<div class="card install">${icon('install')}<div><b>Install the ORTHOCON app</b><p>Add it to your home screen for one-tap, full-screen access, including offline.</p><button class="btn" data-install>${icon('download')} Install app</button></div></div>`;
-  if (isIOS()) return `<div class="card install">${icon('install')}<div><b>Add to your iPhone home screen</b><p>Tap the <b>Share</b> button ${icon('share')} in Safari, then choose <b>Add to Home Screen</b>.</p></div></div>`;
-  return `<div class="card install">${icon('install')}<div><b>Install from your browser</b><p>On Android, open this link in Chrome. In the ⋮ menu, choose <b>Install app</b> or <b>Add to Home screen</b> and confirm.</p></div></div>`;
+const IPHONE_BROWSERS = {
+  safari: { name: 'Safari', share: 'Tap the page menu beside the address bar, then tap Share. Some Safari layouts show Share directly in the toolbar.' },
+  chrome: { name: 'Chrome', share: 'Tap Share at the right of the address bar.' },
+  firefox: { name: 'Firefox', share: 'Find and tap Share in the address bar.' },
+  other: { name: 'Another browser', share: 'Open the browser’s menu and look for Share. If the menu has no Share action or Home Screen option, open this page in Safari and follow the Safari steps.' },
+};
+
+function iphoneInstructions(browser) {
+  return `<div class="btn-row" aria-label="iPhone browser">
+    ${Object.entries(IPHONE_BROWSERS).map(([key, value]) => `<a class="btn ${key === browser ? '' : 'outline'}" href="#/install?device=iphone&browser=${key}" ${key === browser ? 'aria-current="step"' : ''}>${value.name}</a>`).join('')}
+  </div>
+  ${Object.hasOwn(IPHONE_BROWSERS, browser) ? `<section aria-labelledby="iphone-steps">
+    <h2 id="iphone-steps">Install from ${IPHONE_BROWSERS[browser].name === 'Another browser' ? 'another browser' : IPHONE_BROWSERS[browser].name}</h2>
+    <ol class="install-steps">
+      <li class="card"><h3>Open Share</h3><p>${IPHONE_BROWSERS[browser].share}</p>
+        <div class="install-diagram" aria-hidden="true">
+          <div class="install-browser-bar">
+            <span class="install-address">app.orthocon2026.com</span>
+            ${browser === 'safari' ? '<span class="install-control">⋯ Page menu</span>' : `<span class="install-target">${icon('share')} Share</span>`}
+          </div>
+          ${browser === 'safari' ? `<span class="install-target">${icon('share')} Share</span>` : ''}
+        </div>
+      </li>
+      <li class="card"><h3>Choose Add to Home Screen</h3><p>Scroll down in the iPhone share sheet. If the action is hidden, tap <b>Edit Actions</b> and enable it.</p>
+        <div class="install-diagram" aria-hidden="true">
+          <div class="install-sheet">
+            <span class="install-sheet-handle"></span>
+            <span class="install-control">Copy Link</span>
+            <span class="install-target">${icon('plus')} Add to Home Screen</span>
+          </div>
+        </div>
+      </li>
+      <li class="card"><h3>Confirm with Add</h3><p>If you see <b>Open as Web App</b>, turn it on. Tap <b>Add</b> in the top right, then look for the ORTHOCON icon on your Home Screen.</p>
+        <div class="install-diagram" aria-hidden="true">
+          <div class="install-confirm">
+            <div class="install-browser-bar"><span>Add to Home Screen</span><span class="install-target">Add</span></div>
+            <div class="install-browser-bar"><img src="assets/icons/icon-192.png" width="32" height="32" alt=""><span>ORTHOCON</span></div>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>` : ''}`;
 }
 
-function bindInstall(root) {
-  const button = root.querySelector('[data-install]');
-  button?.addEventListener('click', () => {
-    button.disabled = true;
-    void promptInstall();
-  });
+function androidInstructions() {
+  if (canPrompt()) return `<div class="card install">${icon('install')}<div><h2>Install on Android</h2>
+    <p>Tap install and confirm in the browser prompt.</p><button class="btn" type="button" data-android>Install app</button>
+  </div></div>`;
+  return `<div class="card install">${icon('install')}<div><h2>Install from Chrome’s menu</h2>
+    <p>Open this page in Chrome on Android. Tap <b>⋮</b>, then choose <b>Add to Home screen</b> or <b>Install app</b> and confirm.</p>
+    <p>If you opened the link inside a messaging app, use its menu to open the page in Chrome first.</p>
+  </div></div>`;
 }
 
-export function install() {
+export function install(_params, query) {
+  const device = query.get('device');
+  const browser = query.get('browser');
   return {
     html: `<div class="page narrow">
       <h1 class="page-title">Install ORTHOCON 2026</h1>
-      ${installCard()}
+      ${isInstalled() ? `<div class="card ok">${icon('install')}<div><b>App installed</b><p>Open ORTHOCON from your device’s app launcher.</p></div></div>` : `
+        <p class="lead">Which phone are you using?</p>
+        <div class="btn-row">
+          <button class="btn ${device === 'android' ? '' : 'outline'}" type="button" data-android aria-pressed="${device === 'android'}">Install on Android</button>
+          <a class="btn ${device === 'iphone' ? '' : 'outline'}" href="#/install?device=iphone" ${device === 'iphone' ? 'aria-current="step"' : ''}>Install on iPhone</a>
+        </div>
+        ${device === 'android' ? androidInstructions() : ''}
+        ${device === 'iphone' ? `<h2>Which browser are you using?</h2>${iphoneInstructions(browser)}` : ''}
+      `}
       <a class="btn outline mt" href="#/">Open conference app</a>
     </div>`,
-    mount: bindInstall,
+    mount(root) {
+      root.querySelectorAll('[data-android]').forEach((button) => button.addEventListener('click', () => {
+        // The browser needs the original tap to open its native prompt.
+        if (canPrompt()) {
+          root.querySelectorAll('[data-android]').forEach((option) => { option.disabled = true; });
+          const installRoute = location.hash;
+          void promptInstall().then((accepted) => {
+            if (!accepted && location.hash === installRoute) location.hash = '#/install?device=android';
+          });
+        } else {
+          location.hash = '#/install?device=android';
+        }
+      }));
+    },
   };
 }
 
@@ -188,7 +250,7 @@ export function profile() {
     html: `<div class="page narrow">
       <div class="profile-head"><span class="avatar xl">${icon('user')}</span><div><h1 class="page-title">My ORTHOCON</h1><p class="lead">Your agenda and app settings</p></div></div>
       <div class="stat-row"><a class="stat" href="#/agenda"><b>${store.saved.length}</b><span>Saved sessions</span></a><a class="stat" href="#/abstracts"><b>${store.bookmarks.length}</b><span>Saved abstracts</span></a></div>
-      ${installCard()}
+      ${isInstalled() ? '' : `<a class="btn outline mt" href="#/install">${icon('install')} Install app</a>`}
       <div class="list-card">
         <a class="list-row" href="#/agenda">${icon('star')}My Agenda${icon('chevron', 'go')}</a>
         <a class="list-row" href="#/notifications">${icon('bell')}Announcements${icon('chevron', 'go')}</a>
@@ -200,7 +262,6 @@ export function profile() {
       <p class="muted center small">ORTHOCON 2026 · ${esc(store.data.event.edition || '')}</p>
     </div>`,
     mount(root) {
-      bindInstall(root);
       root.querySelector('[data-refresh]').onclick = async () => { toast('Checking for updates…'); const ok = await refresh(true); toast(ok ? 'Conference data is up to date' : 'Offline. Showing the saved copy'); window.__rerender(); };
       root.querySelector('[data-clear]').onclick = async () => {
         if (await confirmSheet({ title: 'Clear My Agenda?', text: 'This removes all saved sessions from this device.', ok: 'Clear agenda', danger: true })) { clearSaved(); toast('My Agenda cleared'); window.__rerender(); }

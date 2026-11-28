@@ -361,3 +361,17 @@ body:not(.is-top) .mobile-brand { display: none; }
   body { -webkit-user-select: none; user-select: none; }
   input, textarea, .pre, .card p { -webkit-user-select: text; user-select: text; }
 }
+
+/* Phone installation walkthrough */
+.install-steps { display: grid; gap: 12px; margin: 12px 0; padding-inline-start: 24px; }
+.install-steps > li { padding-inline: 14px; }
+.install-steps > li::marker { font-weight: 700; color: var(--green); }
+.install-diagram { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding: 12px; border-radius: 12px; background: #eaf0f5; color: #153349; font-weight: 700; }
+.install-diagram img { border-radius: 8px; }
+.install-control, .install-target { display: inline-flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 8px; }
+.install-control { background: white; }
+.install-target { background: #096449; color: white; }
+.install-browser-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; width: 100%; }
+.install-address { padding: 7px 10px; border-radius: 8px; background: white; overflow-wrap: anywhere; }
+.install-sheet, .install-confirm { display: grid; gap: 8px; width: 100%; max-width: 360px; }
+.install-sheet-handle { justify-self: center; width: 36px; height: 4px; border-radius: 4px; background: #8496a5; }
