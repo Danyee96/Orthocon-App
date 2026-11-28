@@ -406,3 +406,5 @@ body.is-install { background: #263c40; }
 .install-browser-guide .install-steps > li::marker { color: var(--lime); }
 .install-footer { text-align: center; }
 .install-footer a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.install-screenshot { display: block; margin-top: 12px; }
+.install-screenshot img { width: auto; max-width: 100%; height: auto; max-height: 590px; margin-inline: auto; border: 1px solid var(--line); border-radius: 10px; }

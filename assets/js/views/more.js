@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.6';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.6';
-import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.6';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.6';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.6';
+import { icon } from '../icons.js?v1.0.7';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.7';
+import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.7';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.7';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.7';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };
@@ -157,26 +157,46 @@ export function faq() {
 
 /* ───────── Profile / app ───────── */
 const IPHONE_BROWSERS = {
-  safari: { name: 'Safari', share: 'Tap the page menu beside the address bar, then tap Share. Some Safari layouts show Share directly in the toolbar.' },
+  safari: { name: 'Safari' },
   chrome: { name: 'Chrome', share: 'Tap Share at the right of the address bar.' },
   firefox: { name: 'Firefox', share: 'Find and tap Share in the address bar.' },
   other: { name: 'Another browser', share: 'Open the browser’s menu and look for Share. If the menu has no Share action or Home Screen option, open this page in Safari and follow the Safari steps.' },
 };
 
+const SAFARI_STEPS = [
+  { title: 'Open the Safari menu', text: 'Tap the three dots beside the address bar. If your toolbar already shows Share, tap it and skip to step 3.', file: 'safari-menu.jpg', width: 1290, height: 308, alt: 'The three-dot Safari menu beside the address bar is outlined in red.' },
+  { title: 'Tap Share', text: 'Choose Share near the top of the Safari menu.', file: 'safari-share.jpg', width: 873, height: 1269, alt: 'Share is outlined in red at the top of the Safari menu.' },
+  { title: 'Choose Add to Home Screen', text: 'Scroll down the share sheet and tap Add to Home Screen. If the action is hidden, tap Edit Actions and enable it.', file: 'safari-home-screen.jpg', width: 1290, height: 2616, alt: 'Add to Home Screen is outlined in red in the Safari share sheet.' },
+];
+
+function safariInstructions() {
+  return `<section aria-labelledby="iphone-steps">
+    <h2 id="iphone-steps">Install from Safari</h2>
+    <ol class="install-steps">
+      ${SAFARI_STEPS.map(({ title, text, file, width, height, alt }) => `<li class="card">
+        <h3>${title}</h3><p>${text}</p>
+        <a class="install-screenshot" href="assets/install/${file}" target="_blank" rel="noopener">
+          <img src="assets/install/${file}" width="${width}" height="${height}" alt="${alt}" loading="lazy">
+        </a>
+      </li>`).join('')}
+      <li class="card"><h3>Tap Add</h3><p>Turn on <b>Open as Web App</b> if you see it, then tap <b>Add</b> in the top right. Look for ORTHOCON on your Home Screen.</p></li>
+    </ol>
+  </section>`;
+}
+
 function iphoneInstructions(browser) {
   return `<div class="btn-row" aria-label="iPhone browser">
     ${Object.entries(IPHONE_BROWSERS).map(([key, value]) => `<a class="btn ${key === browser ? '' : 'outline'}" href="#/install?device=iphone&browser=${key}" ${key === browser ? 'aria-current="step"' : ''}>${value.name}</a>`).join('')}
   </div>
-  ${Object.hasOwn(IPHONE_BROWSERS, browser) ? `<section aria-labelledby="iphone-steps">
+  ${browser === 'safari' ? safariInstructions() : Object.hasOwn(IPHONE_BROWSERS, browser) ? `<section aria-labelledby="iphone-steps">
     <h2 id="iphone-steps">Install from ${IPHONE_BROWSERS[browser].name === 'Another browser' ? 'another browser' : IPHONE_BROWSERS[browser].name}</h2>
     <ol class="install-steps">
       <li class="card"><h3>Open Share</h3><p>${IPHONE_BROWSERS[browser].share}</p>
         <div class="install-diagram" aria-hidden="true">
           <div class="install-browser-bar">
             <span class="install-address">app.orthocon2026.com</span>
-            ${browser === 'safari' ? '<span class="install-control">⋯ Page menu</span>' : `<span class="install-target">${icon('share')} Share</span>`}
+            <span class="install-target">${icon('share')} Share</span>
           </div>
-          ${browser === 'safari' ? `<span class="install-target">${icon('share')} Share</span>` : ''}
         </div>
       </li>
       <li class="card"><h3>Choose Add to Home Screen</h3><p>Scroll down in the iPhone share sheet. If the action is hidden, tap <b>Edit Actions</b> and enable it.</p>
