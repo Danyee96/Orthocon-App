@@ -81,7 +81,7 @@ The bundled content is sourced from the official conference website and its link
 ## 4. Changing the app's code
 
 1. Edit files in VS Code (e.g. `assets/css/app.css` for colours, `assets/js/views/home.js` for the home screen).
-2. **Bump `VERSION` in `sw.js`** (e.g. `v1.0.1`). This tells installed apps an update is available.
+2. **Bump `VERSION` in `sw.js` and the matching asset URL versions** in `index.html`, JavaScript imports, and the service worker’s precache list. This signals an update and keeps browsers from mixing cached modules across releases.
 3. `git commit` + `git push`. Hostinger deploys, and users see **"A new version is available → Update"**.
 
 Test locally with PHP's built-in server:

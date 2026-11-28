@@ -1,8 +1,8 @@
-import { icon } from '../icons.js';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js';
-import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js';
-import { isInstalled, isIOS, canPrompt, promptInstall } from '../pwa.js';
+import { icon } from '../icons.js?v1.0.3';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.3';
+import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.3';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.3';
+import { isInstalled, isIOS, canPrompt, promptInstall } from '../pwa.js?v1.0.3';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };

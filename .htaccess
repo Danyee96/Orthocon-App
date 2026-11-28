@@ -18,7 +18,7 @@ AddType font/woff2 .woff2
 
 <IfModule mod_headers.c>
   # Service worker & HTML must never be cached, so updates arrive immediately
-  <FilesMatch "^(sw\.js|index\.html|manifest\.webmanifest)$">
+  <FilesMatch "\.(js|css|html|webmanifest)$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
   <FilesMatch "\.(woff2|png|jpg|jpeg|webp|gif)$">

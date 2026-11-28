@@ -1,7 +1,7 @@
 // Data + on-device state.
 // Flow: show cached copy instantly → fetch the live content API in background →
 // re-render if anything changed. Falls back to bundled official content.
-import { CONFIG } from './config.js';
+import { CONFIG } from './config.js?v1.0.3';
 
 const K = (k) => CONFIG.STORAGE_PREFIX + k;
 const read = (k, d) => { try { const v = localStorage.getItem(K(k)); return v ? JSON.parse(v) : d; } catch { return d; } };
@@ -28,11 +28,17 @@ function normalise(d) {
 }
 
 async function fetchJSON(url) {
-  const r = await fetch(url, { cache: 'no-store' });
-  if (!r.ok) throw new Error(r.status);
-  const j = await r.json();
-  if (!j?.event || j.isDemo) throw new Error('bad payload');
-  return j;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 5000);
+  try {
+    const r = await fetch(url, { cache: 'no-store', signal: controller.signal });
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    if (!j?.event || j.isDemo) throw new Error('bad payload');
+    return j;
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 export async function loadData() {

@@ -1,8 +1,8 @@
-import { icon } from '../icons.js';
-import { esc, fmt, sectionTitle } from '../utils.js';
-import { store } from '../store.js';
-import { isInstalled } from '../pwa.js';
-import { sessionCard, personTile } from '../components.js';
+import { icon } from '../icons.js?v1.0.3';
+import { esc, fmt, sectionTitle } from '../utils.js?v1.0.3';
+import { store } from '../store.js?v1.0.3';
+import { isInstalled } from '../pwa.js?v1.0.3';
+import { sessionCard, personTile } from '../components.js?v1.0.3';
 
 function countdown(start) {
   const [y, m, d] = start.split('-').map(Number);
