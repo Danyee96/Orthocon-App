@@ -77,10 +77,29 @@ function load_content(): array {
     if (is_file(CONTENT_FILE)) {
         $content = json_decode((string) file_get_contents(CONTENT_FILE), true);
         if (is_array($content['event'] ?? null) && empty($content['isDemo'])) {
-            return $content;
+            return update_bundled_programme($content);
         }
     }
     return json_decode((string) file_get_contents(OFFICIAL_FILE), true) ?? ['event' => []];
+}
+
+function update_bundled_programme(array $content): array {
+    // Replace the previous bundled timetable only when its saved copy is intact.
+    $old = json_encode($content['sessions'] ?? null, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    if (hash('sha256', $old) !== 'd99cdd7861eb1999763afe29baa20e4f7673690fc0c783259ecaf88005c1dc62') {
+        return $content;
+    }
+
+    $official = json_decode((string) file_get_contents(OFFICIAL_FILE), true);
+    $speakers = array_column($official['speakers'], null, 'id');
+    foreach ($content['speakers'] ?? [] as $speaker) {
+        $id = $speaker['id'];
+        $speakers[$id] = array_replace($speakers[$id] ?? [], $speaker);
+    }
+    $content['speakers'] = array_values($speakers);
+    $content['sessions'] = $official['sessions'];
+    $content['event']['programmePdf'] = $official['event']['programmePdf'];
+    return $content;
 }
 
 function save_content(array $data): string {
