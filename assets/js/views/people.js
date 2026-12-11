@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.7';
-import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.7';
-import { store } from '../store.js?v1.0.7';
-import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.7';
+import { icon } from '../icons.js?v1.0.8';
+import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.8';
+import { store } from '../store.js?v1.0.8';
+import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.8';
 
 const ui = { cat: 'All', q: '' };
 
@@ -13,11 +13,11 @@ function results() {
 
 export function speakers() {
   const cats = ['All', ...new Set(store.data.speakers.map((s) => s.category).filter(Boolean))];
-  const label = (c) => (c === 'Committee' ? 'Organizing committee' : c === 'All' ? 'All' : `${c} faculty`);
+  const label = (c) => (c === 'Committee' ? 'Organizing committee' : c === 'All' ? 'All' : c === 'Programme' ? 'Programme participants' : `${c} faculty`);
   return {
     html: `<div class="page">
       <h1 class="page-title">Faculty & speakers</h1>
-      <p class="lead">Meet the international faculty and the conference organizing committee.</p>
+      <p class="lead">Find presenters, session faculty and the organizing committee.</p>
       <div class="filters">${searchBox('sp-q', 'Search a speaker…', ui.q)}</div>
       <div class="chips">${cats.map((c) => `<button class="chip ${ui.cat === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div>
       <div id="sp-list">${results()}</div>
@@ -40,7 +40,7 @@ export function speakerDetail({ id }) {
         ${avatar(s, 'xl')}
         <h1>${esc(s.name)}</h1>
         <p class="center-p">${esc([s.role, s.country].filter(Boolean).join(' · '))}</p>
-        <span class="tag on-dark">${esc(s.category === 'Committee' ? 'Organizing committee' : `${s.category || ''} faculty`)}</span>
+        <span class="tag on-dark">${esc(s.category === 'Committee' ? 'Organizing committee' : s.category === 'Programme' ? 'Programme participant' : `${s.category || ''} faculty`)}</span>
       </section>
       ${s.bio ? `<div class="card"><h3>Biography</h3><p>${esc(s.bio)}</p></div>` : ''}
       ${sectionTitle('Sessions')}

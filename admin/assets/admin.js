@@ -6,7 +6,7 @@
   const CSRF = root.dataset.csrf, USER = root.dataset.user, BASE = root.dataset.base;
 
   /* ───────── Schema ───────── */
-  const CATEGORIES = ['International', 'National', 'Committee'];
+  const CATEGORIES = ['International', 'National', 'Committee', 'Programme'];
   const TIERS = ['Platinum', 'Gold', 'Silver', 'Supporting'];
 
   const SECTIONS = [

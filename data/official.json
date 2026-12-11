@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:00:00+05:00",
+  "updated": "2026-12-11T15:03:00+05:00",
   "event": {
     "name": "ORTHOCON 2026",
     "edition": "37th International Pak Orthocon",
@@ -13,7 +13,7 @@
     "website": "https://orthocon2026.com/",
     "registerUrl": "https://orthocon2026.com/register-now/",
     "abstractUrl": "https://orthocon2026.com/submit-your-abstract/",
-    "programmePdf": "https://orthocon2026.com/wp-content/uploads/2026/08/Scietific-Program-2.pdf",
+    "programmePdf": "data/scientific-programme-2026.pdf",
     "highlights": "Orthopaedic innovations, minimally invasive surgery, artificial intelligence, robotic surgery, computer-assisted surgery, research papers by national and international speakers, international faculty, and poster presentation competitions.",
     "secretariat": {
       "address": "Department of Orthopaedic & Spine Surgery, Hayatabad Medical Complex, Peshawar",
@@ -584,11 +584,14 @@
       "start": "18:30",
       "end": "",
       "title": "Inaugural Ceremony",
-      "hall": "",
+      "hall": "Sheesh Mahal",
       "track": "Ceremony",
       "type": "Ceremony",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 3,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "18-07-30-breakfast-session-eight-tables",
@@ -596,11 +599,14 @@
       "start": "07:30",
       "end": "08:00",
       "title": "Breakfast Session — Eight Tables",
-      "hall": "",
+      "hall": "Kehkshan Hall 3",
       "track": "Breakfast",
       "type": "Breakfast",
       "speakers": [],
-      "description": ""
+      "description": "Eight tables, each with one international faculty member, one local faculty member, and 8–10 participants.",
+      "programmePage": 5,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "18-08-00-free-papers",
@@ -608,11 +614,314 @@
       "start": "08:00",
       "end": "08:30",
       "title": "Free Papers",
-      "hall": "",
+      "hall": "Hall A",
       "track": "Research",
-      "type": "Research",
-      "speakers": [],
-      "description": ""
+      "type": "Free papers",
+      "speakers": [
+        "salik-kashif",
+        "saboor-awan",
+        "shahzaeb-solangi",
+        "muhammad-usama",
+        "nusrat-rasheed",
+        "kamal-ur-rehman",
+        "syed-ali-raza",
+        "abdul-rehman",
+        "asif-ali-shaikh"
+      ],
+      "description": "",
+      "programmePage": 5,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "salik-kashif"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "saboor-awan"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Comparative Analysis of Safety and Efficacy: Conventional Mediolateral Pinning vs. Dorgan’s Lateral Cross-Pinning in Pediatric Supracondylar Fractures",
+          "page": 5,
+          "speakers": [
+            "shahzaeb-solangi"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Comparison Of Efficacy Of Botulinum Injection With Surgical Release In Cerebral Palsy Children With Foot Equinus",
+          "page": 5,
+          "speakers": [
+            "muhammad-usama"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Club Foot After Treatment; Pattern And Causes Of Relapses With Ponseti Technique",
+          "page": 5,
+          "speakers": [
+            "nusrat-rasheed"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Outcome of the Elastic Intramedullary Nailing of Femur Shaft Fracture in Children",
+          "page": 5,
+          "speakers": [
+            "kamal-ur-rehman"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "Prevalence Of Anatomical Anomalies Identified During Surgery For Resistant Congenital Talipes Equinovarus",
+          "page": 5,
+          "speakers": [
+            "syed-ali-raza"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Results of Turco's One Stage Postero-Medial Release for the Correction of the Idiopathic Congenital Clubfeet: 20 Years Follow Up.",
+          "page": 5,
+          "speakers": [
+            "abdul-rehman"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "Effectiveness of Ponseti Technique in Treatment of Idiopathic Clubfoot in Children Aged 2 to 5 Years",
+          "page": 5,
+          "speakers": [
+            "asif-ali-shaikh"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 5,
+          "speakers": []
+        }
+      ]
+    },
+    {
+      "id": "18-08-00-free-papers-hall-b",
+      "date": "2026-12-18",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Free Papers",
+      "hall": "Hall B",
+      "track": "Research",
+      "type": "Free papers",
+      "speakers": [
+        "haroon-ahmad",
+        "asif-nawaz",
+        "muhammad-jamil",
+        "irfan-ali-shujah",
+        "dhanesh-kumar",
+        "faaiz-ali-shah",
+        "muhammad-farhan-szoera",
+        "taha-khan-ghauri",
+        "zahir-khan"
+      ],
+      "description": "",
+      "programmePage": 9,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "haroon-ahmad"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "asif-nawaz"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Management Of Idiopathic Congenital Vertical Talus Using The Reverse Ponseti Method: An Eight-Year Single-Center Experience",
+          "page": 9,
+          "speakers": [
+            "muhammad-jamil"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Comparison Of Two Surgical Incisions For The Correction Of Radial Club Hand In Paediatric Patients",
+          "page": 9,
+          "speakers": [
+            "irfan-ali-shujah"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Impact Of Clubfoot Diagnosis And Treatment On Parental Mental Health In Children",
+          "page": 9,
+          "speakers": [
+            "dhanesh-kumar"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Short leg walking plaster cast versus walking foot cast for Jones fracture: An open label Randomized Controlled Trial.",
+          "page": 9,
+          "speakers": [
+            "faaiz-ali-shah"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "Radiological And Functional Outcomes Of Talus Fractures In A Local Population: Experience From A Government Tertiary Care Trauma Centre",
+          "page": 9,
+          "speakers": [
+            "muhammad-farhan-szoera"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Clinical Outcomes of the Zadek Procedure for Insertional Achilles Tendinopathy in a Resource-Constrained Setting: A Retrospective Cohort",
+          "page": 9,
+          "speakers": [
+            "taha-khan-ghauri"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "'lasma Fibrinogen Levels In Relation To Diabetic Foot Ulcer Severity An lascular Impairmen",
+          "page": 9,
+          "speakers": [
+            "zahir-khan"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 9,
+          "speakers": []
+        }
+      ]
+    },
+    {
+      "id": "18-08-00-free-papers-hall-c",
+      "date": "2026-12-18",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Free Papers",
+      "hall": "Hall C",
+      "track": "Research",
+      "type": "Free papers",
+      "speakers": [
+        "waseem-anwar",
+        "qaisar-azeem",
+        "muhammad-ahsan-ishfaq",
+        "hasnain-ali",
+        "daniyal-javed",
+        "aimal-sattar",
+        "muhammad-shabir",
+        "javed-iqbal",
+        "muhammad-waqar"
+      ],
+      "description": "",
+      "programmePage": 16,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "waseem-anwar"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "qaisar-azeem"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Does Remplissage Improve Outcomes in On-Track Hill-Sachs Lesions? A Comparative Study of Arthroscopic Bankart Repair With and Without Remplissage in Glenoid Bone Loss less than 25%",
+          "page": 16,
+          "speakers": [
+            "muhammad-ahsan-ishfaq"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Preoperative Patient-, Tear-, Imaging-and Operative-Related Predictors of tructural Healing and Patient-Reported Functional Outcomes Followin irthroscopic Rotator Cuff Repair: A Prospective Longitudinal Prognosti Cohort Study",
+          "page": 16,
+          "speakers": [
+            "hasnain-ali"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Comparison of Clinical Outcomes between Arthroscopic Meniscectomy vs Meniscal Repair",
+          "page": 16,
+          "speakers": [
+            "daniyal-javed"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Does Graft Diameter Influence Knee Stability And Functional Recovery After Arthroscopic Anterior Cruciate Ligament Reconstruction? A Cohort Study",
+          "page": 16,
+          "speakers": [
+            "aimal-sattar"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "Time From Injury To Surgery In Anterior Cruciate Ligament (ACL) Reconstruction And Its Impact On Meniscal And Chondral Damage At Arthroscopy: A Retrospective Study From A Tertiary Care Hospital In Pakistan",
+          "page": 16,
+          "speakers": [
+            "muhammad-shabir"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Posterosuperior massive rotator cuff tear: Outcomes of arthroscopic double row repair",
+          "page": 16,
+          "speakers": [
+            "javed-iqbal"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "Early Postoperative Pain Trajectory as a Predictor of Delayed Functional Seedyery Following Arthroscopic sports Surgery: A Prospective Cohort",
+          "page": 16,
+          "speakers": [
+            "muhammad-waqar"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 16,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-08-30-arthroplasty-1",
@@ -620,11 +929,131 @@
       "start": "08:30",
       "end": "10:15",
       "title": "Arthroplasty 1",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Arthroplasty",
       "type": "Arthroplasty",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "sohail-ameen",
+        "imran-haidar-qaisarani",
+        "nasir-ahmad",
+        "muhammad-amin-chinoy",
+        "hafiz-javed",
+        "mumraize-naqsbandi",
+        "amir-qureshi",
+        "faisal-qamar",
+        "shahid-noor",
+        "m-arif-khan",
+        "badar-sahito",
+        "sohail-hafeez",
+        "kashif-memon",
+        "ole-christian-brun",
+        "umer-butt"
+      ],
+      "description": "",
+      "programmePage": 6,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "sohail-ameen"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "imran-haidar-qaisarani"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "nasir-ahmad"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "Welcome to arthroplsty session",
+          "page": 6,
+          "speakers": [
+            "sohail-ameen"
+          ]
+        },
+        {
+          "start": "08:40",
+          "end": "08:50",
+          "title": "The Arthroplasty Patient in 2026: Who Should We Operate On? (Discuss challenges in medically difficult patients, extreme of ages, decision making)",
+          "page": 6,
+          "speakers": [
+            "muhammad-amin-chinoy"
+          ]
+        },
+        {
+          "start": "08:50",
+          "end": "09:00",
+          "title": "Hip Replacement in the Real World: Perfect Implant or Perfect Decision? (choice of implant in LMIC, what should not be compromised)",
+          "page": 6,
+          "speakers": [
+            "hafiz-javed"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Robots: What works for me (explaination of various types of robotic systems avaiable globally and their pros and cons, followed by your own choice and its rationale)",
+          "page": 6,
+          "speakers": [
+            "mumraize-naqsbandi"
+          ]
+        },
+        {
+          "start": "09:10",
+          "end": "09:20",
+          "title": "Knee Replacement: Alignment Is Not a Religion: (Explain difference between major alignment strategies, their historical perspactive and out come)",
+          "page": 6,
+          "speakers": [
+            "amir-qureshi"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:40",
+          "title": "The Knee Has No Budget: What Can We Safely Leave Out? Consensus meeting covering disposable drapes and gowns, pulse lavage, covering drapes, suture material, dressings, hospital stay, physiotherapy, epidural, antibiotic choice and implant choice",
+          "page": 6,
+          "speakers": [
+            "faisal-qamar",
+            "shahid-noor",
+            "m-arif-khan",
+            "amir-qureshi",
+            "badar-sahito",
+            "sohail-hafeez",
+            "sohail-ameen"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "Shoulder arthroplasty and its scope in developing countries",
+          "page": 6,
+          "speakers": [
+            "kashif-memon"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Direct Anterior: Revolution in Arthroplasty.",
+          "page": 6,
+          "speakers": [
+            "ole-christian-brun"
+          ]
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "My extended indications for Unicondylar TKR",
+          "page": 6,
+          "speakers": [
+            "umer-butt"
+          ]
+        }
+      ]
     },
     {
       "id": "18-08-30-trauma-1-upper-limb",
@@ -632,11 +1061,168 @@
       "start": "08:30",
       "end": "10:15",
       "title": "Trauma 1 – Upper limb",
-      "hall": "Hall 2",
-      "track": "Trauma 1 – Upper limb",
-      "type": "Trauma 1 – Upper limb",
-      "speakers": [],
-      "description": ""
+      "hall": "Hall B",
+      "track": "Trauma",
+      "type": "Trauma",
+      "speakers": [
+        "shoaib-khan",
+        "amir-jalil",
+        "muhammad-inam",
+        "bahadar-ali",
+        "farman-ullah",
+        "muhammad-sufyan",
+        "ismail-hadisoebroto",
+        "aa-dolgov",
+        "muhammad-mudassir-jamal",
+        "muhammad-adnan-sami",
+        "nusrat-rasheed",
+        "hafsah-binte-sohail",
+        "saad-ahmad",
+        "shoaib-akram",
+        "muhammad-zee-waqar"
+      ],
+      "description": "",
+      "programmePage": 10,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "shoaib-khan"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "amir-jalil"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-inam"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "The Future of Upper Limb Orthopedics: Artificial Intelligence, Precision Surgery, Robotics and Biologics",
+          "page": 10,
+          "speakers": [
+            "muhammad-inam"
+          ]
+        },
+        {
+          "start": "08:40",
+          "end": "08:50",
+          "title": "Proximal humerus fractures how to salvage humeral head",
+          "page": 10,
+          "speakers": [
+            "bahadar-ali"
+          ]
+        },
+        {
+          "start": "08:50",
+          "end": "09:00",
+          "title": "Gap nonunion of humerus how to deal: tip and tricks",
+          "page": 10,
+          "speakers": [
+            "farman-ullah"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Proximal humerus fracture fixation vs replacement?",
+          "page": 10,
+          "speakers": [
+            "muhammad-sufyan"
+          ]
+        },
+        {
+          "start": "09:10",
+          "end": "09:20",
+          "title": "Clinical application of mesenchymal stem cell in orthopaedics and traumatology in daily practice: where are we now?",
+          "page": 10,
+          "speakers": [
+            "ismail-hadisoebroto"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "Reconstructive Surgery for Bone and Soft Tissue Defects of the Lower Leg",
+          "page": 10,
+          "speakers": [
+            "aa-dolgov"
+          ]
+        },
+        {
+          "start": "09:30",
+          "end": "09:35",
+          "title": "Comparative Analysis of Radiological Union and Functional Outcomes of Type C2 and C3 Distal Femur Fractures Treated With Distal Femur Locking Plate by Open Technique Versus MIPO Technique",
+          "page": 10,
+          "speakers": [
+            "muhammad-mudassir-jamal"
+          ]
+        },
+        {
+          "start": "09:35",
+          "end": "09:40",
+          "title": "Comparison of operative versus non-operative management in Grade III acromioclavicular joint injuries.",
+          "page": 10,
+          "speakers": [
+            "muhammad-adnan-sami"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:45",
+          "title": "Philos plating: outcomes and complications in humerus fractures fixation",
+          "page": 10,
+          "speakers": [
+            "nusrat-rasheed"
+          ]
+        },
+        {
+          "start": "09:45",
+          "end": "09:50",
+          "title": "Three-Year Mortality Following Dynamic Hip Screw Versus Proximal Femoral Nail Fixation for Intertrochanteric Fractures: A Retrospective Cohort Study at a Tertiary Care",
+          "page": 10,
+          "speakers": [
+            "hafsah-binte-sohail"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "09:55",
+          "title": "Experience Of Using Cemented Endoprosthesis In Unstable Intertrochanteric Fracture Femur In Older Age Peoples",
+          "page": 10,
+          "speakers": [
+            "saad-ahmad"
+          ]
+        },
+        {
+          "start": "09:55",
+          "end": "10:00",
+          "title": "An Alternative Method Of Reducing Anterior Shoulder Dislocation: Evaluating Effectiveness And Reduction Success",
+          "page": 10,
+          "speakers": [
+            "shoaib-akram"
+          ]
+        },
+        {
+          "start": "10:00",
+          "end": "10:05",
+          "title": "Comparative study of radiological union and functional outcome of ulnar shaft fracture treated with double elastic nail versus dynamic compression plate",
+          "page": 10,
+          "speakers": [
+            "muhammad-zee-waqar"
+          ]
+        },
+        {
+          "start": "10:05",
+          "end": "10:15",
+          "title": "Q & A Session",
+          "page": 10,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-08-30-paediatric-1",
@@ -644,11 +1230,120 @@
       "start": "08:30",
       "end": "10:15",
       "title": "Paediatric 1",
-      "hall": "Hall 3",
+      "hall": "Hall C",
       "track": "Paediatric",
       "type": "Paediatric",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "anis-uddin-bhatti",
+        "alam-zeb-swati",
+        "mumtaz",
+        "sikandar-hayat",
+        "javed-iqbal",
+        "atiq-uz-zaman",
+        "muhammad-amin-chinoy",
+        "tahir-khan",
+        "salik-kashif",
+        "shahzad",
+        "fareedullah-zimri"
+      ],
+      "description": "",
+      "programmePage": 17,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "anis-uddin-bhatti"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "alam-zeb-swati"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "mumtaz"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "Cerebral Palsy: When Should We Observe, Inject, Operate or Combine?",
+          "page": 17,
+          "speakers": [
+            "sikandar-hayat"
+          ]
+        },
+        {
+          "start": "08:40",
+          "end": "08:50",
+          "title": "CP - Hip Surveillance and Management",
+          "page": 17,
+          "speakers": [
+            "javed-iqbal"
+          ]
+        },
+        {
+          "start": "08:50",
+          "end": "09:00",
+          "title": "Transforming Paediatric Orthopaedic Care in Pakistan—from Clubfoot Management to National Neonatal Musculoskeletal Screening",
+          "page": 17,
+          "speakers": [
+            "anis-uddin-bhatti"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Developmental Dysplasia of the Hip: What Still Remains Controversial?",
+          "page": 17,
+          "speakers": [
+            "atiq-uz-zaman"
+          ]
+        },
+        {
+          "start": "09:10",
+          "end": "09:20",
+          "title": "Clubfoot Beyond Ponseti: What to Do When the Standard Pathway Fails",
+          "page": 17,
+          "speakers": [
+            "muhammad-amin-chinoy"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "International Faculty Lecture: Precision Limb Deformity Correction-from Planning to Reconstruction",
+          "page": 17,
+          "speakers": [
+            "tahir-khan"
+          ]
+        },
+        {
+          "start": "09:30",
+          "end": "09:40",
+          "title": "From X-ray to 3D: Modern Imaging and Deformity Analysis in Children",
+          "page": 17,
+          "speakers": [
+            "salik-kashif"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "Debate: Should Treatment of Residual Clubfoot Deformity Favour Repeat Ponseti-Based Management or Surgical Correction?",
+          "page": 17,
+          "speakers": [
+            "shahzad",
+            "fareedullah-zimri"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Q&A",
+          "page": 17,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-10-15-tea-break",
@@ -660,19 +1355,63 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 6,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "18-10-30-plenary-session",
       "date": "2026-12-18",
       "start": "10:30",
       "end": "11:00",
-      "title": "Plenary Session",
-      "hall": "",
+      "title": "Plenary Session 1",
+      "hall": "Hall B",
       "track": "Plenary",
       "type": "Plenary",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "khushnud-ali-baaz",
+        "abu-baker-sadique",
+        "abdul-sattar",
+        "kenneth-cheung",
+        "tehseen-cheema"
+      ],
+      "description": "",
+      "programmePage": 11,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "khushnud-ali-baaz"
+        },
+        {
+          "role": "Chair",
+          "speaker": "abu-baker-sadique"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "abdul-sattar"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "10:30",
+          "end": "10:45",
+          "title": "Management of severe spinal deformities",
+          "page": 11,
+          "speakers": [
+            "kenneth-cheung"
+          ]
+        },
+        {
+          "start": "10:45",
+          "end": "11:00",
+          "title": "Education of a Doctor",
+          "page": 11,
+          "speakers": [
+            "tehseen-cheema"
+          ]
+        }
+      ]
     },
     {
       "id": "18-11-00-apoa-session-recent-advances",
@@ -680,11 +1419,191 @@
       "start": "11:00",
       "end": "13:00",
       "title": "APOA Session — Recent Advances",
-      "hall": "",
+      "hall": "Hall B",
       "track": "APOA",
       "type": "APOA",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "sohail-hafeez",
+        "kenneth-cheung",
+        "m-arif-khan",
+        "md-shah-alam",
+        "margaret-fok",
+        "shahia-noor",
+        "in-ho-jeon",
+        "muhammad-amin-chinoy",
+        "adnan-anwar",
+        "yudha-mathan",
+        "bedri-karaismailoglu",
+        "ismail-hadisoebroto"
+      ],
+      "description": "",
+      "programmePage": 12,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "sohail-hafeez",
+          "group": "Welcome & strategic vision"
+        },
+        {
+          "role": "Chair",
+          "speaker": "kenneth-cheung",
+          "group": "Current practices & latest surgical advancements"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "m-arif-khan",
+          "group": "Current practices & latest surgical advancements"
+        },
+        {
+          "role": "Chair",
+          "speaker": "md-shah-alam",
+          "group": "Innovations in higher surgical training"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "sohail-hafeez",
+          "group": "Innovations in higher surgical training"
+        },
+        {
+          "role": "Chair",
+          "speaker": "margaret-fok",
+          "group": "Regional & international fellowships"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "shahia-noor",
+          "group": "Regional & international fellowships"
+        },
+        {
+          "role": "Chair",
+          "speaker": "in-ho-jeon",
+          "group": "Research collaboration"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-amin-chinoy",
+          "group": "Research collaboration"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "11:00",
+          "end": "11:05",
+          "title": "Introduction to APOA",
+          "page": 12,
+          "speakers": [
+            "kenneth-cheung"
+          ],
+          "group": "Welcome & strategic vision"
+        },
+        {
+          "start": "11:05",
+          "end": "11:10",
+          "title": "APOA-POA Synergy: Leveraging regional leadership to elevate Pakistani orthopaedics.",
+          "page": 12,
+          "speakers": [
+            "m-arif-khan"
+          ],
+          "group": "Welcome & strategic vision"
+        },
+        {
+          "start": "11:10",
+          "end": "11:20",
+          "title": "Trauma: Modern limb salvage & infection control",
+          "page": 12,
+          "speakers": [
+            "adnan-anwar"
+          ],
+          "group": "Current practices & latest surgical advancements"
+        },
+        {
+          "start": "11:20",
+          "end": "11:30",
+          "title": "Upper Limb & Shoulder: Robotics, navigation, and cost-effective adoption in developing regions",
+          "page": 12,
+          "speakers": [
+            "in-ho-jeon"
+          ],
+          "group": "Current practices & latest surgical advancements"
+        },
+        {
+          "start": "11:30",
+          "end": "11:40",
+          "title": "Spine: Minimally invasive techniques and deformity correction",
+          "page": 12,
+          "speakers": [
+            "kenneth-cheung"
+          ],
+          "group": "Current practices & latest surgical advancements"
+        },
+        {
+          "start": "11:40",
+          "end": "11:55",
+          "title": "Competency-based training, cadaveric/simulation labs, and Higher Professional Education (HPE)",
+          "page": 12,
+          "speakers": [
+            "margaret-fok"
+          ],
+          "group": "Innovations in higher surgical training"
+        },
+        {
+          "start": "11:55",
+          "end": "12:05",
+          "title": "Engaging trainees via the APOA Journal Club and YSF",
+          "page": 12,
+          "speakers": [
+            "yudha-mathan"
+          ],
+          "group": "Innovations in higher surgical training"
+        },
+        {
+          "start": "12:05",
+          "end": "12:15",
+          "title": "Overview of APOA traveling and subspecialty fellowships",
+          "page": 13,
+          "speakers": [
+            "bedri-karaismailoglu"
+          ],
+          "group": "Regional & international fellowships"
+        },
+        {
+          "start": "12:15",
+          "end": "12:30",
+          "title": "Fellowship Sharing: Hosting and applying for APOA fellowships in Pakistan and across Asia",
+          "page": 13,
+          "speakers": [],
+          "credit": "Recent Pakistani Fellow Alumni",
+          "group": "Regional & international fellowships"
+        },
+        {
+          "start": "12:30",
+          "end": "12:40",
+          "title": "Getting started in research, scaling up clinical and translational research, basic science research",
+          "page": 13,
+          "speakers": [
+            "md-shah-alam"
+          ],
+          "group": "Research collaboration"
+        },
+        {
+          "start": "12:40",
+          "end": "12:50",
+          "title": "Step-by-step guide to qualifying for the ARI-APOA Research Fellowship in Davos",
+          "page": 13,
+          "speakers": [
+            "ismail-hadisoebroto"
+          ],
+          "group": "Research collaboration"
+        },
+        {
+          "start": "12:50",
+          "end": "13:00",
+          "title": "Live audience Q&A and signing/announcing concrete bilateral action items",
+          "page": 13,
+          "speakers": [],
+          "group": "Interactive Q&A and action plan"
+        }
+      ]
     },
     {
       "id": "18-13-00-lunch",
@@ -696,7 +1615,10 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 13,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "18-14-00-arthroplasty-2",
@@ -704,11 +1626,93 @@
       "start": "14:00",
       "end": "15:30",
       "title": "Arthroplasty 2",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Arthroplasty",
       "type": "Arthroplasty",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "shahid-noor",
+        "khadim-hussain",
+        "zeeshan-khan",
+        "naeem-ahmed",
+        "faisal-masood",
+        "ole-christian-brun",
+        "naveed-khan",
+        "imran-haidar-qaisarani",
+        "shehzad-sadiq"
+      ],
+      "description": "",
+      "programmePage": 7,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "shahid-noor"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "khadim-hussain"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "zeeshan-khan"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:00",
+          "end": "14:20",
+          "title": "You Have the Patient, the X-rays and a Limited Budget. What Will You Do?",
+          "page": 7,
+          "speakers": [
+            "naeem-ahmed"
+          ]
+        },
+        {
+          "start": "14:20",
+          "end": "14:30",
+          "title": "Acetabular Bone Loss- How Much is too much (An Algorhithmic approach for acetabular reconstuction)",
+          "page": 7,
+          "speakers": [
+            "faisal-masood"
+          ]
+        },
+        {
+          "start": "14:30",
+          "end": "14:40",
+          "title": "The Impossible Femur: How I Get Fixation When There Is Almost Nothing Left (Femoral Reconstruction)",
+          "page": 7,
+          "speakers": [
+            "zeeshan-khan"
+          ]
+        },
+        {
+          "start": "14:40",
+          "end": "14:50",
+          "title": "My Tools for pre op planning (Discuss templating, Navigation with case example)",
+          "page": 7,
+          "speakers": [
+            "ole-christian-brun"
+          ]
+        },
+        {
+          "start": "14:50",
+          "end": "15:10",
+          "title": "Metaphyseal Sleeve - the real saviour Cones are no less - understanding matters",
+          "page": 7,
+          "speakers": [
+            "naveed-khan",
+            "imran-haidar-qaisarani"
+          ]
+        },
+        {
+          "start": "15:10",
+          "end": "15:30",
+          "title": "Recurrent THA Dislocation - Evaluation and step wise approach",
+          "page": 7,
+          "speakers": [
+            "shehzad-sadiq"
+          ]
+        }
+      ]
     },
     {
       "id": "18-14-00-trauma-2-lower-limb",
@@ -716,11 +1720,159 @@
       "start": "14:00",
       "end": "15:30",
       "title": "Trauma 2 – Lower limb",
-      "hall": "Hall 2",
-      "track": "Trauma 2 – Lower limb",
-      "type": "Trauma 2 – Lower limb",
-      "speakers": [],
-      "description": ""
+      "hall": "Hall B",
+      "track": "Trauma",
+      "type": "Trauma",
+      "speakers": [
+        "khalil-gil",
+        "noor-rehman",
+        "muhammad-hanif",
+        "zaki-idrees",
+        "riaz-sheikh",
+        "naseer-ahmad",
+        "sajid-akhtar",
+        "rizwan-haroon",
+        "rashid-muhammad",
+        "aimal-sattar",
+        "majid-hussain",
+        "syed-abdus-samad",
+        "faaiz-ali-shah",
+        "salman-haider-khan",
+        "rufina-ali"
+      ],
+      "description": "",
+      "programmePage": 14,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "khalil-gil"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "noor-rehman"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-hanif"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:00",
+          "end": "14:10",
+          "title": "Management of complex diaphyseal fractures",
+          "page": 14,
+          "speakers": [
+            "zaki-idrees"
+          ]
+        },
+        {
+          "start": "14:10",
+          "end": "14:20",
+          "title": "PFN in Hip fractures",
+          "page": 14,
+          "speakers": [
+            "riaz-sheikh"
+          ]
+        },
+        {
+          "start": "14:20",
+          "end": "14:30",
+          "title": "Strategies of Limb saving in severe injuries by Orthopedics",
+          "page": 14,
+          "speakers": [
+            "naseer-ahmad"
+          ]
+        },
+        {
+          "start": "14:30",
+          "end": "14:40",
+          "title": "Floating knee injuries how to deal",
+          "page": 14,
+          "speakers": [
+            "sajid-akhtar"
+          ]
+        },
+        {
+          "start": "14:40",
+          "end": "14:50",
+          "title": "Pain relief without addiction trap-A peripheral approach",
+          "page": 14,
+          "speakers": [
+            "rizwan-haroon"
+          ]
+        },
+        {
+          "start": "14:50",
+          "end": "14:55",
+          "title": "Early Experience of Pelvi-acetabular Surgery in Interior Sindh: Issues and Hurdles",
+          "page": 14,
+          "speakers": [
+            "rashid-muhammad"
+          ]
+        },
+        {
+          "start": "14:55",
+          "end": "15:00",
+          "title": "Randomized controlled trial to compare functional outcomes betweer _ocking compression Plates and Retrograde Intramedullary Nails ir distalfemur fractures",
+          "page": 14,
+          "speakers": [
+            "aimal-sattar"
+          ]
+        },
+        {
+          "start": "15:00",
+          "end": "15:05",
+          "title": "Incidence of knee pain after ILN closed tibia fracture",
+          "page": 14,
+          "speakers": [
+            "majid-hussain"
+          ]
+        },
+        {
+          "start": "15:05",
+          "end": "15:10",
+          "title": "Hip Disarticulation: Clinical Outcomes And Psychological Impact In A Resource-Limited Setting",
+          "page": 14,
+          "speakers": [
+            "syed-abdus-samad"
+          ]
+        },
+        {
+          "start": "15:10",
+          "end": "15:15",
+          "title": "Outcome of femur first strategy in the management of floating hip injuries",
+          "page": 14,
+          "speakers": [
+            "faaiz-ali-shah"
+          ]
+        },
+        {
+          "start": "15:15",
+          "end": "15:20",
+          "title": "Proximal Femoral Nailing in Intertrochanteric and Subtrochanteric Femoral Fractures",
+          "page": 14,
+          "speakers": [
+            "salman-haider-khan"
+          ]
+        },
+        {
+          "start": "15:20",
+          "end": "15:25",
+          "title": "Diagnosing Osteomalacia and Its Incidence in Patients Undergoing Lon one Fracture Fixation at a Tertiary Care Hospital in Pakistan: A Prospectiv Cross-Sectional Study",
+          "page": 14,
+          "speakers": [
+            "rufina-ali"
+          ]
+        },
+        {
+          "start": "15:25",
+          "end": "15:30",
+          "title": "Q & A Session",
+          "page": 14,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-14-00-paediatric-2",
@@ -728,11 +1880,120 @@
       "start": "14:00",
       "end": "15:30",
       "title": "Paediatric 2",
-      "hall": "Hall 3",
+      "hall": "Hall C",
       "track": "Paediatric",
       "type": "Paediatric",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "javed-iqbal",
+        "saeed-jadoon",
+        "salik-kashif",
+        "aslam-mengal",
+        "abbas-ali",
+        "tahir-khan",
+        "asif-paracha",
+        "sarwar-ibne-salam",
+        "umair-nadeem",
+        "abdul-latif-shahid",
+        "mahmoud-felafel"
+      ],
+      "description": "",
+      "programmePage": 18,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "javed-iqbal"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "saeed-jadoon"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "salik-kashif"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:00",
+          "end": "14:10",
+          "title": "Complex Paediatric Deformity: Why Simple Measurements Are Not Enough",
+          "page": 18,
+          "speakers": [
+            "aslam-mengal"
+          ]
+        },
+        {
+          "start": "14:10",
+          "end": "14:20",
+          "title": "Blount Disease: Growth Modulation, Osteotomy or Both?",
+          "page": 18,
+          "speakers": [
+            "abbas-ali"
+          ]
+        },
+        {
+          "start": "14:20",
+          "end": "14:30",
+          "title": "Hip Preservation Surgery in Children and Adolescents",
+          "page": 18,
+          "speakers": [
+            "tahir-khan"
+          ]
+        },
+        {
+          "start": "14:30",
+          "end": "14:40",
+          "title": "Limb Length Discrepancy in Children: Observe, Modulate, Lengthen or Shorten?",
+          "page": 18,
+          "speakers": [
+            "asif-paracha"
+          ]
+        },
+        {
+          "start": "14:40",
+          "end": "14:50",
+          "title": "Osteogenesis Imperfecta: Challenges in Fracture Management and Deformity Reconstruction",
+          "page": 18,
+          "speakers": [
+            "sarwar-ibne-salam"
+          ]
+        },
+        {
+          "start": "14:50",
+          "end": "15:00",
+          "title": "Frugal Innovation: Delivering World-Class Paediatric Orthopaedic Care in Resource-Limited Settings",
+          "page": 18,
+          "speakers": [
+            "umair-nadeem"
+          ]
+        },
+        {
+          "start": "15:00",
+          "end": "15:10",
+          "title": "Debate: Guided Growth Versus Osteotomy for Paediatric Angular Deformity—Which Strategy, and When?",
+          "page": 18,
+          "speakers": [
+            "saeed-jadoon",
+            "abdul-latif-shahid"
+          ]
+        },
+        {
+          "start": "15:10",
+          "end": "15:20",
+          "title": "Treatment of blount disease by TSF",
+          "page": 18,
+          "speakers": [
+            "mahmoud-felafel"
+          ]
+        },
+        {
+          "start": "15:20",
+          "end": "15:30",
+          "title": "Q&A",
+          "page": 18,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-15-30-tea-break",
@@ -744,7 +2005,10 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 7,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "18-15-45-arthroplasty-3",
@@ -752,11 +2016,129 @@
       "start": "15:45",
       "end": "17:15",
       "title": "Arthroplasty 3",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Arthroplasty",
       "type": "Arthroplasty",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "sohail-hafeez",
+        "naeem-ahmed",
+        "m-arif-khan",
+        "bintang-soetjahjo",
+        "amir-qureshi",
+        "muhammad-kazim-rahim",
+        "awal-hakeem",
+        "faseeh-shahab",
+        "imran-bukhari",
+        "muhammad-ahsan-ishfaq",
+        "muhammad-tariq",
+        "bilal-hassan-khan"
+      ],
+      "description": "",
+      "programmePage": 8,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "sohail-hafeez"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "naeem-ahmed"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "m-arif-khan"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:45",
+          "end": "16:00",
+          "title": "Achieving Deep Knee Flexion For Shalat (Islamic Prayer) Following Complex Primary Total Knee Arthroplasty",
+          "page": 8,
+          "speakers": [
+            "bintang-soetjahjo"
+          ]
+        },
+        {
+          "start": "16:00",
+          "end": "16:15",
+          "title": "The Microbiology - Why It Matters (Discuss Biofilm And Bacterial Behaviour That Effects Outcome)",
+          "page": 8,
+          "speakers": [
+            "amir-qureshi"
+          ]
+        },
+        {
+          "start": "16:15",
+          "end": "16:25",
+          "title": "Diagnosing PJl In The Real World - What Is Available In 2026 In Pakistan",
+          "page": 8,
+          "speakers": [
+            "muhammad-kazim-rahim"
+          ]
+        },
+        {
+          "start": "16:25",
+          "end": "16:35",
+          "title": "DAIR Or Revision- Current Recommendation ICM 2025",
+          "page": 8,
+          "speakers": [
+            "awal-hakeem"
+          ]
+        },
+        {
+          "start": "16:35",
+          "end": "16:45",
+          "title": "The Culture Negative PJI - What To Do In Times Of MDRs",
+          "page": 8,
+          "speakers": [
+            "faseeh-shahab"
+          ]
+        },
+        {
+          "start": "16:45",
+          "end": "16:55",
+          "title": "Atypical PJI - What Do You Means By That? (Discuss Mycobacterium And Fungal Infections)",
+          "page": 8,
+          "speakers": [
+            "imran-bukhari"
+          ]
+        },
+        {
+          "start": "16:55",
+          "end": "17:00",
+          "title": "Preoperative Modifiable Factors Influencing Early Recovery After Surgery (ERAS) In Patients Undergoing Total Knee Arthroplasty",
+          "page": 8,
+          "speakers": [
+            "muhammad-ahsan-ishfaq"
+          ]
+        },
+        {
+          "start": "17:00",
+          "end": "17:05",
+          "title": "Prevalence Of Risk Factors For Periprosthetic Joint Infection In Patients Undergoing Total Arthroplasty: A Cross-Sectional Study With Risk Stratification",
+          "page": 8,
+          "speakers": [
+            "muhammad-tariq"
+          ]
+        },
+        {
+          "start": "17:05",
+          "end": "17:10",
+          "title": "Inflammatory Blood Parameters As Indicators Of Post-Operative Infections In Total Knee Arthroplasty",
+          "page": 8,
+          "speakers": [
+            "bilal-hassan-khan"
+          ]
+        },
+        {
+          "start": "17:10",
+          "end": "17:15",
+          "title": "Q&A",
+          "page": 8,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-15-45-trauma-3-pelvis-acetabulum",
@@ -764,11 +2146,117 @@
       "start": "15:45",
       "end": "17:15",
       "title": "Trauma 3 – Pelvis & Acetabulum",
-      "hall": "Hall 2",
-      "track": "Trauma 3 – Pelvis & Acetabulum",
-      "type": "Trauma 3 – Pelvis & Acetabulum",
-      "speakers": [],
-      "description": ""
+      "hall": "Hall B",
+      "track": "Trauma",
+      "type": "Trauma",
+      "speakers": [
+        "umair-nadeem",
+        "mehmood-ul-hassan",
+        "awal-hakeem",
+        "faheem-abbasi",
+        "ismail-hadisoebroto",
+        "muhammad-hanif",
+        "nasir-ahmed",
+        "naveed-baloch",
+        "masood-umer"
+      ],
+      "description": "",
+      "programmePage": 15,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "umair-nadeem"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "mehmood-ul-hassan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "awal-hakeem"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:45",
+          "end": "15:55",
+          "title": "The Golden Hour Reimagined: Precision Resuscitation In Pelvic Ring Disruption",
+          "page": 15,
+          "speakers": [
+            "faheem-abbasi"
+          ]
+        },
+        {
+          "start": "15:55",
+          "end": "16:05",
+          "title": "The Architecture Of Stability: Decoding Pelvic Ring Biomechanics For The Modern Surgeon",
+          "page": 15,
+          "speakers": [
+            "awal-hakeem"
+          ]
+        },
+        {
+          "start": "16:05",
+          "end": "16:15",
+          "title": "Issues And Challenge In Quadrilateral Plate Fractures : Do They Require Special Attention?",
+          "page": 15,
+          "speakers": [
+            "ismail-hadisoebroto"
+          ]
+        },
+        {
+          "start": "16:15",
+          "end": "16:25",
+          "title": "Transverse And T-Type Fractures: Approach Selection And Reduction Strategies",
+          "page": 15,
+          "speakers": [
+            "muhammad-hanif"
+          ]
+        },
+        {
+          "start": "16:25",
+          "end": "16:35",
+          "title": "Crescent Fractures Of Pelvis: Sliver Of The Moon",
+          "page": 15,
+          "speakers": [
+            "nasir-ahmed"
+          ]
+        },
+        {
+          "start": "16:35",
+          "end": "16:45",
+          "title": "MIS/Percutaneous Fixations In Pelviacetabular Trauma",
+          "page": 15,
+          "speakers": [
+            "umair-nadeem"
+          ]
+        },
+        {
+          "start": "16:45",
+          "end": "16:55",
+          "title": "Geriatric And Insufficiency Acetabular Fractures: Management Strategies",
+          "page": 15,
+          "speakers": [
+            "naveed-baloch"
+          ]
+        },
+        {
+          "start": "16:55",
+          "end": "17:05",
+          "title": "Pearls Of Managing Pelvic Trauma",
+          "page": 15,
+          "speakers": [
+            "masood-umer"
+          ]
+        },
+        {
+          "start": "17:05",
+          "end": "17:15",
+          "title": "Q & A Session",
+          "page": 15,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "18-15-45-paediatric-3",
@@ -776,11 +2264,136 @@
       "start": "15:45",
       "end": "17:15",
       "title": "Paediatric 3",
-      "hall": "Hall 3",
+      "hall": "Hall C",
       "track": "Paediatric",
       "type": "Paediatric",
+      "speakers": [
+        "attiq-uz-zaman",
+        "sikandar-hayat",
+        "abbas-ali",
+        "asad-ullah-jan",
+        "nusrat-rasheed",
+        "rana-dilawaiz-nadeem",
+        "sarwar-ibne-salam",
+        "muhammad-mobushir",
+        "muhammad-jamil",
+        "mumtaz-hussain",
+        "salik-kashif"
+      ],
+      "description": "",
+      "programmePage": 19,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "attiq-uz-zaman"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "sikandar-hayat"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "abbas-ali"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:45",
+          "end": "15:55",
+          "title": "Obstetric Brachial Plexus Palsy: Early Assessment, Timing of Surgery and Functional Reconstruction",
+          "page": 19,
+          "speakers": [
+            "asad-ullah-jan"
+          ]
+        },
+        {
+          "start": "15:55",
+          "end": "16:05",
+          "title": "Digital Follow-Up and Remote Monitoring: Can Technology Improve Paediatric Care?",
+          "page": 19,
+          "speakers": [
+            "nusrat-rasheed"
+          ]
+        },
+        {
+          "start": "16:05",
+          "end": "16:15",
+          "title": "Radius ulna fractures in children - what and where to accept and manage",
+          "page": 19,
+          "speakers": [
+            "rana-dilawaiz-nadeem"
+          ]
+        },
+        {
+          "start": "16:15",
+          "end": "16:25",
+          "title": "Congenital Pseudarthrosis of the Tibia: Principles of Biological Reconstruction and Mechanical Stabilization",
+          "page": 19,
+          "speakers": [
+            "sarwar-ibne-salam"
+          ]
+        },
+        {
+          "start": "16:25",
+          "end": "16:35",
+          "title": "Decision-Making in Perthes Disease",
+          "page": 19,
+          "speakers": [
+            "muhammad-mobushir"
+          ]
+        },
+        {
+          "start": "16:35",
+          "end": "16:45",
+          "title": "The Difficult Paediatric Deformity: Lessons from Failed Surgery",
+          "page": 19,
+          "speakers": [
+            "muhammad-jamil"
+          ]
+        },
+        {
+          "start": "16:45",
+          "end": "16:55",
+          "title": "Neuromuscular Hip: Prevention, Surveillance and Salvage",
+          "page": 19,
+          "speakers": [
+            "mumtaz-hussain"
+          ]
+        },
+        {
+          "start": "16:55",
+          "end": "17:05",
+          "title": "Monteggia fracture dislocationmanagment tips and tricks",
+          "page": 19,
+          "speakers": [
+            "salik-kashif"
+          ]
+        },
+        {
+          "start": "17:05",
+          "end": "17:15",
+          "title": "Questions and Answers",
+          "page": 19,
+          "speakers": [],
+          "credit": "All faculty"
+        }
+      ]
+    },
+    {
+      "id": "18-19-00-conference-dinner-rawal-marquee-bani-gala",
+      "date": "2026-12-18",
+      "start": "19:00",
+      "end": "",
+      "title": "Conference Dinner",
+      "hall": "Rawal Marquee, Bani Gala",
+      "track": "Social",
+      "type": "Social",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 8,
+      "venue": "Islamabad",
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "19-07-30-breakfast-session-eight-tables",
@@ -788,11 +2401,14 @@
       "start": "07:30",
       "end": "08:00",
       "title": "Breakfast Session — Eight Tables",
-      "hall": "",
+      "hall": "Kehkshan Hall 3",
       "track": "Breakfast",
       "type": "Breakfast",
       "speakers": [],
-      "description": ""
+      "description": "Eight tables, each with one international faculty member, one local faculty member, and 8–10 participants.",
+      "programmePage": 21,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "19-08-00-free-papers",
@@ -800,11 +2416,314 @@
       "start": "08:00",
       "end": "08:30",
       "title": "Free Papers",
-      "hall": "",
+      "hall": "Hall A",
       "track": "Research",
-      "type": "Research",
-      "speakers": [],
-      "description": ""
+      "type": "Free papers",
+      "speakers": [
+        "israr-ahmad",
+        "amer-kamran",
+        "zeeshan-khan-nazim",
+        "hasnain-ali",
+        "zubair-shah",
+        "sunnia-shams",
+        "sidra-tul-zaitoon",
+        "sajid-akhtar",
+        "muhammad-taimur-khan"
+      ],
+      "description": "",
+      "programmePage": 21,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "israr-ahmad"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "amer-kamran"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Assessment Of Patient Satisfaction After Limb Length Discrepancy In Cases Of Total Hip Replacement",
+          "page": 21,
+          "speakers": [
+            "zeeshan-khan-nazim"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Coronal Alignment Preservation is associated with superior early functional outcomes and Early Functional Outcomes following Total Knee Arthroplasty: A Prospective Cohort Study",
+          "page": 21,
+          "speakers": [
+            "hasnain-ali"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Burden And Temporal Trends Of Knee Osteoarthritis In South ASIA, 1990-2021: A Global Burden Of Disease Study",
+          "page": 21,
+          "speakers": [
+            "zubair-shah"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Robot-Assisted vs Conventional Total Knee Arthroplasty: A Prospective Observational Study of Clinical and Functional Outcomes",
+          "page": 21,
+          "speakers": [
+            "sunnia-shams"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "Impact Of Preoperative Flexion Contracture Severity On Early Outcomes After Total Knee Arthroplasty",
+          "page": 21,
+          "speakers": [
+            "sidra-tul-zaitoon"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Sleep Quality After Total Knee Arthroplasty: A Systematic Review And Meta-Analysis Of Postoperative Trajectories And Robotic-Assisted Versus Conventional Techniques",
+          "page": 21,
+          "speakers": [
+            "sajid-akhtar"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "The effectiveness of surgical management in knee flexion contracture in primary total knee arthroplasty",
+          "page": 21,
+          "speakers": [
+            "muhammad-taimur-khan"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 21,
+          "speakers": []
+        }
+      ]
+    },
+    {
+      "id": "19-08-00-free-papers-hall-b",
+      "date": "2026-12-19",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Free Papers",
+      "hall": "Hall B",
+      "track": "Research",
+      "type": "Free papers",
+      "speakers": [
+        "m-saeed",
+        "awais-wali",
+        "syed-ali-raza",
+        "atif-ali",
+        "sobia-aziz",
+        "ljaz-ahmad",
+        "zahir-khan",
+        "muhammad-waqar",
+        "muhammad-uzair-iqbal"
+      ],
+      "description": "",
+      "programmePage": 27,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "m-saeed"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "awais-wali"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Comparison Of Early Functional Outcomes Of Robotic-Assisted Versus Conventional Total Knee Arthroplasty: A Multicentric Prospective Study",
+          "page": 27,
+          "speakers": [
+            "syed-ali-raza"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Farly Clinical Outcomes of Medial Unicondylar Knee Replacement fo solated Medial Compartment Osteoarthritis: A Case Series of 15 Patients ai Ghurki Trust Teaching Hospital",
+          "page": 27,
+          "speakers": [
+            "atif-ali"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Total Knee Arthroplasty In Advanced Knee Osteoarthritis With Coexisting Tibial Stress Fracture: Assessment Of Clinical And Functional Outcomes",
+          "page": 27,
+          "speakers": [
+            "sobia-aziz"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Cost-Utility Analysis of Enhanced Recovery After Surgery (ERAS) Protocols in Total Hip and Knee Arthroplasty in a Lower-Middle-Income Country A Prospective Comparative Study from Pakistan",
+          "page": 27,
+          "speakers": [
+            "ljaz-ahmad"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "Serum INTERLEUKIN-6 And Systemic Immune-Inflammation Index In Relation To Rheumatoid Arthritis Activity, Joint Damage, And Disability",
+          "page": 27,
+          "speakers": [
+            "zahir-khan"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Sleep Quality and Its Associated Factors Following Total Knee Arthroplasty: A Cross-Sectional Study",
+          "page": 27,
+          "speakers": [
+            "muhammad-waqar"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "Comparison Of Anterior Knee Pain In Total Knee Arthroplasty Patients With And Without Patellar Resurfacing",
+          "page": 27,
+          "speakers": [
+            "muhammad-uzair-iqbal"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 27,
+          "speakers": []
+        }
+      ]
+    },
+    {
+      "id": "19-08-00-free-papers-hall-c",
+      "date": "2026-12-19",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Free Papers",
+      "hall": "Hall C",
+      "track": "Research",
+      "type": "Free papers",
+      "speakers": [
+        "muhammad-waqar",
+        "sohail-rehman",
+        "muhammad-taimur-khan",
+        "javed-iqbal",
+        "sajjad-hussain",
+        "abdus-salam",
+        "asghar-khan",
+        "sajad-ahmed",
+        "muhammad-suliman-sajid"
+      ],
+      "description": "",
+      "programmePage": 33,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-waqar"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "sohail-rehman"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Shortterm Outcomes Of Clinically Selected Arthroscopically Repair And Conservative Management Of Posterior Meniscal Root Tears In Young Adults",
+          "page": 33,
+          "speakers": [
+            "muhammad-taimur-khan"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Outcomes of single -stage bi-cruciate reconstruction with ipsilateral limb autograft.",
+          "page": 33,
+          "speakers": [
+            "javed-iqbal"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Mini open screw fixation of tibial Posterior Cruciate Ligament avulsion fractures: clinical and radiological outcomes from case series",
+          "page": 33,
+          "speakers": [
+            "sajjad-hussain"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Comparative Cohort Study",
+          "page": 33,
+          "speakers": [
+            "abdus-salam"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "Mieingal Antehon draciate yi ament spectistruchor Std sy Crom Pakistan",
+          "page": 33,
+          "speakers": [
+            "asghar-khan"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "All-Inside versus Inside-Out Suture Techniques in Arthroscopic Meniscal Repair: A Comparative Analysis in Athletes.",
+          "page": 33,
+          "speakers": [
+            "sajad-ahmed"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "Comparative Effectiveness of Braided vs. Triplicate Hamstring Graft for Primary ACL Reconstruction: A Prospective Cohort Study",
+          "page": 33,
+          "speakers": [
+            "muhammad-suliman-sajid"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 33,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-08-30-spine-1",
@@ -812,23 +2731,268 @@
       "start": "08:30",
       "end": "10:15",
       "title": "Spine 1",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Spine",
       "type": "Spine",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "zheng-zhaomin",
+        "bimal-kumar",
+        "mazhar-ali-ch",
+        "ibrahim-farooq-pasha",
+        "md-shah-alam",
+        "kenneth-cheung",
+        "asad-qureshi",
+        "m-arif-khan",
+        "abdul-satar",
+        "samir-kabir",
+        "rizwan-akram"
+      ],
+      "description": "",
+      "programmePage": 22,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "zheng-zhaomin"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "bimal-kumar"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "mazhar-ali-ch"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "The Changing Philosophy of Degenerative Cervical Spine Surgery: Evidence-Based Intervention, Motion Preservation and Minimally Invasive Techniques",
+          "page": 22,
+          "speakers": [
+            "ibrahim-farooq-pasha"
+          ]
+        },
+        {
+          "start": "08:40",
+          "end": "08:50",
+          "title": "Cervical Canal Stenosis: Contemporary Surgical Strategies and Decision-Making",
+          "page": 22,
+          "speakers": [
+            "md-shah-alam"
+          ]
+        },
+        {
+          "start": "08:50",
+          "end": "09:05",
+          "title": "20 years experience in the study of degenerative disc disease: what have I learnt?",
+          "page": 22,
+          "speakers": [
+            "kenneth-cheung"
+          ]
+        },
+        {
+          "start": "09:05",
+          "end": "09:20",
+          "title": "Is Fusion Overused in Modern Spine Surgery?",
+          "page": 22,
+          "speakers": [
+            "asad-qureshi"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "Adult Degenerative Scoliosis: Decompression, Short Fusion or Long-Segment Reconstruction?",
+          "page": 22,
+          "speakers": [
+            "m-arif-khan"
+          ]
+        },
+        {
+          "start": "09:30",
+          "end": "09:40",
+          "title": "Adult Isthmic and Degenerative Spondylolisthesis: Contemporary Surgical Strategies",
+          "page": 22,
+          "speakers": [
+            "abdul-satar"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "What have we learned from the history of endoscopic spine surgery",
+          "page": 22,
+          "speakers": [
+            "zheng-zhaomin"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Full-Endoscopic Interlaminar and Transforaminal Approaches: Mastering the Surgical Corridor",
+          "page": 22,
+          "speakers": [
+            "samir-kabir"
+          ]
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "The Endoscopic Debate: Uniportal or Biportal - Is There a Superior Technique?",
+          "page": 22,
+          "speakers": [
+            "rizwan-akram"
+          ]
+        },
+        {
+          "start": "10:10",
+          "end": "10:15",
+          "title": "Q&A",
+          "page": 22,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-08-30-sports-1",
       "date": "2026-12-19",
       "start": "08:30",
       "end": "10:15",
-      "title": "Sports 1",
-      "hall": "Hall 2",
+      "title": "Sports 1 – Knee",
+      "hall": "Hall B",
       "track": "Sports",
       "type": "Sports",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "khalid-mehmud-shah",
+        "javed-iqbal",
+        "qaisar-azeem",
+        "zahid-askar",
+        "kazim-nijad",
+        "sajjad-orakzai",
+        "osama-bin-saeed",
+        "aamir-sohail",
+        "yasir-hussain",
+        "aamir-kamran",
+        "muhammad-waqar",
+        "umer-butt",
+        "m-sufyan"
+      ],
+      "description": "",
+      "programmePage": 28,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "khalid-mehmud-shah"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "javed-iqbal"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "qaisar-azeem"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "The Future: Bio-engineering in Artificial Meniscus \" From Allograft to Aritificial Meniscus: where we are heading?",
+          "page": 28,
+          "speakers": [
+            "zahid-askar"
+          ]
+        },
+        {
+          "start": "08:40",
+          "end": "08:50",
+          "title": "Meniscal Root Repair- Why to Do and How to Do",
+          "page": 28,
+          "speakers": [
+            "kazim-nijad"
+          ]
+        },
+        {
+          "start": "08:50",
+          "end": "09:00",
+          "title": "Meniscus Extrusion: From Recognition To Restoration",
+          "page": 28,
+          "speakers": [
+            "sajjad-orakzai"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Meniscus Ramp Lesion: the lesion you cant afford to miss",
+          "page": 28,
+          "speakers": [
+            "osama-bin-saeed"
+          ]
+        },
+        {
+          "start": "09:10",
+          "end": "09:20",
+          "title": "Graft Choice and Preparation Technique For ACL Reconstruction",
+          "page": 28,
+          "speakers": [
+            "aamir-sohail"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "Next Generation Hamstring Graft",
+          "page": 28,
+          "speakers": [
+            "yasir-hussain"
+          ]
+        },
+        {
+          "start": "09:30",
+          "end": "09:40",
+          "title": "The Young Athletes ACL: Current Concepts and Paediatric and Adolescent ACL Reconstruction",
+          "page": 28,
+          "speakers": [
+            "aamir-kamran"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "Anterolateral augmentation: who really needs it?",
+          "page": 28,
+          "speakers": [
+            "muhammad-waqar"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Revision ACL - Art of Perfection",
+          "page": 28,
+          "speakers": [
+            "umer-butt"
+          ]
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "Multiligament Knee: Strategic planning and Outcomes",
+          "page": 28,
+          "speakers": [
+            "m-sufyan"
+          ]
+        },
+        {
+          "start": "10:10",
+          "end": "10:15",
+          "title": "Q&A",
+          "page": 28,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-08-30-h-ul-1",
@@ -836,11 +3000,113 @@
       "start": "08:30",
       "end": "10:15",
       "title": "H&UL 1",
-      "hall": "Hall 3",
+      "hall": "Hall C",
       "track": "Hand & Upper Limb",
       "type": "Hand & Upper Limb",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "khalid-masood",
+        "m-siraj",
+        "asad-ullah-jan",
+        "tahseen-cheema",
+        "kamran-ahmed",
+        "haseeb-hassan",
+        "shoaib-javed",
+        "haroon-rashid",
+        "margret-fok",
+        "alamzaib",
+        "rafeeq"
+      ],
+      "description": "",
+      "programmePage": 34,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "khalid-masood"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "m-siraj"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "asad-ullah-jan"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Pathophysiology and management of SNAC.\"Early and late presentations.",
+          "page": 34,
+          "speakers": [
+            "tahseen-cheema"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:20",
+          "title": "\"Late-presenting fractures should be simply fixed rather than grafted.\"",
+          "page": 34,
+          "speakers": [
+            "kamran-ahmed"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "\"Percutaneous screw fixation is superior to ORIF for all displaced fractures. \"Debate",
+          "page": 34,
+          "speakers": [
+            "haseeb-hassan",
+            "shoaib-javed"
+          ]
+        },
+        {
+          "start": "09:30",
+          "end": "09:40",
+          "title": "Can undisplaced waist fractures be treated in a cast, or should all be fixed?\"",
+          "page": 34,
+          "speakers": [
+            "haroon-rashid"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "Scaphoid non-union: how do I do it",
+          "page": 34,
+          "speakers": [
+            "margret-fok"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Ligament injuries in distal radius fractures",
+          "page": 34,
+          "speakers": [
+            "margret-fok"
+          ]
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "All scaphoid non-unions require surgical intervention. Debate",
+          "page": 34,
+          "speakers": [
+            "alamzaib",
+            "rafeeq"
+          ]
+        },
+        {
+          "start": "10:10",
+          "end": "10:15",
+          "title": "Q&A",
+          "page": 34,
+          "speakers": [],
+          "credit": "All faculty"
+        }
+      ]
     },
     {
       "id": "19-10-15-tea-break",
@@ -852,19 +3118,63 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 22,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "19-10-30-plenary-session",
       "date": "2026-12-19",
       "start": "10:30",
       "end": "11:00",
-      "title": "Plenary Session",
-      "hall": "",
+      "title": "Plenary Session 2",
+      "hall": "Hall B",
       "track": "Plenary",
       "type": "Plenary",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "shahab-uddin",
+        "ghulam-mehboob",
+        "israr-ahmad",
+        "in-ho-jeon",
+        "zaki-idrees"
+      ],
+      "description": "",
+      "programmePage": 29,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "shahab-uddin"
+        },
+        {
+          "role": "Chair",
+          "speaker": "ghulam-mehboob"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "israr-ahmad"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "10:30",
+          "end": "10:45",
+          "title": "Complex elbow trauma: How to avoid complications and management of sequelae",
+          "page": 29,
+          "speakers": [
+            "in-ho-jeon"
+          ]
+        },
+        {
+          "start": "10:45",
+          "end": "11:00",
+          "title": "Geriatric fracture care in Pakistan",
+          "page": 29,
+          "speakers": [
+            "zaki-idrees"
+          ]
+        }
+      ]
     },
     {
       "id": "19-11-00-spine-2",
@@ -872,11 +3182,138 @@
       "start": "11:00",
       "end": "13:00",
       "title": "Spine 2",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Spine",
       "type": "Spine",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "kenneth-cheung",
+        "m-zahid-khan",
+        "khizar-ghalib",
+        "zheng-zhaomin",
+        "atiq-durrani",
+        "yudha-mathan",
+        "waseem-afzal",
+        "m-ayaz-khan",
+        "abdullah-shah",
+        "mian-hanif",
+        "akbar-jalil-zubairi",
+        "muhammad-talha"
+      ],
+      "description": "",
+      "programmePage": 23,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "kenneth-cheung"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "m-zahid-khan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "khizar-ghalib"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "11:00",
+          "end": "11:15",
+          "title": "Halo gravity traction - a practical option for severe complex Spine deformity:",
+          "page": 23,
+          "speakers": [
+            "zheng-zhaomin"
+          ]
+        },
+        {
+          "start": "11:15",
+          "end": "11:30",
+          "title": "The Alignment Paradox in Spinal deformity: Can Overcorrection Be as Harmful as Undercorrection?",
+          "page": 23,
+          "speakers": [
+            "atiq-durrani"
+          ]
+        },
+        {
+          "start": "11:30",
+          "end": "11:40",
+          "title": "Less Invasive Double incision approach for Scoliosis Correction",
+          "page": 23,
+          "speakers": [
+            "yudha-mathan"
+          ]
+        },
+        {
+          "start": "11:40",
+          "end": "11:50",
+          "title": "Sagittal Balance and Spinopelvic Parameters: Their Impact on Clinical Outcomes",
+          "page": 23,
+          "speakers": [
+            "waseem-afzal"
+          ]
+        },
+        {
+          "start": "11:50",
+          "end": "12:00",
+          "title": "Pedicle Subtraction Osteotomy vs. Vertebral Column Resection: Choosing the Right Correction Strategy",
+          "page": 23,
+          "speakers": [
+            "m-ayaz-khan"
+          ]
+        },
+        {
+          "start": "12:00",
+          "end": "12:10",
+          "title": "AIS Correction Techniques",
+          "page": 23,
+          "speakers": [
+            "abdullah-shah"
+          ]
+        },
+        {
+          "start": "12:10",
+          "end": "12:20",
+          "title": "Junctional Failure and Proximal Junctional Kyphosis: Prevention and Management",
+          "page": 23,
+          "speakers": [
+            "mian-hanif"
+          ]
+        },
+        {
+          "start": "12:20",
+          "end": "12:30",
+          "title": "Neuromonitoring in Complex Deformity Surgery: What to Do When the Signals Disappear?",
+          "page": 23,
+          "speakers": [
+            "akbar-jalil-zubairi"
+          ]
+        },
+        {
+          "start": "12:30",
+          "end": "12:40",
+          "title": "Magnetically controlled growing rod in the management of early onset scoliosis",
+          "page": 23,
+          "speakers": [
+            "kenneth-cheung"
+          ]
+        },
+        {
+          "start": "12:40",
+          "end": "12:50",
+          "title": "Early Intervention or Watchful Waiting? Defining the Optimal Timing of Surgery in Congenital Scoliosis",
+          "page": 23,
+          "speakers": [
+            "muhammad-talha"
+          ]
+        },
+        {
+          "start": "12:50",
+          "end": "13:00",
+          "title": "Q&A",
+          "page": 23,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-11-00-sports-2",
@@ -884,11 +3321,172 @@
       "start": "11:00",
       "end": "13:00",
       "title": "Sports 2",
-      "hall": "Hall 2",
+      "hall": "Hall B",
       "track": "Sports",
       "type": "Sports",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "umer-butt",
+        "sajjad-orakzai",
+        "muhammad-waqar",
+        "nadeem-chaudry",
+        "khalid-mesud",
+        "sanaullah",
+        "mian-javed-lqbal",
+        "dil-bagh-ali-shah",
+        "haseeb-hussain",
+        "naveed-juman",
+        "waseem-anwar",
+        "mustafa-javed",
+        "yasir-khan",
+        "shoaib-javed",
+        "m-sufyan",
+        "zahid-askar",
+        "r-khalid-masud"
+      ],
+      "description": "",
+      "programmePage": 30,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "umer-butt"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "sajjad-orakzai"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-waqar"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "11:00",
+          "end": "11:10",
+          "title": "360 degree laberal tears: How are they different?",
+          "page": 30,
+          "speakers": [
+            "nadeem-chaudry"
+          ]
+        },
+        {
+          "start": "11:10",
+          "end": "11:20",
+          "title": "My way of Arthroscopic Management of Bony Bankart.",
+          "page": 30,
+          "speakers": [
+            "khalid-mesud"
+          ]
+        },
+        {
+          "start": "11:20",
+          "end": "11:30",
+          "title": "Failed Bankart Repair : Why does it Fail and how do we fix It.",
+          "page": 30,
+          "speakers": [
+            "sanaullah"
+          ]
+        },
+        {
+          "start": "11:30",
+          "end": "11:40",
+          "title": "Posterosuperior Rotator Cuff Tear: Ten Steps to Address the Issue Effectively",
+          "page": 30,
+          "speakers": [
+            "mian-javed-lqbal"
+          ]
+        },
+        {
+          "start": "11:40",
+          "end": "11:50",
+          "title": "Margin Convergence and SCR In massive Rotator Cuff tear",
+          "page": 30,
+          "speakers": [
+            "dil-bagh-ali-shah"
+          ]
+        },
+        {
+          "start": "11:50",
+          "end": "12:00",
+          "title": "LD Transfer for Massive Irrepairable Cuff Tear: Giving Back Motion",
+          "page": 30,
+          "speakers": [
+            "haseeb-hussain"
+          ]
+        },
+        {
+          "start": "12:00",
+          "end": "12:10",
+          "title": "Decision making in rotator cuff tears. Evidence based practice",
+          "page": 30,
+          "speakers": [
+            "naveed-juman"
+          ]
+        },
+        {
+          "start": "12:10",
+          "end": "12:20",
+          "title": "Slap Tears : Road to Success",
+          "page": 30,
+          "speakers": [
+            "waseem-anwar"
+          ]
+        },
+        {
+          "start": "12:20",
+          "end": "12:30",
+          "title": "Current trends in management of pectorails major rupture",
+          "page": 30,
+          "speakers": [
+            "mustafa-javed"
+          ]
+        },
+        {
+          "start": "12:30",
+          "end": "12:40",
+          "title": "Management of primary frozen shoulder: to release?, to inject?, or to send to physio?",
+          "page": 30,
+          "speakers": [
+            "yasir-khan"
+          ]
+        },
+        {
+          "start": "12:40",
+          "end": "12:45",
+          "title": "Why does it work? - Biomechanics",
+          "page": 30,
+          "speakers": [
+            "shoaib-javed"
+          ]
+        },
+        {
+          "start": "12:45",
+          "end": "12:50",
+          "title": "How do we do it safely? — Open surgical technique",
+          "page": 30,
+          "speakers": [
+            "m-sufyan"
+          ]
+        },
+        {
+          "start": "12:50",
+          "end": "12:55",
+          "title": "How can we improve it? — Arthroscopic evolution",
+          "page": 30,
+          "speakers": [
+            "zahid-askar"
+          ]
+        },
+        {
+          "start": "12:55",
+          "end": "13:00",
+          "title": "Where are we going? — Debate and future directions",
+          "page": 30,
+          "speakers": [
+            "r-khalid-masud"
+          ]
+        }
+      ]
     },
     {
       "id": "19-11-00-h-ul-2",
@@ -896,11 +3494,160 @@
       "start": "11:00",
       "end": "13:00",
       "title": "H&UL 2",
-      "hall": "Hall 3",
+      "hall": "Hall C",
       "track": "Hand & Upper Limb",
       "type": "Hand & Upper Limb",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "tehseen-cheema",
+        "rizwan-haroon",
+        "baqir-hussain",
+        "tahseen-cheema",
+        "khalid-masood",
+        "baqi-hussain",
+        "asad-ullah-jan",
+        "m-siraj",
+        "awais-wali",
+        "m-ismail",
+        "shah-fahad",
+        "shahzaeb-solangi",
+        "aman-ullah-khan-kakar",
+        "nauman-hussain"
+      ],
+      "description": "",
+      "programmePage": 35,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "tehseen-cheema"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "rizwan-haroon"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "baqir-hussain"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "11:00",
+          "end": "11:30",
+          "title": "Immediate nerve repair is appropriate in high-velocity firearm injuries involving Brachial plexus.\"",
+          "page": 35,
+          "speakers": [
+            "tahseen-cheema"
+          ]
+        },
+        {
+          "start": "11:30",
+          "end": "11:50",
+          "title": "Late presentations beyond 12 months should not be offered surgery or have any option to get the functionality",
+          "page": 35,
+          "speakers": [
+            "khalid-masood"
+          ]
+        },
+        {
+          "start": "11:50",
+          "end": "12:00",
+          "title": "\"Early exploration within days is superior to delayed reconstruction.\" An acute traction injury with a flail limb and Horner's syndrome. Debate",
+          "page": 35,
+          "speakers": [
+            "baqi-hussain",
+            "asad-ullah-jan"
+          ]
+        },
+        {
+          "start": "12:00",
+          "end": "12:10",
+          "title": "Restoration of Elbow Flexion Following Brachial Plexus Injury: Nerve Transfers, Muscle Transfers and Tendon Transfers - A Comprehensive Approach to Functional Reconstruction.",
+          "page": 35,
+          "speakers": [
+            "m-siraj"
+          ]
+        },
+        {
+          "start": "12:10",
+          "end": "12:20",
+          "title": "Surgery should be offered at 3 months if no biceps recovers in OBPI",
+          "page": 35,
+          "speakers": [
+            "awais-wali",
+            "m-ismail"
+          ]
+        },
+        {
+          "start": "12:20",
+          "end": "12:25",
+          "title": "Age at Surgical Presentation and Its Association with Procedure Choice in Obstetric Brachial Plexus Palsy: A Retrospective, Registry-Based Cohort Study at a Tertiary Care Hospital in Pakistan",
+          "page": 35,
+          "speakers": [
+            "shah-fahad"
+          ]
+        },
+        {
+          "start": "12:25",
+          "end": "12:30",
+          "title": "Percutaneous Fixation For Displaced Colles Fractures; A Practical Insight From A Public Hospital",
+          "page": 35,
+          "speakers": [
+            "shahzaeb-solangi"
+          ]
+        },
+        {
+          "start": "12:30",
+          "end": "12:35",
+          "title": "Outcome of Distal Radius Intra-articular Fracture Managed by Ilizarov Ligamentotaxis",
+          "page": 35,
+          "speakers": [
+            "aman-ullah-khan-kakar"
+          ]
+        },
+        {
+          "start": "12:35",
+          "end": "12:40",
+          "title": "Tendon Transfer Outcomes In Radial Nerve Injury: A Descriptive Case Series",
+          "page": 35,
+          "speakers": [
+            "nauman-hussain"
+          ]
+        },
+        {
+          "start": "12:40",
+          "end": "12:45",
+          "title": "Our Experience with Nerve Transfer in Birth Palsy at Lady Reading Hospital, Peshawar",
+          "page": 35,
+          "speakers": [
+            "m-ismail"
+          ]
+        },
+        {
+          "start": "12:45",
+          "end": "12:50",
+          "title": "Clinical Outcomes Of Humeral Derotation Osteotomy In Obstetric Brachial Plexus Palsy: A Retrospective Cohort Study .",
+          "page": 35,
+          "speakers": [
+            "asad-ullah-jan"
+          ]
+        },
+        {
+          "start": "12:50",
+          "end": "12:55",
+          "title": "Double Fascicular Nerve Transfer for Elbow Flexion After Traumatic Upper Brachial Plexus Injury: Outcomes From a Lower-Middle-Income Country",
+          "page": 35,
+          "speakers": [
+            "baqir-hussain"
+          ]
+        },
+        {
+          "start": "12:55",
+          "end": "13:00",
+          "title": "Q&A",
+          "page": 35,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-13-00-lunch",
@@ -912,43 +3659,442 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 23,
+      "faculty": [],
+      "presentations": []
+    },
+    {
+      "id": "19-13-00-poster-exhibition",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "14:00",
+      "title": "Poster Exhibition",
+      "hall": "",
+      "track": "Posters",
+      "type": "Posters",
+      "speakers": [
+        "shabir-khattak"
+      ],
+      "description": "",
+      "programmePage": 23,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "shabir-khattak"
+        }
+      ],
+      "presentations": []
     },
     {
       "id": "19-14-00-spine-3",
       "date": "2026-12-19",
       "start": "14:00",
-      "end": "15:30",
-      "title": "Spine 3",
-      "hall": "Hall 1",
+      "end": "14:45",
+      "title": "Spine 3, Part I – Spinal Infection",
+      "hall": "Hall A",
       "track": "Spine",
       "type": "Spine",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "amer-aziz",
+        "abdullah-shah",
+        "imran-shinwari",
+        "tariq-sohail",
+        "kenneth-cheung"
+      ],
+      "description": "",
+      "programmePage": 24,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "amer-aziz"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "abdullah-shah"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "imran-shinwari"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:00",
+          "end": "14:15",
+          "title": "Thoracolumbar TB: Which approach is best? Posterior-only, Anterior or combined",
+          "page": 24,
+          "speakers": [
+            "amer-aziz"
+          ]
+        },
+        {
+          "start": "14:15",
+          "end": "14:30",
+          "title": "Implant Associated Spinal Infections: When to Retain, Revise or Remove Implants?",
+          "page": 24,
+          "speakers": [
+            "tariq-sohail"
+          ]
+        },
+        {
+          "start": "14:30",
+          "end": "14:40",
+          "title": "The Hong Kong Operation for the management of TB Spine.",
+          "page": 24,
+          "speakers": [
+            "kenneth-cheung"
+          ]
+        },
+        {
+          "start": "14:40",
+          "end": "14:45",
+          "title": "Q&A",
+          "page": 24,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-14-00-sports-3-sicot",
       "date": "2026-12-19",
       "start": "14:00",
       "end": "15:30",
-      "title": "Sports 3 / SICOT",
-      "hall": "Hall 2",
+      "title": "Sports 3",
+      "hall": "Hall B",
       "track": "Sports",
       "type": "Sports",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "zahid-askar",
+        "waseem-anwar",
+        "mustafa-javed",
+        "khalid-mehmud-shah",
+        "malik-javed-lqbal",
+        "aman-ullah",
+        "qaiser-azeem",
+        "kamran-butt",
+        "shoaib-javed",
+        "tahir-khan",
+        "in-ho-jeon"
+      ],
+      "description": "",
+      "programmePage": 31,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "zahid-askar"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "waseem-anwar"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "mustafa-javed"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:00",
+          "end": "14:10",
+          "title": "uture Impact of Al longevity medicine and Regenerative Medicine o Irthroscopic Orthopedics- Evolution from Mechanical Surgery to Biologic joint Preservation",
+          "page": 31,
+          "speakers": [
+            "khalid-mehmud-shah"
+          ]
+        },
+        {
+          "start": "14:10",
+          "end": "14:20",
+          "title": "Biological augmentation of Meniscal Repair: what does the Evidence Says?",
+          "page": 31,
+          "speakers": [
+            "malik-javed-lqbal"
+          ]
+        },
+        {
+          "start": "14:20",
+          "end": "14:30",
+          "title": "Management of Osteochondro Lesion through Osteochondral Autogradt transfer system",
+          "page": 31,
+          "speakers": [
+            "aman-ullah"
+          ]
+        },
+        {
+          "start": "14:30",
+          "end": "14:40",
+          "title": "\"Microfractures For Osteochondritis Dissecans: Is it still relevant",
+          "page": 31,
+          "speakers": [
+            "qaiser-azeem"
+          ]
+        },
+        {
+          "start": "14:40",
+          "end": "14:50",
+          "title": "Elbow Arthroscopy: Expanding the frontiers of minimally invasive surgery",
+          "page": 31,
+          "speakers": [
+            "kamran-butt"
+          ]
+        },
+        {
+          "start": "14:50",
+          "end": "15:00",
+          "title": "Advancing Elbow surgery in resource limited settings",
+          "page": 31,
+          "speakers": [
+            "shoaib-javed"
+          ]
+        },
+        {
+          "start": "15:00",
+          "end": "15:10",
+          "title": "Hip Arthroscopy : What Comes Next?",
+          "page": 31,
+          "speakers": [
+            "tahir-khan"
+          ]
+        },
+        {
+          "start": "15:10",
+          "end": "15:20",
+          "title": "Arthroscopic Management for Stiff Elbow",
+          "page": 31,
+          "speakers": [
+            "in-ho-jeon"
+          ]
+        },
+        {
+          "start": "15:20",
+          "end": "15:30",
+          "title": "Q&A",
+          "page": 31,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-14-00-oncology-1",
       "date": "2026-12-19",
       "start": "14:00",
       "end": "15:30",
-      "title": "Oncology 1",
-      "hall": "Hall 3",
+      "title": "Oncology Session 1",
+      "hall": "Hall C",
       "track": "Oncology",
       "type": "Oncology",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "sohail-hafeez",
+        "yang-guk-chung",
+        "bilal-shafiq",
+        "mah-rukh-akhtar",
+        "masood-umer",
+        "muhammad-mannan-ali-khan",
+        "khalil-khatri",
+        "ali-jillani",
+        "atif-rana",
+        "ilyas-rafi",
+        "mumtaz-chohan",
+        "zeeshan-khan",
+        "muhammad-ibrahim",
+        "badar-sahito",
+        "faraz-anwar",
+        "ali-ijaz"
+      ],
+      "description": "",
+      "programmePage": 36,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "sohail-hafeez"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "yang-guk-chung"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "bilal-shafiq"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:00",
+          "end": "14:04",
+          "title": "Management and outcomes of multicentric giant cell tumors: a case series incorporating denosumab therapy",
+          "page": 36,
+          "speakers": [
+            "mah-rukh-akhtar"
+          ]
+        },
+        {
+          "start": "14:04",
+          "end": "14:08",
+          "title": "Data outcomes from a hospital based orthopedic tumor registry of karachi, pakistan",
+          "page": 36,
+          "speakers": [
+            "masood-umer"
+          ]
+        },
+        {
+          "start": "14:08",
+          "end": "14:12",
+          "title": "Role of neoadjuvant Denosumab in Pathological fracture associated giant cell tumor of bone: A retrospective case series.",
+          "page": 36,
+          "speakers": [
+            "muhammad-mannan-ali-khan"
+          ]
+        },
+        {
+          "start": "14:12",
+          "end": "14:15",
+          "title": "Q&A",
+          "page": 36,
+          "speakers": []
+        },
+        {
+          "start": "14:15",
+          "end": "14:23",
+          "title": "Fundamentals & oncologic golden rules of biopsy",
+          "page": 36,
+          "speakers": [
+            "khalil-khatri"
+          ]
+        },
+        {
+          "start": "14:23",
+          "end": "14:31",
+          "title": "Bone Biopsy... How i do it?",
+          "page": 36,
+          "speakers": [
+            "yang-guk-chung"
+          ]
+        },
+        {
+          "start": "14:31",
+          "end": "14:45",
+          "title": "Debate: Biopsy should be performed only by ortho oncologist Biopsy by interventional radiologist is the way to go.",
+          "page": 36,
+          "speakers": [
+            "ali-jillani",
+            "atif-rana"
+          ]
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Panel discussion: Biopsy before treatment of giant cell tumor, PET scans in sarcoma staging, indications for upfront amputation, and frozen section",
+          "page": 36,
+          "moderator": "zeeshan-khan",
+          "speakers": [
+            "yang-guk-chung",
+            "ilyas-rafi",
+            "mumtaz-chohan",
+            "masood-umer"
+          ]
+        },
+        {
+          "start": "15:00",
+          "end": "15:08",
+          "title": "Invited Talk Evaluation and pre-op planning of a lytic bone lesion in an elderly.",
+          "page": 36,
+          "speakers": [
+            "muhammad-ibrahim"
+          ]
+        },
+        {
+          "start": "15:08",
+          "end": "15:16",
+          "title": "Invited Talk Site-specific surgical planning for MBD",
+          "page": 36,
+          "speakers": [
+            "badar-sahito"
+          ]
+        },
+        {
+          "start": "15:16",
+          "end": "15:30",
+          "title": "Debate: Isolated metastatic lesion in P2 pelvis region: wide resection vs. AORIF",
+          "page": 36,
+          "speakers": [
+            "faraz-anwar",
+            "ali-ijaz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19-14-45-spine-3-part-ii-spinal-trauma-hall-a",
+      "date": "2026-12-19",
+      "start": "14:45",
+      "end": "15:30",
+      "title": "Spine 3, Part II – Spinal Trauma",
+      "hall": "Hall A",
+      "track": "Spine",
+      "type": "Spine",
+      "speakers": [
+        "md-shah-alam",
+        "yudha-mathan",
+        "samir-kabir",
+        "bimal-kumar",
+        "sohail-rafi",
+        "m-zahid-khan"
+      ],
+      "description": "",
+      "programmePage": 24,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "md-shah-alam"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "yudha-mathan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "samir-kabir"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "14:45",
+          "end": "14:55",
+          "title": "Posterior C1-C2 Fixation: Evolution of Surgical Techniques, Biomechanics and Clinical Outcomes",
+          "page": 24,
+          "speakers": [
+            "bimal-kumar"
+          ]
+        },
+        {
+          "start": "14:55",
+          "end": "15:10",
+          "title": "From Acute Injury to Neglected Deformity: Anterior-Only Surgical Strategies for Subaxial Cervical Spine Trauma.",
+          "page": 24,
+          "speakers": [
+            "md-shah-alam"
+          ]
+        },
+        {
+          "start": "15:10",
+          "end": "15:20",
+          "title": "Short-Segment or Long-Segment Fixation in TL Fractures: Finding the Optimal Balance Between Stability and Motion Preservation",
+          "page": 24,
+          "speakers": [
+            "sohail-rafi"
+          ]
+        },
+        {
+          "start": "15:20",
+          "end": "15:30",
+          "title": "Technical masterclass: Lumbopelvic Fixation: Pearls, Pitfalls and Surgical Complications:",
+          "page": 24,
+          "speakers": [
+            "m-zahid-khan"
+          ]
+        }
+      ]
     },
     {
       "id": "19-15-30-tea-break",
@@ -960,43 +4106,464 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 24,
+      "faculty": [],
+      "presentations": []
+    },
+    {
+      "id": "19-15-30-oncology-panel-hall-c",
+      "date": "2026-12-19",
+      "start": "15:30",
+      "end": "15:45",
+      "title": "Oncology Panel",
+      "hall": "Hall C",
+      "track": "Oncology",
+      "type": "Oncology",
+      "speakers": [
+        "masood-umer",
+        "yang-guk-chung",
+        "zeeshan-khan",
+        "badar-sahito",
+        "suhail-amin"
+      ],
+      "description": "",
+      "programmePage": 37,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "masood-umer"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:30",
+          "end": "15:45",
+          "title": "Oncology panel discussion",
+          "page": 37,
+          "speakers": [
+            "yang-guk-chung",
+            "zeeshan-khan",
+            "badar-sahito",
+            "suhail-amin"
+          ]
+        }
+      ]
     },
     {
       "id": "19-15-45-osteoporosis-metabolic-bone-diseases",
       "date": "2026-12-19",
       "start": "15:45",
       "end": "17:15",
-      "title": "Osteoporosis / Metabolic Bone Diseases",
-      "hall": "Hall 1",
-      "track": "Osteoporosis / Metabolic Bone Diseases",
-      "type": "Osteoporosis / Metabolic Bone Diseases",
-      "speakers": [],
-      "description": ""
+      "title": "Osteoporosis and Fragility Fracture Session",
+      "hall": "Hall A",
+      "track": "Osteoporosis",
+      "type": "Osteoporosis",
+      "speakers": [
+        "faisal-masood",
+        "dilawar-mehsood",
+        "muhammad-amin-chinoy",
+        "tashfeen-ahmad",
+        "paul-mitchell",
+        "rizwan-haroon-rashid",
+        "faseeh-shahab",
+        "noreen-nasir",
+        "hafiz-mehmood-riaz",
+        "azra-saeed-awan",
+        "muhammad-buksh-shahwani",
+        "nighat-mir",
+        "khor-hui-min",
+        "lena-jafri"
+      ],
+      "description": "",
+      "programmePage": 25,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "faisal-masood"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "dilawar-mehsood"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-amin-chinoy"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "tashfeen-ahmad"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:45",
+          "end": "16:00",
+          "title": "2018 call to Action on Fragility Fractures. What have we achieved",
+          "page": 25,
+          "speakers": [
+            "paul-mitchell"
+          ],
+          "credit": "Pre-recorded"
+        },
+        {
+          "start": "16:00",
+          "end": "16:05",
+          "title": "Fracture Liaison Service: What exactly is an FLS and why should orthopaedic surgeons care?",
+          "page": 25,
+          "speakers": [
+            "rizwan-haroon-rashid"
+          ]
+        },
+        {
+          "start": "16:05",
+          "end": "16:10",
+          "title": "Hip Fracture Registry of Pakistan",
+          "page": 25,
+          "speakers": [
+            "muhammad-amin-chinoy"
+          ]
+        },
+        {
+          "start": "16:10",
+          "end": "16:15",
+          "title": "FFN Pakistan - Aims, Scope and Future direction",
+          "page": 25,
+          "speakers": [
+            "tashfeen-ahmad"
+          ]
+        },
+        {
+          "start": "16:15",
+          "end": "16:20",
+          "title": "Distal Radius -Proximal Humerus - Distal Femur - Ankle Fractures",
+          "page": 25,
+          "speakers": [
+            "faseeh-shahab"
+          ],
+          "group": "Fragility fractures beyond the hip"
+        },
+        {
+          "start": "16:20",
+          "end": "16:25",
+          "title": "How and when do I use denosumab / romosozumab",
+          "page": 25,
+          "speakers": [
+            "noreen-nasir"
+          ],
+          "group": "Debate: Pharmacological treatment options"
+        },
+        {
+          "start": "16:25",
+          "end": "16:30",
+          "title": "How and when do l use PTH Analogues",
+          "page": 25,
+          "speakers": [
+            "hafiz-mehmood-riaz"
+          ],
+          "group": "Debate: Pharmacological treatment options"
+        },
+        {
+          "start": "16:30",
+          "end": "16:35",
+          "title": "How and when do I use HRT",
+          "page": 25,
+          "speakers": [
+            "azra-saeed-awan"
+          ],
+          "group": "Debate: Pharmacological treatment options"
+        },
+        {
+          "start": "16:35",
+          "end": "16:40",
+          "title": "Can Osteoporosis drugs help in fracture healing? Myths, evidence and when to start treatment after surgery?",
+          "page": 25,
+          "speakers": [
+            "muhammad-buksh-shahwani"
+          ],
+          "group": "Debate: Pharmacological treatment options"
+        },
+        {
+          "start": "16:40",
+          "end": "16:50",
+          "title": "Fragility Fractures - Rheumatologist's Perspective",
+          "page": 26,
+          "speakers": [
+            "nighat-mir"
+          ],
+          "group": "Holistic care for fragility fractures"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Post Operative delirium",
+          "page": 26,
+          "speakers": [
+            "khor-hui-min"
+          ],
+          "group": "Holistic care for fragility fractures"
+        },
+        {
+          "start": "17:00",
+          "end": "17:10",
+          "title": "The Future of Fracture Risk Assessment: Integrating FRAX, Bone Turnover Biomarkers and Al",
+          "page": 26,
+          "speakers": [
+            "lena-jafri"
+          ],
+          "credit": "Pre-recorded",
+          "group": "Holistic care for fragility fractures"
+        },
+        {
+          "start": "17:10",
+          "end": "17:15",
+          "title": "Final Expert Panel & Poll: Five Things We Should Change from Monday Morning",
+          "page": 26,
+          "speakers": [
+            "muhammad-amin-chinoy"
+          ],
+          "group": "Holistic care for fragility fractures"
+        }
+      ]
     },
     {
       "id": "19-15-45-sports-4",
       "date": "2026-12-19",
       "start": "15:45",
       "end": "17:15",
-      "title": "Sports 4",
-      "hall": "Hall 2",
+      "title": "Sports 4 – SICOT",
+      "hall": "Hall B",
       "track": "Sports",
       "type": "Sports",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "in-ho-jeon",
+        "margaret-fok",
+        "yasir-khan",
+        "umer-butt",
+        "zeeshan-khan",
+        "imran-ali-shah",
+        "mustafa-javed-bhalli"
+      ],
+      "description": "",
+      "programmePage": 32,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "in-ho-jeon"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "margaret-fok"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "yasir-khan"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:45",
+          "end": "15:55",
+          "title": "Why SICOT matters in Pakistan/Asia Pacific: Visibility, Voice & Value",
+          "page": 32,
+          "speakers": [
+            "yasir-khan"
+          ]
+        },
+        {
+          "start": "15:55",
+          "end": "16:05",
+          "title": "Evolution of superior capsular reconstruction for massive rotator cuff tear",
+          "page": 32,
+          "speakers": [
+            "in-ho-jeon"
+          ]
+        },
+        {
+          "start": "16:05",
+          "end": "16:15",
+          "title": "The next generation ACL reconstruction",
+          "page": 32,
+          "speakers": [
+            "umer-butt"
+          ]
+        },
+        {
+          "start": "16:15",
+          "end": "16:25",
+          "title": "Setting up a sarcoma service in Pakistan. Challenges and solutions",
+          "page": 32,
+          "speakers": [
+            "zeeshan-khan"
+          ]
+        },
+        {
+          "start": "16:25",
+          "end": "16:35",
+          "title": "Managing neglected trauma in Pakistan.",
+          "page": 32,
+          "speakers": [
+            "imran-ali-shah"
+          ]
+        },
+        {
+          "start": "16:35",
+          "end": "16:45",
+          "title": "Is Pakistan shoulder to shoulder globally with managing elective shoulder pathologies",
+          "page": 32,
+          "speakers": [
+            "mustafa-javed-bhalli"
+          ]
+        },
+        {
+          "start": "16:45",
+          "end": "16:55",
+          "title": "Gender gap in orthopaedics. The career mobility matrix: Designing your path and driving organizational impact",
+          "page": 32,
+          "speakers": [
+            "margaret-fok"
+          ]
+        },
+        {
+          "start": "16:55",
+          "end": "17:15",
+          "title": "Q&A",
+          "page": 32,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "19-15-45-oncology-2",
       "date": "2026-12-19",
       "start": "15:45",
       "end": "17:15",
-      "title": "Oncology 2",
-      "hall": "Hall 3",
+      "title": "Oncology Session 2",
+      "hall": "Hall C",
       "track": "Oncology",
       "type": "Oncology",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "masood-umer",
+        "zeeshan-khan",
+        "tahir-khattak",
+        "reeha-rasool",
+        "sohail-hafeez",
+        "ali-jilani",
+        "yang-guk-chung",
+        "farman-ullah",
+        "ilyas-rafi",
+        "umair-nadeem",
+        "suhail-amin"
+      ],
+      "description": "",
+      "programmePage": 38,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "masood-umer"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "zeeshan-khan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "tahir-khattak"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "15:45",
+          "end": "15:49",
+          "title": "skeletal reconstruction by autoclaved tumor bone after sarcoma resection; outcomes from a single center orthopedic registry",
+          "page": 38,
+          "speakers": [
+            "masood-umer"
+          ]
+        },
+        {
+          "start": "15:49",
+          "end": "15:53",
+          "title": "locally aggressive pediatric pelvic chondroblastoma: a case report of unpredictable biological behavior",
+          "page": 38,
+          "speakers": [
+            "reeha-rasool"
+          ]
+        },
+        {
+          "start": "15:53",
+          "end": "16:00",
+          "title": "Q&A",
+          "page": 38,
+          "speakers": []
+        },
+        {
+          "start": "16:00",
+          "end": "16:08",
+          "title": "Invited Talk P1 resections; Indications, technique & reconstruction options",
+          "page": 38,
+          "speakers": [
+            "sohail-hafeez"
+          ]
+        },
+        {
+          "start": "16:08",
+          "end": "16:16",
+          "title": "Invited Talk P2 resections Indications, technique & reconstruction options",
+          "page": 38,
+          "speakers": [
+            "masood-umer"
+          ]
+        },
+        {
+          "start": "16:16",
+          "end": "16:24",
+          "title": "Invited Talk P3 resections Indications, technique & reconstruction options",
+          "page": 38,
+          "speakers": [
+            "ali-jilani"
+          ]
+        },
+        {
+          "start": "16:24",
+          "end": "16:32",
+          "title": "Invited Talk Sacral tumors Indications, technique & reconstruction options",
+          "page": 38,
+          "speakers": [
+            "yang-guk-chung"
+          ]
+        },
+        {
+          "start": "16:40",
+          "end": "16:50",
+          "title": "Q&A",
+          "page": 38,
+          "speakers": []
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Debate - P1 pelvic resection. Close the ring always Vs No reconstruction required.",
+          "page": 38,
+          "speakers": [
+            "zeeshan-khan",
+            "farman-ullah"
+          ]
+        },
+        {
+          "start": "17:00",
+          "end": "17:15",
+          "title": "Panel discussion: Hanging hip versus custom implant, biopsy approach for pelvic and sacral lesions, and radiation alone for pelvic Ewing sarcoma",
+          "page": 38,
+          "moderator": "sohail-hafeez",
+          "speakers": [
+            "masood-umer",
+            "ilyas-rafi",
+            "umair-nadeem",
+            "suhail-amin"
+          ]
+        }
+      ]
     },
     {
       "id": "20-08-00-free-papers",
@@ -1004,11 +4571,313 @@
       "start": "08:00",
       "end": "08:30",
       "title": "Free Papers",
-      "hall": "",
+      "hall": "Hall A",
       "track": "Research",
-      "type": "Research",
-      "speakers": [],
-      "description": ""
+      "type": "Free papers",
+      "speakers": [
+        "samir-kabir",
+        "aleem-tanoli",
+        "khalil-afridi",
+        "wajid-akhtar",
+        "mohammad-khozema-safri",
+        "faraz-ahmad-khan",
+        "muhammad-bilal-khan",
+        "abdus-salam"
+      ],
+      "description": "",
+      "programmePage": 40,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "samir-kabir"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "aleem-tanoli"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Incidence, Characterisation, and Clinical Outcomes of Post-Operative Spinal Cord Injury: A Retrospective Cohort Study from Khyber Pakhtunkhwa, Pakistan",
+          "page": 40,
+          "speakers": [
+            "khalil-afridi"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Revision Spine Surgery: The Retrospective Analysis Of The Causes Of Surgery",
+          "page": 40,
+          "speakers": [
+            "wajid-akhtar"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Association of Modified Frailty Index-5 (mFI-5) with Postoperative Complications in Lumbar Degenerative Surgery: A Study Ütilizing the NSQIP Database from a Tertiary Care Hospital in Pakistan",
+          "page": 40,
+          "speakers": [
+            "mohammad-khozema-safri"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "utcome Of Central Laminectomy And Lateral Mass Screw Fixation lultilevel Cervical Spondylotic Myelopathy. Our Experience At Ghui Hospital Lahore",
+          "page": 40,
+          "speakers": [
+            "faraz-ahmad-khan"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "revalence of Lumbosacral Transitional Vertebrae Among Patient resented to Hayatabad Medical Complex, Peshawa",
+          "page": 40,
+          "speakers": [
+            "muhammad-bilal-khan"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Abdus Salam",
+          "page": 40,
+          "speakers": [
+            "abdus-salam"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "ore site aporoch rva siced reier ictienes ofeilaeal aproacti",
+          "page": 40,
+          "speakers": [
+            "khalil-afridi"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 40,
+          "speakers": []
+        }
+      ]
+    },
+    {
+      "id": "20-08-00-free-papers-hall-b",
+      "date": "2026-12-20",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Free Papers",
+      "hall": "Hall B",
+      "track": "Research",
+      "type": "Free papers",
+      "speakers": [
+        "m-zahid-khan",
+        "yaqoob-ur-rehman",
+        "atif-ali",
+        "aizaz-ullah",
+        "tahir-khan",
+        "farhan-ullah",
+        "sajjad-hussain",
+        "zayan-arif",
+        "shaista-ali"
+      ],
+      "description": "",
+      "programmePage": 43,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "m-zahid-khan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "yaqoob-ur-rehman"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "Retrospective Comparison of Minimally Invasive and Open Transforaminal Lumbar Interbody Fusion Techniques with Bilateral Decompression for Lumbar Degenerative Disorders",
+          "page": 43,
+          "speakers": [
+            "atif-ali"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Early intervention in postop discitis a single center review",
+          "page": 43,
+          "speakers": [
+            "aizaz-ullah"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Combied anteierpostesipr oebridenentagd deentaes sion fer re approach.",
+          "page": 43,
+          "speakers": [
+            "tahir-khan"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "Who Actually Needs Fusion? A Preoperative Instability Phenotype Stratifies DiegeNerative SponsAlolistResisiaAPropensilyivered Coion for",
+          "page": 43,
+          "speakers": [
+            "farhan-ullah"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "-ohort Stud",
+          "page": 43,
+          "speakers": [
+            "sajjad-hussain"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Chronic Contralateral Knee Pain and Low Back Pain in Civilian Trans-Tibial Budten is Weomen and witrashorter Daily Prosthesis Wepeshawar: Higher",
+          "page": 43,
+          "speakers": [
+            "zayan-arif"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "Psychological Predictors of Disability in Chronic Low Back Pain: A Prospective Cohort Study",
+          "page": 43,
+          "speakers": [
+            "shaista-ali"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 43,
+          "speakers": []
+        }
+      ]
+    },
+    {
+      "id": "20-08-00-free-papers-hall-c",
+      "date": "2026-12-20",
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Free Papers",
+      "hall": "Hall C",
+      "track": "Research",
+      "type": "Free papers",
+      "speakers": [
+        "farman-ullah",
+        "muhammad-ibrahim",
+        "zimran-arif",
+        "zeeshan-talib",
+        "zeeshan-saleem",
+        "muhammad-kazim-rahim",
+        "ameer-afzal-khan",
+        "eshfaq-noor",
+        "shafi-ul-haq"
+      ],
+      "description": "",
+      "programmePage": 47,
+      "faculty": [
+        {
+          "role": "Moderator",
+          "speaker": "farman-ullah"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "muhammad-ibrahim"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:00",
+          "end": "08:04",
+          "title": "raumatic Limb Loss Following Accidental Injuries: Psychologic djustment And Implications For Orthopaedic Trauma Cal",
+          "page": 47,
+          "speakers": [
+            "zimran-arif"
+          ]
+        },
+        {
+          "start": "08:04",
+          "end": "08:08",
+          "title": "Neglected Fenton's Syndrome: A Report of Two Cases with 1-Year Clinical and Radiographic Follow-up",
+          "page": 47,
+          "speakers": [
+            "zeeshan-talib"
+          ]
+        },
+        {
+          "start": "08:08",
+          "end": "08:12",
+          "title": "Successful healing despite lateral wall replacment in PFNA",
+          "page": 47,
+          "speakers": [
+            "zeeshan-saleem"
+          ]
+        },
+        {
+          "start": "08:12",
+          "end": "08:16",
+          "title": "An early experience with robotic-assisted TKA in Pakistan: An analysis of intraoperative data",
+          "page": 47,
+          "speakers": [
+            "muhammad-kazim-rahim"
+          ]
+        },
+        {
+          "start": "08:16",
+          "end": "08:20",
+          "title": "mparative Efficacy And Safety Of Surgical Approaches In Total H throplasty: A Systematic Review And Network Meta-Analysis ' Randomized Controlled Trials",
+          "page": 47,
+          "speakers": [
+            "ameer-afzal-khan"
+          ]
+        },
+        {
+          "start": "08:20",
+          "end": "08:24",
+          "title": "Outcomes of Intrawound Vancomycin Powder in Primary Total Joint Replacement; A Retrospective Cohort Study",
+          "page": 47,
+          "speakers": [
+            "eshfaq-noor"
+          ]
+        },
+        {
+          "start": "08:24",
+          "end": "08:28",
+          "title": "Functional Outcomes of Proximal Femoral Nail Versus Dynamic Hip Screw in Intertrochanteric Fracture",
+          "page": 47,
+          "speakers": [
+            "shafi-ul-haq"
+          ]
+        },
+        {
+          "start": "08:28",
+          "end": "08:30",
+          "title": "Q&A",
+          "page": 47,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "20-08-30-foot-ankle-1",
@@ -1016,11 +4885,144 @@
       "start": "08:30",
       "end": "10:30",
       "title": "Foot & Ankle 1",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Foot & Ankle",
       "type": "Foot & Ankle",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "amanullah-khan-kakar",
+        "yaser-hassan",
+        "haroon-ahmed-khan",
+        "bedri-karaismailoglu",
+        "arvid-puri",
+        "syed-mohsin-ali",
+        "mohd-yazid-bin-bajuri",
+        "tashfeen-ahmad",
+        "khalid-sarwar-khan",
+        "sheraz-anjum",
+        "asif-nawaz",
+        "sohail-yousaf"
+      ],
+      "description": "",
+      "programmePage": 41,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "amanullah-khan-kakar"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "yaser-hassan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "haroon-ahmed-khan"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "Hallux Rigidus: Current Concepts",
+          "page": 41,
+          "speakers": [
+            "bedri-karaismailoglu"
+          ]
+        },
+        {
+          "start": "08:40",
+          "end": "08:50",
+          "title": "The Difficult Midfoot: From Lisfranc injury to Salvage",
+          "page": 41,
+          "speakers": [
+            "arvid-puri"
+          ],
+          "credit": "Online"
+        },
+        {
+          "start": "08:50",
+          "end": "09:00",
+          "title": "Calcaneal Fractures: Open, Minimally Invasive or Non-operative?",
+          "page": 41,
+          "speakers": [
+            "haroon-ahmed-khan"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "MIS for Haglund and calcaneal osteotomy",
+          "page": 41,
+          "speakers": [
+            "syed-mohsin-ali"
+          ]
+        },
+        {
+          "start": "09:10",
+          "end": "09:20",
+          "title": "The Difficult Achilles: From Tendinopathy to Reconstruction",
+          "page": 41,
+          "speakers": [
+            "mohd-yazid-bin-bajuri"
+          ]
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "The Syndesmosis: Screw, Suture Button or Something Else?",
+          "page": 41,
+          "speakers": [
+            "tashfeen-ahmad"
+          ]
+        },
+        {
+          "start": "09:30",
+          "end": "09:40",
+          "title": "Lateral Ankle ligaments reconstruction techniques",
+          "page": 41,
+          "speakers": [
+            "khalid-sarwar-khan"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "The Difficult Ankle Fracture- What Would You Do?",
+          "page": 41,
+          "speakers": [
+            "sheraz-anjum"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "OLT in the Real World: Practical Management in Low-Resource Settings",
+          "page": 41,
+          "speakers": [
+            "asif-nawaz"
+          ]
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "3D Technologies & Patient Specific Guides in F&A Surgery: From Scan to Scalpel",
+          "page": 41,
+          "speakers": [
+            "bedri-karaismailoglu"
+          ]
+        },
+        {
+          "start": "10:10",
+          "end": "10:30",
+          "title": "Panel Discussion: The Painful Heel: What Are We Missing?",
+          "page": 41,
+          "speakers": [
+            "sohail-yousaf",
+            "khalid-sarwar-khan",
+            "bedri-karaismailoglu",
+            "yaser-hassan"
+          ]
+        }
+      ]
     },
     {
       "id": "20-08-30-deformity-correction-and-ilizarov-1",
@@ -1028,11 +5030,185 @@
       "start": "08:30",
       "end": "10:30",
       "title": "Deformity Correction and Ilizarov 1",
-      "hall": "Hall 2",
-      "track": "Deformity Correction and Ilizarov",
-      "type": "Deformity Correction and Ilizarov",
-      "speakers": [],
-      "description": ""
+      "hall": "Hall B",
+      "track": "Deformity Correction",
+      "type": "Deformity Correction",
+      "speakers": [
+        "asad-ullah-makhdoom",
+        "m-shoaib",
+        "fareedullah-zimri",
+        "amanullah-khan",
+        "vikash-kumar",
+        "rashid-muhammad",
+        "muhammad-mannan-ali-khan",
+        "shahzeb",
+        "daniyal-javed",
+        "amer-aziz",
+        "daniel-pili",
+        "zamir-soomro",
+        "sikandar-hayat",
+        "vikash-singh"
+      ],
+      "description": "",
+      "programmePage": 44,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "asad-ullah-makhdoom"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "m-shoaib"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "fareedullah-zimri"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:36",
+          "title": "Use of Ilizarov for infected wound closure",
+          "page": 44,
+          "speakers": [
+            "amanullah-khan"
+          ]
+        },
+        {
+          "start": "08:36",
+          "end": "08:42",
+          "title": "Ilizarov correction of proximal tibial deformity after neglected fracture, malunion and failed osteosynthesis: radiological and functional outcomes",
+          "page": 44,
+          "speakers": [
+            "vikash-kumar"
+          ]
+        },
+        {
+          "start": "08:42",
+          "end": "08:48",
+          "title": "Deformity correction around knee with Ilizarov",
+          "page": 44,
+          "speakers": [
+            "rashid-muhammad"
+          ]
+        },
+        {
+          "start": "08:48",
+          "end": "08:54",
+          "title": "ilizarov-assisted tibiocalcaneal and tibiotalocalcaneal arthrodesis with bone transport for complex distal tibial and ankle defects",
+          "page": 44,
+          "speakers": [
+            "vikash-kumar"
+          ]
+        },
+        {
+          "start": "08:54",
+          "end": "09:00",
+          "title": "Bone substitutes - Filling the gap in skeletal reconstruction: A prospective case series",
+          "page": 44,
+          "speakers": [
+            "muhammad-mannan-ali-khan"
+          ]
+        },
+        {
+          "start": "09:00",
+          "end": "09:06",
+          "title": "functional outcome of PSO",
+          "page": 44,
+          "speakers": [
+            "m-shoaib",
+            "shahzeb"
+          ]
+        },
+        {
+          "start": "09:06",
+          "end": "09:12",
+          "title": "Lower Limb Deformity Correction using SIGN intramedullary Interlocking nail and a Percutaneous Osteotomy guided by a poller screw",
+          "page": 44,
+          "speakers": [
+            "daniyal-javed"
+          ]
+        },
+        {
+          "start": "09:12",
+          "end": "09:18",
+          "title": "Limb Salvage in Severe Lower Limb Injuries and Infections: A Case Series",
+          "page": 44,
+          "speakers": [
+            "m-shoaib",
+            "shahzeb"
+          ]
+        },
+        {
+          "start": "09:18",
+          "end": "09:30",
+          "title": "Q&A",
+          "page": 44,
+          "speakers": []
+        },
+        {
+          "start": "09:30",
+          "end": "09:50",
+          "title": "Journey of Ilizarov in Pakistan by Amer Aziz",
+          "page": 44,
+          "speakers": [
+            "amer-aziz"
+          ]
+        },
+        {
+          "start": "09:50",
+          "end": "09:56",
+          "title": "Documentary",
+          "page": 44,
+          "speakers": []
+        },
+        {
+          "start": "09:56",
+          "end": "10:03",
+          "title": "Comments by Daniel Pili",
+          "page": 44,
+          "speakers": [
+            "daniel-pili"
+          ]
+        },
+        {
+          "start": "10:03",
+          "end": "10:10",
+          "title": "Comments by Zamir Soomro",
+          "page": 44,
+          "speakers": [
+            "zamir-soomro"
+          ]
+        },
+        {
+          "start": "10:10",
+          "end": "10:16",
+          "title": "Comments by Asad Makhdoom",
+          "page": 44,
+          "speakers": [
+            "asad-ullah-makhdoom"
+          ]
+        },
+        {
+          "start": "10:16",
+          "end": "10:23",
+          "title": "Comments by Sikandar Hayat",
+          "page": 45,
+          "speakers": [
+            "sikandar-hayat"
+          ]
+        },
+        {
+          "start": "10:23",
+          "end": "10:30",
+          "title": "Comments by Vikash Singh",
+          "page": 45,
+          "speakers": [
+            "vikash-singh"
+          ]
+        }
+      ]
     },
     {
       "id": "20-08-30-rehabilitation-medicine",
@@ -1040,11 +5216,132 @@
       "start": "08:30",
       "end": "10:30",
       "title": "Rehabilitation Medicine",
-      "hall": "Hall 3",
-      "track": "Rehabilitation Medicine",
-      "type": "Rehabilitation Medicine",
-      "speakers": [],
-      "description": ""
+      "hall": "Hall C",
+      "track": "Rehabilitation",
+      "type": "Rehabilitation",
+      "speakers": [
+        "mahmood-khan",
+        "farooq-azam-rathore",
+        "shoaib-mukhtar",
+        "muhammad-tawab-khalil",
+        "sahibzada-nasir-mansoor",
+        "imran-irshad",
+        "abdul-ghafoor-sajid",
+        "omer-jamshed-khan",
+        "naureen-tasaduq",
+        "oreshkov-a-d-md"
+      ],
+      "description": "",
+      "programmePage": 48,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "mahmood-khan"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "farooq-azam-rathore"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "shoaib-mukhtar"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "08:30",
+          "end": "08:35",
+          "title": "Welcome, Session Overview and Learning Objectives",
+          "page": 48,
+          "speakers": []
+        },
+        {
+          "start": "08:35",
+          "end": "08:47",
+          "title": "Prehabilitation of Knee Arthroplasty",
+          "page": 48,
+          "speakers": [
+            "muhammad-tawab-khalil"
+          ]
+        },
+        {
+          "start": "08:48",
+          "end": "09:00",
+          "title": "Rehabilitation Playbook for Total Knee Arthroplasty: The Latest Evidence, the Protocols and the Pitfalls",
+          "page": 48,
+          "speakers": [
+            "sahibzada-nasir-mansoor"
+          ]
+        },
+        {
+          "start": "08:59",
+          "end": "09:12",
+          "title": "Giving hope: rehabilitation of bilateral upper limb amputee",
+          "page": 48,
+          "speakers": [
+            "imran-irshad"
+          ]
+        },
+        {
+          "start": "09:13",
+          "end": "09:25",
+          "title": "Lumbar Disc Decompression- Rehabilitation Perspectives",
+          "page": 48,
+          "speakers": [
+            "abdul-ghafoor-sajid"
+          ]
+        },
+        {
+          "start": "09:26",
+          "end": "09:38",
+          "title": "Beyond the Stump: Complications of Amputation - Recognition, Management and the Rehabilitation Specialist's Role",
+          "page": 48,
+          "speakers": [
+            "shoaib-mukhtar"
+          ]
+        },
+        {
+          "start": "09:40",
+          "end": "09:52",
+          "title": "From Conventional to Cutting-Edge: Innovations Transforming Amputee Rehabilitation",
+          "page": 48,
+          "speakers": [
+            "omer-jamshed-khan"
+          ]
+        },
+        {
+          "start": "09:53",
+          "end": "10:05",
+          "title": "Pre-prosthetic Rehabilitation and Prosthetic Readiness After Lower-Limb Amputation",
+          "page": 48,
+          "speakers": [
+            "naureen-tasaduq"
+          ]
+        },
+        {
+          "start": "10:05",
+          "end": "10:20",
+          "title": "Modern Clinical Orthosis with Polycaprolactone in Traumatology and Orthopedics",
+          "page": 48,
+          "speakers": [
+            "oreshkov-a-d-md"
+          ]
+        },
+        {
+          "start": "10:20",
+          "end": "10:25",
+          "title": "Audience Q&A and Interactive Discussion",
+          "page": 48,
+          "speakers": []
+        },
+        {
+          "start": "10:25",
+          "end": "10:30",
+          "title": "Closing Remarks and Key Messages",
+          "page": 48,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "20-10-30-tea-break",
@@ -1056,7 +5353,10 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 41,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "20-10-45-foot-ankle-2",
@@ -1064,11 +5364,147 @@
       "start": "10:45",
       "end": "12:30",
       "title": "Foot & Ankle 2",
-      "hall": "Hall 1",
+      "hall": "Hall A",
       "track": "Foot & Ankle",
       "type": "Foot & Ankle",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "mohd-yazid-bin-bajuri",
+        "sheraz-anjum",
+        "rizwan-haider",
+        "yaser-hassan",
+        "gauhar-nawaz-khan",
+        "rizwan-haroon-rashid",
+        "sohail-yusaf",
+        "faisal-butt",
+        "khalid-sarwar-khan",
+        "syed-mohsin-ali",
+        "daniel-seng"
+      ],
+      "description": "",
+      "programmePage": 42,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "mohd-yazid-bin-bajuri"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "sheraz-anjum"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "rizwan-haider"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "10:45",
+          "end": "10:54",
+          "title": "MIS for forefoot deformities",
+          "page": 42,
+          "speakers": [
+            "yaser-hassan"
+          ]
+        },
+        {
+          "start": "10:54",
+          "end": "11:03",
+          "title": "Flat foot management - Modern Reconstruction",
+          "page": 42,
+          "speakers": [
+            "sheraz-anjum"
+          ]
+        },
+        {
+          "start": "11:03",
+          "end": "11:12",
+          "title": "CavoVarus foot: From Assessment to Reconstruction",
+          "page": 42,
+          "speakers": [
+            "gauhar-nawaz-khan"
+          ]
+        },
+        {
+          "start": "11:12",
+          "end": "11:21",
+          "title": "Insertional Achilles Tendinopathy: What Actually Works?",
+          "page": 42,
+          "speakers": [
+            "rizwan-haroon-rashid"
+          ]
+        },
+        {
+          "start": "11:21",
+          "end": "11:30",
+          "title": "Management of Arthritic Ankle",
+          "page": 42,
+          "speakers": [
+            "sohail-yusaf"
+          ]
+        },
+        {
+          "start": "11:30",
+          "end": "11:39",
+          "title": "Total Ankle Arthroplasty at Lovisenberg Diaconal Hospital",
+          "page": 42,
+          "speakers": [
+            "faisal-butt"
+          ]
+        },
+        {
+          "start": "11:39",
+          "end": "11:48",
+          "title": "Total Ankle Replacement: Standard and CT guided techniques",
+          "page": 42,
+          "speakers": [
+            "khalid-sarwar-khan"
+          ]
+        },
+        {
+          "start": "11:48",
+          "end": "11:57",
+          "title": "Managing Failure After Total Ankle Replacement: From Salvage to Revision",
+          "page": 42,
+          "speakers": [
+            "mohd-yazid-bin-bajuri"
+          ]
+        },
+        {
+          "start": "11:57",
+          "end": "12:06",
+          "title": "Imaging adjuncts for Foot & Ankle problems. What should the clinician be looking for?",
+          "page": 42,
+          "speakers": [
+            "sohail-yusaf"
+          ]
+        },
+        {
+          "start": "12:06",
+          "end": "12:15",
+          "title": "3-D Implants in Foot & Ankle Surgery",
+          "page": 42,
+          "speakers": [
+            "syed-mohsin-ali"
+          ]
+        },
+        {
+          "start": "12:15",
+          "end": "12:25",
+          "title": "The Threatened Diabetic Limb: Salvage or Amputation?",
+          "page": 42,
+          "speakers": [
+            "daniel-seng"
+          ],
+          "credit": "Online"
+        },
+        {
+          "start": "12:25",
+          "end": "12:30",
+          "title": "Closing Summary & Audience Q&A",
+          "page": 42,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "20-10-45-deformity-correction-and-ilizarov-2",
@@ -1076,11 +5512,118 @@
       "start": "10:45",
       "end": "12:30",
       "title": "Deformity Correction and Ilizarov 2",
-      "hall": "Hall 2",
-      "track": "Deformity Correction and Ilizarov",
-      "type": "Deformity Correction and Ilizarov",
-      "speakers": [],
-      "description": ""
+      "hall": "Hall B",
+      "track": "Deformity Correction",
+      "type": "Deformity Correction",
+      "speakers": [
+        "mahmoud-felafel",
+        "zamir-soomro",
+        "saad-ilyas",
+        "sikandar-hayat",
+        "haroon-ur-rasheed",
+        "muhammad-shoaib-khan",
+        "asad-ullah-makhdoom",
+        "amanullah-khan"
+      ],
+      "description": "",
+      "programmePage": 46,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "mahmoud-felafel"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "zamir-soomro"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "saad-ilyas"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "10:45",
+          "end": "10:56",
+          "title": "Treatment of Infected non union by TSF",
+          "page": 46,
+          "speakers": [
+            "mahmoud-felafel"
+          ]
+        },
+        {
+          "start": "10:56",
+          "end": "11:08",
+          "title": "Management of Soft Tissue and Bone loss by Ilizarov",
+          "page": 46,
+          "speakers": [
+            "zamir-soomro"
+          ]
+        },
+        {
+          "start": "11:08",
+          "end": "11:20",
+          "title": "Acute V/S Gradual correction knee deformity correction in adolescent patients",
+          "page": 46,
+          "speakers": [
+            "sikandar-hayat"
+          ]
+        },
+        {
+          "start": "11:20",
+          "end": "11:31",
+          "title": "Complex foot and ankle deformities planning and correction with Ilizarov",
+          "page": 46,
+          "speakers": [
+            "saad-ilyas"
+          ]
+        },
+        {
+          "start": "11:31",
+          "end": "11:43",
+          "title": "Rule of TSF in poliomyelitis deformities",
+          "page": 46,
+          "speakers": [
+            "mahmoud-felafel"
+          ]
+        },
+        {
+          "start": "11:43",
+          "end": "11:55",
+          "title": "Chronic osteomyelitis, principle of management",
+          "page": 46,
+          "speakers": [
+            "haroon-ur-rasheed"
+          ]
+        },
+        {
+          "start": "11:55",
+          "end": "12:06",
+          "title": "Pelvic Support Osteotomy with Ilizarov : pearls and tricks",
+          "page": 46,
+          "speakers": [
+            "muhammad-shoaib-khan"
+          ]
+        },
+        {
+          "start": "12:06",
+          "end": "12:18",
+          "title": "Management of complex problems with Ilizarov",
+          "page": 46,
+          "speakers": [
+            "asad-ullah-makhdoom"
+          ]
+        },
+        {
+          "start": "12:18",
+          "end": "12:30",
+          "title": "Distal Radius intra-articular fracture managed by Ilizarov Ligamentotaxis",
+          "page": 46,
+          "speakers": [
+            "amanullah-khan"
+          ]
+        }
+      ]
     },
     {
       "id": "20-10-45-young-surgeons-forum",
@@ -1088,23 +5631,168 @@
       "start": "10:45",
       "end": "12:30",
       "title": "Young Surgeons Forum",
-      "hall": "Hall 3",
+      "hall": "Hall C",
       "track": "Young Surgeons Forum",
       "type": "Young Surgeons Forum",
-      "speakers": [],
-      "description": ""
+      "speakers": [
+        "bedri-karaismailoglu",
+        "syed-akmal-sultan",
+        "faseeh-shahab",
+        "m-arif-khan",
+        "yudha-mathan",
+        "rufina-ali",
+        "sohail-hafeez",
+        "imran-haidar-qaisarani",
+        "usama-bin-saeed",
+        "saeed-jadoon",
+        "akbar-jalil-zubairi"
+      ],
+      "description": "",
+      "programmePage": 49,
+      "faculty": [
+        {
+          "role": "Chair",
+          "speaker": "bedri-karaismailoglu"
+        },
+        {
+          "role": "Co-Chair",
+          "speaker": "syed-akmal-sultan"
+        },
+        {
+          "role": "Moderator",
+          "speaker": "faseeh-shahab"
+        }
+      ],
+      "presentations": [
+        {
+          "start": "10:45",
+          "end": "10:55",
+          "title": "Empowering the Next Generation of Surgeons in Asia-Pacific",
+          "page": 49,
+          "speakers": [
+            "m-arif-khan"
+          ]
+        },
+        {
+          "start": "10:55",
+          "end": "11:05",
+          "title": "The Evolution of APOA-YSF and Lessons from Its Journey",
+          "page": 49,
+          "speakers": [
+            "yudha-mathan"
+          ]
+        },
+        {
+          "start": "11:05",
+          "end": "11:15",
+          "title": "The Road Ahead: Shaping the Future of APOA-YSF",
+          "page": 49,
+          "speakers": [
+            "bedri-karaismailoglu"
+          ]
+        },
+        {
+          "start": "11:15",
+          "end": "11:25",
+          "title": "History of YSF - Pakistan & where we stand today",
+          "page": 49,
+          "speakers": [
+            "syed-akmal-sultan"
+          ]
+        },
+        {
+          "start": "11:25",
+          "end": "11:35",
+          "title": "Empowering Female Orthopaedic Surgeons in Pakistan",
+          "page": 49,
+          "speakers": [
+            "rufina-ali"
+          ]
+        },
+        {
+          "start": "11:35",
+          "end": "11:40",
+          "title": "Q&A / Discussion",
+          "page": 49,
+          "speakers": []
+        },
+        {
+          "start": "11:40",
+          "end": "11:50",
+          "title": "Why do I need to sub-specialize?",
+          "page": 49,
+          "speakers": [
+            "sohail-hafeez"
+          ]
+        },
+        {
+          "start": "11:50",
+          "end": "11:57",
+          "title": "Opportunities in Arthroplasty",
+          "page": 49,
+          "speakers": [
+            "imran-haidar-qaisarani"
+          ]
+        },
+        {
+          "start": "11:57",
+          "end": "12:04",
+          "title": "Opportunities in Sports Surgery",
+          "page": 49,
+          "speakers": [
+            "usama-bin-saeed"
+          ]
+        },
+        {
+          "start": "12:04",
+          "end": "12:09",
+          "title": "Opportunities in Trauma",
+          "page": 49,
+          "speakers": [
+            "faseeh-shahab"
+          ]
+        },
+        {
+          "start": "12:09",
+          "end": "12:16",
+          "title": "Opportunities in Paediatrics",
+          "page": 49,
+          "speakers": [
+            "saeed-jadoon"
+          ]
+        },
+        {
+          "start": "12:16",
+          "end": "12:23",
+          "title": "Opportunities in Spine Surgery",
+          "page": 49,
+          "speakers": [
+            "akbar-jalil-zubairi"
+          ]
+        },
+        {
+          "start": "12:23",
+          "end": "12:30",
+          "title": "Q&A / Discussion",
+          "page": 49,
+          "speakers": []
+        }
+      ]
     },
     {
       "id": "20-12-30-awards-best-paper-closing-ceremony",
       "date": "2026-12-20",
       "start": "12:30",
       "end": "13:00",
-      "title": "Awards, Best Paper, Closing Ceremony",
-      "hall": "",
+      "title": "Closing Ceremony",
+      "hall": "Hall B",
       "track": "Ceremony",
       "type": "Ceremony",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 50,
+      "faculty": [],
+      "presentations": []
     },
     {
       "id": "20-13-00-lunch",
@@ -1116,7 +5804,10 @@
       "track": "Break",
       "type": "Break",
       "speakers": [],
-      "description": ""
+      "description": "",
+      "programmePage": 50,
+      "faculty": [],
+      "presentations": []
     }
   ],
   "speakers": [
@@ -1245,6 +5936,1903 @@
       "category": "Committee",
       "photo": "https://orthocon2026.com/wp-content/uploads/2026/08/Dr.-Abdul-Sattar-1.png",
       "bio": "Highlights current evidence, emerging techniques and practical advances, with faculty from Pakistan and abroad."
+    },
+    {
+      "id": "salik-kashif",
+      "name": "Salik Kashif",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "saboor-awan",
+      "name": "Saboor Awan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shahzaeb-solangi",
+      "name": "Shahzaeb Solangi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-usama",
+      "name": "Muhammad Usama",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "nusrat-rasheed",
+      "name": "Nusrat Rasheed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "kamal-ur-rehman",
+      "name": "Kamal Ur Rehman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "syed-ali-raza",
+      "name": "Syed Ali Raza",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abdul-rehman",
+      "name": "Abdul Rehman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asif-ali-shaikh",
+      "name": "Asif Ali Shaikh",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "haroon-ahmad",
+      "name": "Haroon Ahmad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asif-nawaz",
+      "name": "Asif Nawaz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-jamil",
+      "name": "Muhammad Jamil",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "irfan-ali-shujah",
+      "name": "Irfan Ali Shujah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "dhanesh-kumar",
+      "name": "Dhanesh Kumar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faaiz-ali-shah",
+      "name": "Faaiz Ali Shah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-farhan-szoera",
+      "name": "Muhammad Farhan Szoera",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "taha-khan-ghauri",
+      "name": "Taha Khan Ghauri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zahir-khan",
+      "name": "Zahir Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "waseem-anwar",
+      "name": "Waseem Anwar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "qaisar-azeem",
+      "name": "Qaisar Azeem",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-ahsan-ishfaq",
+      "name": "Muhammad Ahsan Ishfaq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "hasnain-ali",
+      "name": "Hasnain Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "daniyal-javed",
+      "name": "Daniyal javed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aimal-sattar",
+      "name": "Aimal Sattar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-shabir",
+      "name": "Muhammad Shabir",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "javed-iqbal",
+      "name": "Javed Iqbal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-waqar",
+      "name": "Muhammad Waqar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "amer-kamran",
+      "name": "Amer Kamran",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zeeshan-khan-nazim",
+      "name": "Zeeshan Khan Nazim",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zubair-shah",
+      "name": "Zubair Shah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sunnia-shams",
+      "name": "Sunnia shams",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sidra-tul-zaitoon",
+      "name": "Sidra Tul Zaitoon",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sajid-akhtar",
+      "name": "Sajid Akhtar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-taimur-khan",
+      "name": "Muhammad Taimur Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "m-saeed",
+      "name": "M Saeed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "awais-wali",
+      "name": "Awais Wali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "atif-ali",
+      "name": "Atif Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sobia-aziz",
+      "name": "Sobia Aziz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ljaz-ahmad",
+      "name": "ljaz Ahmad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-uzair-iqbal",
+      "name": "Muhammad Uzair Iqbal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sohail-rehman",
+      "name": "Sohail Rehman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sajjad-hussain",
+      "name": "Sajjad Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abdus-salam",
+      "name": "Abdus Salam",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asghar-khan",
+      "name": "Asghar Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sajad-ahmed",
+      "name": "Sajad Ahmed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-suliman-sajid",
+      "name": "Muhammad Suliman Sajid",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "samir-kabir",
+      "name": "Samir Kabir",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aleem-tanoli",
+      "name": "Aleem Tanoli",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalil-afridi",
+      "name": "Khalil afridi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "wajid-akhtar",
+      "name": "Wajid Akhtar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mohammad-khozema-safri",
+      "name": "Mohammad Khozema Safri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faraz-ahmad-khan",
+      "name": "Faraz ahmad khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-bilal-khan",
+      "name": "Muhammad Bilal Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "m-zahid-khan",
+      "name": "M Zahid Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "yaqoob-ur-rehman",
+      "name": "Yaqoob ur Rehman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aizaz-ullah",
+      "name": "Aizaz ullah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "tahir-khan",
+      "name": "Tahir Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "farhan-ullah",
+      "name": "Farhan Ullah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zayan-arif",
+      "name": "Zayan Arif",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shaista-ali",
+      "name": "Shaista Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "farman-ullah",
+      "name": "Farman Ullah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-ibrahim",
+      "name": "Muhammad Ibrahim",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zimran-arif",
+      "name": "Zimran Arif",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zeeshan-talib",
+      "name": "Zeeshan Talib",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zeeshan-saleem",
+      "name": "Zeeshan Saleem",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-kazim-rahim",
+      "name": "Muhammad Kazim Rahim",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ameer-afzal-khan",
+      "name": "Ameer Afzal Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "eshfaq-noor",
+      "name": "Eshfaq Noor",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shafi-ul-haq",
+      "name": "Shafi Ul Haq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sohail-ameen",
+      "name": "Sohail Ameen",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "imran-haidar-qaisarani",
+      "name": "Imran Haidar Qaisarani",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "nasir-ahmad",
+      "name": "Nasir Ahmad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-amin-chinoy",
+      "name": "Muhammad Amin Chinoy",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "hafiz-javed",
+      "name": "Hafiz Javed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mumraize-naqsbandi",
+      "name": "Mumraize Naqsbandi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "amir-qureshi",
+      "name": "Amir Qureshi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faisal-qamar",
+      "name": "Faisal Qamar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shahid-noor",
+      "name": "Shahid Noor",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "badar-sahito",
+      "name": "Badar Sahito",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "kashif-memon",
+      "name": "Kashif Memon",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "umer-butt",
+      "name": "Umer Butt",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khadim-hussain",
+      "name": "Khadim Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zeeshan-khan",
+      "name": "Zeeshan Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "naeem-ahmed",
+      "name": "Naeem Ahmed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faisal-masood",
+      "name": "Faisal Masood",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "naveed-khan",
+      "name": "Naveed Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shehzad-sadiq",
+      "name": "Shehzad Sadiq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "bintang-soetjahjo",
+      "name": "Bintang Soetjahjo",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "awal-hakeem",
+      "name": "Awal Hakeem",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faseeh-shahab",
+      "name": "Faseeh Shahab",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "imran-bukhari",
+      "name": "Imran Bukhari",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-tariq",
+      "name": "Muhammad Tariq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "bilal-hassan-khan",
+      "name": "Bilal Hassan Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shoaib-khan",
+      "name": "Shoaib Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "amir-jalil",
+      "name": "Amir Jalil",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-inam",
+      "name": "Muhammad Inam",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "bahadar-ali",
+      "name": "Bahadar Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-sufyan",
+      "name": "Muhammad Sufyan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ismail-hadisoebroto",
+      "name": "Ismail Hadisoebroto",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aa-dolgov",
+      "name": "AA Dolgov",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-mudassir-jamal",
+      "name": "Muhammad Mudassir Jamal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-adnan-sami",
+      "name": "Muhammad Adnan Sami",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "hafsah-binte-sohail",
+      "name": "Hafsah Binte Sohail",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "saad-ahmad",
+      "name": "Saad Ahmad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shoaib-akram",
+      "name": "Shoaib Akram",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-zee-waqar",
+      "name": "Muhammad Zee Waqar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalil-gil",
+      "name": "Khalil Gil",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "noor-rehman",
+      "name": "Noor Rehman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-hanif",
+      "name": "Muhammad Hanif",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zaki-idrees",
+      "name": "Zaki Idrees",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "riaz-sheikh",
+      "name": "Riaz Sheikh",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "naseer-ahmad",
+      "name": "Naseer Ahmad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rizwan-haroon",
+      "name": "Rizwan Haroon",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rashid-muhammad",
+      "name": "Rashid Muhammad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "majid-hussain",
+      "name": "Majid Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "syed-abdus-samad",
+      "name": "Syed Abdus Samad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "salman-haider-khan",
+      "name": "Salman Haider Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rufina-ali",
+      "name": "Rufina Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "umair-nadeem",
+      "name": "Umair Nadeem",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mehmood-ul-hassan",
+      "name": "Mehmood ul Hassan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faheem-abbasi",
+      "name": "Faheem Abbasi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "nasir-ahmed",
+      "name": "Nasir Ahmed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "naveed-baloch",
+      "name": "Naveed Baloch",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "masood-umer",
+      "name": "Masood Umer",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "anis-uddin-bhatti",
+      "name": "Anis Uddin Bhatti",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "alam-zeb-swati",
+      "name": "Alam Zeb Swati",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mumtaz",
+      "name": "Mumtaz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sikandar-hayat",
+      "name": "Sikandar Hayat",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "atiq-uz-zaman",
+      "name": "Atiq Uz Zaman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shahzad",
+      "name": "Shahzad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "fareedullah-zimri",
+      "name": "Fareedullah Zimri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "saeed-jadoon",
+      "name": "Saeed Jadoon",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aslam-mengal",
+      "name": "Aslam Mengal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abbas-ali",
+      "name": "Abbas Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asif-paracha",
+      "name": "Asif Paracha",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sarwar-ibne-salam",
+      "name": "Sarwar Ibne Salam",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abdul-latif-shahid",
+      "name": "Abdul Latif Shahid",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "attiq-uz-zaman",
+      "name": "Attiq Uz Zaman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asad-ullah-jan",
+      "name": "Asad Ullah Jan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rana-dilawaiz-nadeem",
+      "name": "Rana Dilawaiz Nadeem",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-mobushir",
+      "name": "Muhammad Mobushir",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mumtaz-hussain",
+      "name": "Mumtaz Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mazhar-ali-ch",
+      "name": "Mazhar Ali Ch",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ibrahim-farooq-pasha",
+      "name": "Ibrahim Farooq Pasha",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "md-shah-alam",
+      "name": "Md Shah Alam",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asad-qureshi",
+      "name": "Asad Qureshi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abdul-satar",
+      "name": "Abdul Satar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rizwan-akram",
+      "name": "Rizwan Akram",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khizar-ghalib",
+      "name": "Khizar Ghalib",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "atiq-durrani",
+      "name": "Atiq Durrani",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "waseem-afzal",
+      "name": "Waseem Afzal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "m-ayaz-khan",
+      "name": "M Ayaz Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abdullah-shah",
+      "name": "Abdullah Shah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mian-hanif",
+      "name": "Mian Hanif",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "akbar-jalil-zubairi",
+      "name": "Akbar Jalil Zubairi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-talha",
+      "name": "Muhammad Talha",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "dilawar-mehsood",
+      "name": "Dilawar Mehsood",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "tashfeen-ahmad",
+      "name": "Tashfeen Ahmad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "paul-mitchell",
+      "name": "Paul Mitchell",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rizwan-haroon-rashid",
+      "name": "Rizwan Haroon Rashid",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "noreen-nasir",
+      "name": "Noreen Nasir",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "hafiz-mehmood-riaz",
+      "name": "Hafiz Mehmood Riaz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "azra-saeed-awan",
+      "name": "Azra Saeed Awan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-buksh-shahwani",
+      "name": "Muhammad Buksh Shahwani",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "nighat-mir",
+      "name": "Nighat Mir",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khor-hui-min",
+      "name": "Khor Hui Min",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "lena-jafri",
+      "name": "Lena Jafri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalid-mehmud-shah",
+      "name": "Khalid Mehmud Shah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zahid-askar",
+      "name": "Zahid Askar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "kazim-nijad",
+      "name": "Kazim Nijad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sajjad-orakzai",
+      "name": "Sajjad Orakzai",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "osama-bin-saeed",
+      "name": "Osama Bin Saeed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aamir-sohail",
+      "name": "Aamir Sohail",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "yasir-hussain",
+      "name": "Yasir Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aamir-kamran",
+      "name": "Aamir Kamran",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "m-sufyan",
+      "name": "M.Sufyan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "nadeem-chaudry",
+      "name": "Brig Nadeem Chaudry",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalid-mesud",
+      "name": "Brig Khalid Mesud",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sanaullah",
+      "name": "Sanaullah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mian-javed-lqbal",
+      "name": "Mian Javed lqbal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "dil-bagh-ali-shah",
+      "name": "Dil Bagh Ali Shah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "haseeb-hussain",
+      "name": "Haseeb Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "naveed-juman",
+      "name": "Naveed Juman",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mustafa-javed",
+      "name": "Mustafa Javed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "yasir-khan",
+      "name": "Yasir Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shoaib-javed",
+      "name": "Shoaib Javed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "r-khalid-masud",
+      "name": "Brig (R) Khalid Masud",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "malik-javed-lqbal",
+      "name": "Malik Javed lqbal",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aman-ullah",
+      "name": "Aman ullah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "qaiser-azeem",
+      "name": "Qaiser Azeem",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "kamran-butt",
+      "name": "Kamran Butt",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "margaret-fok",
+      "name": "Margaret Fok",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "imran-ali-shah",
+      "name": "Imran Ali Shah",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mustafa-javed-bhalli",
+      "name": "Mustafa Javed Bhalli",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalid-masood",
+      "name": "Khalid Masood",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "m-siraj",
+      "name": "M. Siraj",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "tahseen-cheema",
+      "name": "Tahseen cheema",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "kamran-ahmed",
+      "name": "Kamran Ahmed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "haseeb-hassan",
+      "name": "Haseeb Hassan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "haroon-rashid",
+      "name": "Haroon Rashid",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "margret-fok",
+      "name": "Margret fok",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "alamzaib",
+      "name": "Alamzaib",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rafeeq",
+      "name": "Rafeeq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "tehseen-cheema",
+      "name": "Tehseen Cheema",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "baqir-hussain",
+      "name": "Baqir Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "baqi-hussain",
+      "name": "Baqi Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "m-ismail",
+      "name": "M Ismail",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shah-fahad",
+      "name": "Shah Fahad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "aman-ullah-khan-kakar",
+      "name": "Aman Ullah Khan Kakar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "nauman-hussain",
+      "name": "Nauman Hussain",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "bilal-shafiq",
+      "name": "Bilal Shafiq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mah-rukh-akhtar",
+      "name": "Mah Rukh Akhtar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-mannan-ali-khan",
+      "name": "Muhammad Mannan Ali Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalil-khatri",
+      "name": "Khalil Khatri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ali-jillani",
+      "name": "Ali Jillani",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "atif-rana",
+      "name": "Atif Rana",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ilyas-rafi",
+      "name": "Ilyas Rafi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mumtaz-chohan",
+      "name": "Mumtaz Chohan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faraz-anwar",
+      "name": "Faraz Anwar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ali-ijaz",
+      "name": "Ali Ijaz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "tahir-khattak",
+      "name": "Tahir Khattak",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "reeha-rasool",
+      "name": "Reeha rasool",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ali-jilani",
+      "name": "Ali Jilani",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "suhail-amin",
+      "name": "Suhail Amin",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "amanullah-khan-kakar",
+      "name": "Amanullah Khan Kakar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "yaser-hassan",
+      "name": "Yaser Hassan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "haroon-ahmed-khan",
+      "name": "Haroon Ahmed Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "arvid-puri",
+      "name": "Arvid Puri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "syed-mohsin-ali",
+      "name": "Syed Mohsin Ali",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mohd-yazid-bin-bajuri",
+      "name": "Mohd Yazid Bin Bajuri",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khalid-sarwar-khan",
+      "name": "Khalid Sarwar Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sheraz-anjum",
+      "name": "Sheraz Anjum",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sohail-yousaf",
+      "name": "Sohail Yousaf",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "rizwan-haider",
+      "name": "Rizwan Haider",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "gauhar-nawaz-khan",
+      "name": "Gauhar Nawaz Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sohail-yusaf",
+      "name": "Sohail Yusaf",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "faisal-butt",
+      "name": "Faisal Butt",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "daniel-seng",
+      "name": "Daniel Seng",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "asad-ullah-makhdoom",
+      "name": "Asad Ullah Makhdoom",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "amanullah-khan",
+      "name": "Amanullah Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "vikash-kumar",
+      "name": "Vikash Kumar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shahzeb",
+      "name": "Shahzeb",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "amer-aziz",
+      "name": "Amer Aziz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "daniel-pili",
+      "name": "Daniel Pili",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "zamir-soomro",
+      "name": "Zamir Soomro",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "vikash-singh",
+      "name": "Vikash Singh",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "saad-ilyas",
+      "name": "Saad Ilyas",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "haroon-ur-rasheed",
+      "name": "Haroon ur Rasheed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-shoaib-khan",
+      "name": "Muhammad Shoaib Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "mahmood-khan",
+      "name": "Brig Mahmood Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "farooq-azam-rathore",
+      "name": "Farooq Azam Rathore",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shoaib-mukhtar",
+      "name": "Shoaib Mukhtar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "muhammad-tawab-khalil",
+      "name": "Muhammad Tawab Khalil",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sahibzada-nasir-mansoor",
+      "name": "Sahibzada Nasir Mansoor",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "imran-irshad",
+      "name": "Imran Irshad",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abdul-ghafoor-sajid",
+      "name": "Abdul Ghafoor Sajid",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "omer-jamshed-khan",
+      "name": "Omer Jamshed Khan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "naureen-tasaduq",
+      "name": "Naureen Tasaduq",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "oreshkov-a-d-md",
+      "name": "Oreshkov A.D. MD",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "syed-akmal-sultan",
+      "name": "Syed Akmal Sultan",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "usama-bin-saeed",
+      "name": "Usama Bin Saeed",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "khushnud-ali-baaz",
+      "name": "Khushnud Ali Baaz",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "abu-baker-sadique",
+      "name": "Abu Baker Sadique",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shahab-uddin",
+      "name": "Shahab Uddin",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "ghulam-mehboob",
+      "name": "Ghulam Mehboob",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "imran-shinwari",
+      "name": "Imran Shinwari",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "tariq-sohail",
+      "name": "Tariq Sohail",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "sohail-rafi",
+      "name": "Sohail Rafi",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "adnan-anwar",
+      "name": "Brig. Adnan Anwar",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shahia-noor",
+      "name": "Shahia Noor",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
+    },
+    {
+      "id": "shabir-khattak",
+      "name": "Shabir Khattak",
+      "category": "Programme",
+      "photo": "",
+      "bio": ""
     }
   ],
   "abstracts": [],

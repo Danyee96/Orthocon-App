@@ -1,5 +1,5 @@
 // Install prompt + service worker registration + update flow.
-import { toast } from './utils.js?v1.0.7';
+import { toast } from './utils.js?v1.0.8';
 
 let deferred = null;
 let installed = false;

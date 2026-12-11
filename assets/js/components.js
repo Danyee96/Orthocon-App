@@ -1,7 +1,7 @@
 // Reusable UI pieces shared by several screens.
-import { icon, iconFilled } from './icons.js?v1.0.7';
-import { esc, avatar, fmt } from './utils.js?v1.0.7';
-import { isSaved, isBookmarked, speaker } from './store.js?v1.0.7';
+import { icon, iconFilled } from './icons.js?v1.0.8';
+import { esc, avatar, fmt } from './utils.js?v1.0.8';
+import { isSaved, isBookmarked, speaker } from './store.js?v1.0.8';
 
 const TRACK_TONE = { Trauma: 'gold', Arthroplasty: 'gold', Spine: 'blue', Research: 'purple', Paediatrics: 'pink' };
 export const tone = (track) => TRACK_TONE[track] || '';
@@ -18,7 +18,7 @@ export function sessionCard(s, { showDate = false } = {}) {
     <a class="session-body" href="#/session/${esc(s.id)}">
       <h3>${esc(s.title)}</h3>
       ${s.hall ? `<p>${icon('pin')} ${esc(s.hall)}</p>` : ''}
-      ${names.length ? `<p class="session-speakers">${icon('user')} ${esc(names.join(', '))}</p>` : ''}
+      ${names.length ? `<p class="session-speakers">${icon('user')} ${esc(names.slice(0, 3).join(', '))}${names.length > 3 ? ` +${names.length - 3} more` : ''}</p>` : ''}
       <span class="tag ${tone(s.track)}">${esc(s.type || s.track || 'Session')}</span>
     </a>
     ${starBtn(s.id)}

@@ -1,7 +1,7 @@
 // Data + on-device state.
 // Flow: show cached copy instantly → fetch the live content API in background →
 // re-render if anything changed. Falls back to bundled official content.
-import { CONFIG } from './config.js?v1.0.7';
+import { CONFIG } from './config.js?v1.0.8';
 
 const K = (k) => CONFIG.STORAGE_PREFIX + k;
 const read = (k, d) => { try { const v = localStorage.getItem(K(k)); return v ? JSON.parse(v) : d; } catch { return d; } };
@@ -92,3 +92,11 @@ export function markNoticesSeen() {
 }
 
 export function speaker(id) { return store.data?._speakerMap[String(id)]; }
+
+
+export function sessionMatches(session, query) {
+  const names = (session.speakers || []).map((id) => speaker(id)?.name);
+  const presentations = (session.presentations || []).flatMap((item) => [item.title, item.group, item.credit]);
+  return [session.title, session.hall, session.type, session.track, session.description, ...names, ...presentations]
+    .join(' ').toLowerCase().includes(query);
+}

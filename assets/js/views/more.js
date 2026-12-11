@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.7';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.7';
-import { store, clearSaved, markNoticesSeen, refresh, speaker } from '../store.js?v1.0.7';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.7';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.7';
+import { icon } from '../icons.js?v1.0.8';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.8';
+import { store, clearSaved, markNoticesSeen, refresh, sessionMatches } from '../store.js?v1.0.8';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.8';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.8';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All' };
@@ -71,7 +71,7 @@ function searchResults() {
   const q = searchUi.q.toLowerCase().trim();
   const d = store.data;
   if (!q) return `<p class="subheader">Popular searches</p><div class="chips wrap">${['Spine', 'Robotics', 'Trauma', 'Arthroplasty', 'Paediatrics'].map((t) => `<button class="chip" data-q="${t}">${t}</button>`).join('')}</div>`;
-  const ss = d.sessions.filter((s) => [s.title, s.track, s.type, s.hall, s.description, ...(s.speakers || []).map((id) => speaker(id)?.name)].join(' ').toLowerCase().includes(q));
+  const ss = d.sessions.filter((s) => sessionMatches(s, q));
   const sp = d.speakers.filter((s) => `${s.name} ${s.role} ${s.country}`.toLowerCase().includes(q));
   const ab = d.abstracts.filter((a) => `${a.title} ${a.field} ${a.authors}`.toLowerCase().includes(q));
   const ex = d.exhibitors.filter((x) => `${x.name} ${x.category}`.toLowerCase().includes(q));

@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.7';
-import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.7';
-import { store, isSaved, speaker } from '../store.js?v1.0.7';
-import { sessionCard, personRow, searchBox } from '../components.js?v1.0.7';
+import { icon } from '../icons.js?v1.0.8';
+import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.8';
+import { store, isSaved, speaker, sessionMatches } from '../store.js?v1.0.8';
+import { sessionCard, personRow, searchBox } from '../components.js?v1.0.8';
 
 // Filter state survives navigation (back to programme keeps your filters).
 const ui = { day: null, track: 'All', hall: 'All', q: '' };
@@ -12,7 +12,7 @@ function list() {
     s.date === ui.day &&
     (ui.track === 'All' || s.track === ui.track) &&
     (ui.hall === 'All' || s.hall === ui.hall) &&
-    (!q || [s.title, s.hall, s.type, s.track, s.description, ...(s.speakers || []).map((id) => speaker(id)?.name)].join(' ').toLowerCase().includes(q))
+    (!q || sessionMatches(s, q))
   );
   if (!items.length) return empty('No matching sessions', 'Try another day, track or keyword.', 'calendar');
   return `<div class="card-grid">${items.map((s) => sessionCard(s)).join('')}</div>`;
@@ -53,11 +53,36 @@ export function programme() {
   };
 }
 
+function facultyName(id) {
+  const person = speaker(id);
+  return person ? `<a href="#/speaker/${esc(person.id)}">${esc(person.name)}</a>` : '';
+}
+
+function presentationList(items) {
+  let previousGroup = '';
+  return items.map((item) => {
+    const group = item.group && item.group !== previousGroup ? `<h3 class="subheader">${esc(item.group)}</h3>` : '';
+    previousGroup = item.group;
+    const names = (item.speakers || []).map(facultyName).filter(Boolean).join(', ');
+    return group + `<article class="card programme-presentation">
+      <p class="muted">${esc(item.start)} – ${esc(item.end)}</p>
+      <h3>${esc(item.title)}</h3>
+      ${names ? `<p>${names}</p>` : ''}
+      ${item.credit ? `<p class="muted">${esc(item.credit)}</p>` : ''}
+      ${item.moderator ? `<p><b>Moderator</b> ${facultyName(item.moderator)}</p>` : ''}
+    </article>`;
+  }).join('');
+}
+
 export function session({ id }) {
   const d = store.data;
   const s = d.sessions.find((x) => String(x.id) === id);
   if (!s) return { html: `<div class="page">${empty('Session not found', 'It may have been removed from the programme.', 'calendar')}</div>` };
   const people = (s.speakers || []).map(speaker).filter(Boolean);
+  const roles = s.faculty || [];
+  const items = s.presentations || [];
+  const source = d.event.programmePdf && s.programmePage
+    ? `${d.event.programmePdf.split('#')[0]}#page=${s.programmePage}` : '';
   const on = isSaved(s.id);
   const sameSlot = d.sessions.filter((x) => x.id !== s.id && x.date === s.date && s.end && x.end && x.start < s.end && x.end > s.start);
   return {
@@ -68,11 +93,14 @@ export function session({ id }) {
         <h1>${esc(s.title)}</h1>
         <p>${icon('calendar')} ${esc(fmt.long(s.date))}</p>
         <p>${icon('clock')} ${esc(s.start)}${s.end ? ' – ' + esc(s.end) : ''}</p>
-        <p>${icon('pin')} ${esc([s.hall, d.event.venue].filter(Boolean).join(' · '))}</p>
+        <p>${icon('pin')} ${esc([s.hall, s.venue || d.event.venue].filter(Boolean).join(' · '))}</p>
       </section>
       <button class="btn block ${on ? 'outline' : ''}" data-save="${esc(s.id)}" data-rerender>${on ? `${icon('x')} Remove from My Agenda` : `${icon('star')} Add to My Agenda`}</button>
       ${s.description ? `<div class="card"><h3>About this session</h3><p>${esc(s.description)}</p></div>` : ''}
-      ${people.length ? sectionTitle('Faculty & speakers') + people.map(personRow).join('') : ''}
+      ${roles.length ? sectionTitle('Session faculty') + `<ul class="card programme-faculty">${roles.map((entry) => `<li><b>${esc(entry.role)}</b> ${facultyName(entry.speaker)}${entry.group ? ` <span class="muted">· ${esc(entry.group)}</span>` : ''}</li>`).join('')}</ul>`
+        : !items.length && people.length ? sectionTitle('Faculty & speakers') + people.map(personRow).join('') : ''}
+      ${items.length ? sectionTitle('Presentations') + presentationList(items) : ''}
+      ${source ? `<a class="btn outline mt" href="${esc(source)}" target="_blank" rel="noopener">${icon('file')} View in programme PDF</a>` : ''}
       ${sameSlot.length ? sectionTitle('Running at the same time') + sameSlot.map((x) => sessionCard(x)).join('') : ''}
       <a class="btn outline block mt" href="#/venue">${icon('pin')} View venue map</a>
     </div>`,

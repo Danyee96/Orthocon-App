@@ -408,3 +408,8 @@ body.is-install { background: #263c40; }
 .install-footer a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .install-screenshot { display: block; margin-top: 12px; }
 .install-screenshot img { width: auto; max-width: 100%; height: auto; max-height: 590px; margin-inline: auto; border: 1px solid var(--line); border-radius: 10px; }
+
+.programme-faculty { padding-inline-start: 36px; }
+.programme-faculty li + li { margin-top: 8px; }
+.programme-faculty a, .programme-presentation a { color: var(--green-d); text-decoration: underline; }
+.programme-presentation h3 { margin-top: 4px; }
