@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.12';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.12';
-import { store, clearSaved, markNoticesSeen, refresh, sessionMatches, speaker } from '../store.js?v1.0.12';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox, starBtn } from '../components.js?v1.0.12';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.12';
+import { icon } from '../icons.js?v1.0.13';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.13';
+import { store, clearSaved, markNoticesSeen, refresh, sessionMatches, speaker } from '../store.js?v1.0.13';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox, starBtn } from '../components.js?v1.0.13';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.13';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All', query: '' };
@@ -121,12 +121,26 @@ export function venue() {
       ${sectionTitle('Floor plans')}
       ${plans.length
         ? plans.map((p) => `<figure class="card plan"><figcaption>${esc(p.name)}</figcaption><a href="${esc(p.image)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.name)} floor plan" loading="lazy"></a></figure>`).join('')
-        : `<div class="card">
-          <h3>Conference hall directory</h3>
-          <ul><li>Sheesh Mahal · Inaugural Ceremony</li><li>Kehkashan Hall 3 · Breakfast Sessions</li><li>Halls A, B and C · Scientific sessions</li></ul>
-          <p>The conference floor map is pending.</p>
-          <a class="btn outline" href="https://www.serenahotels.com/islamabad/" target="_blank" rel="noopener">Serena Hotel venue information</a>
-        </div>`}
+        : `<figure class="card venue-schematic">
+          <figcaption>
+            <h3>Serena Islamabad venue map</h3>
+          </figcaption>
+          <section class="venue-level" aria-label="Lower Lobby">
+            <h4>Lower Lobby</h4>
+            <div class="venue-rooms">
+              <div><strong>Sheesh Mahal</strong><span>Inaugural Ceremony · 17 December</span></div>
+              <div><strong>Kehkashan Hall 3</strong><span>Breakfast Sessions · 18–19 December</span></div>
+            </div>
+          </section>
+          <section class="venue-level venue-unconfirmed" aria-label="Scientific halls">
+            <h4>Scientific halls · 18–20 December</h4>
+            <div class="venue-rooms"><div><strong>Hall A</strong></div><div><strong>Hall B</strong></div><div><strong>Hall C</strong></div></div>
+          </section>
+          <div class="btn-row">
+            <a class="btn outline" href="#/programme">View Scientific Program</a>
+            <a class="btn outline" href="https://cdn.galaxy.tf/uploads/applications/documents/001/625/663/venue-details-ish.pdf#page=1" target="_blank" rel="noopener">Serena venue details (PDF)</a>
+          </div>
+        </figure>`}
     </div>`,
   };
 }
