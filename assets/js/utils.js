@@ -1,4 +1,4 @@
-import { icon } from './icons.js?v1.0.10';
+import { icon } from './icons.js?v1.0.12';
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -35,7 +35,7 @@ export function initials(name) {
 }
 
 export function avatar(person, size = '') {
-  return person?.photo
+  return person?.photo && person.category !== 'International'
     ? `<span class="avatar ${size}"><img src="${esc(person.photo)}" alt="" loading="lazy"></span>`
     : `<span class="avatar ${size}">${esc(initials(person?.name || '?'))}</span>`;
 }

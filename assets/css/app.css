@@ -421,3 +421,7 @@ body.is-install { background: #263c40; }
 .agenda-people { margin: -4px 0 14px; padding-inline-start: 24px; color: var(--muted); }
 .agenda-people a { color: var(--green-d); text-decoration: underline; }
 .tab span { text-align: center; line-height: 1.15; }
+
+.logo-cell { gap: 8px; align-content: center; }
+.sponsor-logo-crop { display: block; position: relative; width: min(100%, var(--crop-width)); overflow: hidden; border-radius: 6px; }
+.sponsor-logo-crop img { position: absolute; max-width: none; max-height: none; height: auto; }

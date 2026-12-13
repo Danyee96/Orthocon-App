@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.10';
-import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.10';
-import { store } from '../store.js?v1.0.10';
-import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.10';
+import { icon } from '../icons.js?v1.0.12';
+import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.12';
+import { store } from '../store.js?v1.0.12';
+import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.12';
 
 const ui = { cat: 'All', q: '' };
 
@@ -38,7 +38,7 @@ export function speakerDetail({ id }) {
     title: 'Speaker',
     html: `<div class="page narrow">
       <section class="detail-hero center">
-        ${s.category === 'International' ? '' : avatar(s, 'xl')}
+        ${avatar(s, 'xl')}
         <h1>${esc(s.name)}</h1>
         <p class="center-p">${esc([s.role, s.country].filter(Boolean).join(' · '))}</p>
         <span class="tag on-dark">${esc(s.category === 'Committee' ? 'Organizing committee' : s.category === 'Programme' ? 'Programme participant' : `${s.category || ''} faculty`)}</span>
