@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:03:00+05:00",
+  "updated": "2026-12-13T14:47:00+05:00",
   "event": {
     "name": "ORTHOCON 2026",
     "edition": "37th International Pak Orthocon",
@@ -575,7 +575,8 @@
         "name": "Hayatabad Medical Complex, Peshawar",
         "description": "The hospital is a postgraduate training centre serving Peshawar, the surrounding region and patients from Afghanistan. Its Department of Orthopaedic and Spine Surgery, founded in 1996, lists 110 inpatient beds and dedicated services for trauma, spine, arthroplasty, oncology, paediatric orthopaedics and sports injuries. It also provides undergraduate and postgraduate training, post-FCPS fellowships and courses."
       }
-    ]
+    ],
+    "sponsorPoster": "data/sponsors-2026.jpg"
   },
   "sessions": [
     {
@@ -592,6 +593,20 @@
       "programmePage": 3,
       "faculty": [],
       "presentations": []
+    },
+    {
+      "id": "17-inaugural-dinner",
+      "date": "2026-12-17",
+      "start": "20:00",
+      "end": "",
+      "title": "Inaugural Dinner",
+      "hall": "",
+      "venue": "Serena Hotel, Islamabad",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Islamabad+Serena+Hotel",
+      "track": "Social",
+      "type": "Dinner",
+      "speakers": [],
+      "description": ""
     },
     {
       "id": "18-07-30-breakfast-session-eight-tables",
@@ -644,7 +659,7 @@
         {
           "start": "08:00",
           "end": "08:04",
-          "title": "Comparative Analysis of Safety and Efficacy: Conventional Mediolateral Pinning vs. Dorgan’s Lateral Cross-Pinning in Pediatric Supracondylar Fractures",
+          "title": "Comparative Analysis Of Safety And Efficacy: Conventional Mediolateral Pinning Vs. Dorgan’s Lateral Cross-Pinning In Pediatric Supracondylar Fractures",
           "page": 5,
           "speakers": [
             "shahzaeb-solangi"
@@ -689,7 +704,7 @@
         {
           "start": "08:20",
           "end": "08:24",
-          "title": "Results of Turco's One Stage Postero-Medial Release for the Correction of the Idiopathic Congenital Clubfeet: 20 Years Follow Up.",
+          "title": "Results of Turco’s One Stage Postero-Medial Release for the Correction of the Idiopathic Congenital Clubfeet: 20 Years Follow Up.",
           "page": 5,
           "speakers": [
             "abdul-rehman"
@@ -698,7 +713,7 @@
         {
           "start": "08:24",
           "end": "08:28",
-          "title": "Effectiveness of Ponseti Technique in Treatment of Idiopathic Clubfoot in Children Aged 2 to 5 Years",
+          "title": "Effectiveness of Ponseti Technique in Treatment of Idiopathic Clubfoot in age of 2 to 5 Years",
           "page": 5,
           "speakers": [
             "asif-ali-shaikh"
@@ -803,7 +818,7 @@
         {
           "start": "08:24",
           "end": "08:28",
-          "title": "'lasma Fibrinogen Levels In Relation To Diabetic Foot Ulcer Severity An lascular Impairmen",
+          "title": "Plasma Fibrinogen Levels In Relation To Diabetic Foot Ulcer Severity And Vascular Impairment",
           "page": 9,
           "speakers": [
             "zahir-khan"
@@ -863,7 +878,7 @@
         {
           "start": "08:04",
           "end": "08:08",
-          "title": "Preoperative Patient-, Tear-, Imaging-and Operative-Related Predictors of tructural Healing and Patient-Reported Functional Outcomes Followin irthroscopic Rotator Cuff Repair: A Prospective Longitudinal Prognosti Cohort Study",
+          "title": "Preoperative Patient-, Tear-, Imaging- and Operative-Related Predictors of Structural Healing and Patient-Reported Functional Outcomes Following Arthroscopic Rotator Cuff Repair: A Prospective Longitudinal Prognostic Cohort Study",
           "page": 16,
           "speakers": [
             "hasnain-ali"
@@ -908,7 +923,7 @@
         {
           "start": "08:24",
           "end": "08:28",
-          "title": "Early Postoperative Pain Trajectory as a Predictor of Delayed Functional Seedyery Following Arthroscopic sports Surgery: A Prospective Cohort",
+          "title": "Early Postoperative Pain Trajectory as a Predictor of Delayed Functional Recovery Following Arthroscopic Sports Surgery: A Prospective Cohort Study",
           "page": 16,
           "speakers": [
             "muhammad-waqar"
@@ -1275,7 +1290,7 @@
         {
           "start": "08:40",
           "end": "08:50",
-          "title": "CP - Hip Surveillance and Management",
+          "title": "CP – Hip Surveillance and Management",
           "page": 17,
           "speakers": [
             "javed-iqbal"
@@ -1311,7 +1326,7 @@
         {
           "start": "09:20",
           "end": "09:30",
-          "title": "International Faculty Lecture: Precision Limb Deformity Correction-from Planning to Reconstruction",
+          "title": "International Faculty Lecture: Precision Limb Deformity Correction—from Planning to Reconstruction",
           "page": 17,
           "speakers": [
             "tahir-khan"
@@ -1428,7 +1443,7 @@
         "m-arif-khan",
         "md-shah-alam",
         "margaret-fok",
-        "shahia-noor",
+        "shahid-noor",
         "in-ho-jeon",
         "muhammad-amin-chinoy",
         "adnan-anwar",
@@ -1471,7 +1486,7 @@
         },
         {
           "role": "Moderator",
-          "speaker": "shahia-noor",
+          "speaker": "shahid-noor",
           "group": "Regional & international fellowships"
         },
         {
@@ -1814,7 +1829,7 @@
         {
           "start": "14:55",
           "end": "15:00",
-          "title": "Randomized controlled trial to compare functional outcomes betweer _ocking compression Plates and Retrograde Intramedullary Nails ir distalfemur fractures",
+          "title": "Randomized controlled trial to compare functional outcomes between Locking compression Plates and Retrograde Intramedullary Nails in distalfemur fractures",
           "page": 14,
           "speakers": [
             "aimal-sattar"
@@ -1859,7 +1874,7 @@
         {
           "start": "15:20",
           "end": "15:25",
-          "title": "Diagnosing Osteomalacia and Its Incidence in Patients Undergoing Lon one Fracture Fixation at a Tertiary Care Hospital in Pakistan: A Prospectiv Cross-Sectional Study",
+          "title": "Diagnosing Osteomalacia and Its Incidence in Patients Undergoing Long Bone Fracture Fixation at a Tertiary Care Hospital in Pakistan: A Prospective Cross-Sectional Study",
           "page": 14,
           "speakers": [
             "rufina-ali"
@@ -2071,7 +2086,7 @@
         {
           "start": "16:15",
           "end": "16:25",
-          "title": "Diagnosing PJl In The Real World - What Is Available In 2026 In Pakistan",
+          "title": "Diagnosing PJI In The Real World - What Is Available In 2026 In Pakistan",
           "page": 8,
           "speakers": [
             "muhammad-kazim-rahim"
@@ -2382,7 +2397,7 @@
     {
       "id": "18-19-00-conference-dinner-rawal-marquee-bani-gala",
       "date": "2026-12-18",
-      "start": "19:00",
+      "start": "19:30",
       "end": "",
       "title": "Conference Dinner",
       "hall": "Rawal Marquee, Bani Gala",
@@ -2390,10 +2405,10 @@
       "type": "Social",
       "speakers": [],
       "description": "",
-      "programmePage": 8,
       "venue": "Islamabad",
       "faculty": [],
-      "presentations": []
+      "presentations": [],
+      "mapsUrl": "https://maps.app.goo.gl/TNKryMdgRCzJKTQx7?g_st=iw"
     },
     {
       "id": "19-07-30-breakfast-session-eight-tables",
@@ -2446,7 +2461,7 @@
         {
           "start": "08:00",
           "end": "08:04",
-          "title": "Assessment Of Patient Satisfaction After Limb Length Discrepancy In Cases Of Total Hip Replacement",
+          "title": "TIME Assessment Of Patient Satisfaction After Limb Length Discrepancy In Cases Of Total Hip Replacement",
           "page": 21,
           "speakers": [
             "zeeshan-khan-nazim"
@@ -2464,7 +2479,7 @@
         {
           "start": "08:08",
           "end": "08:12",
-          "title": "Burden And Temporal Trends Of Knee Osteoarthritis In South ASIA, 1990-2021: A Global Burden Of Disease Study",
+          "title": "Burden And Temporal Trends Of Knee Osteoarthritis In South ASIA, 1990–2021: A Global Burden Of Disease Study",
           "page": 21,
           "speakers": [
             "zubair-shah"
@@ -2560,7 +2575,7 @@
         {
           "start": "08:04",
           "end": "08:08",
-          "title": "Farly Clinical Outcomes of Medial Unicondylar Knee Replacement fo solated Medial Compartment Osteoarthritis: A Case Series of 15 Patients ai Ghurki Trust Teaching Hospital",
+          "title": "Early Clinical Outcomes of Medial Unicondylar Knee Replacement for Isolated Medial Compartment Osteoarthritis: A Case Series of 15 Patients at Ghurki Trust Teaching Hospital",
           "page": 27,
           "speakers": [
             "atif-ali"
@@ -2683,7 +2698,7 @@
         {
           "start": "08:12",
           "end": "08:16",
-          "title": "Comparative Cohort Study",
+          "title": "Predictive Value Of Six-Month Multidimensional Psychological Assessment For Return To Preinjury Sport After Shoulder Stabilization: A Prospective Comparative Cohort Study",
           "page": 33,
           "speakers": [
             "abdus-salam"
@@ -2692,7 +2707,7 @@
         {
           "start": "08:16",
           "end": "08:20",
-          "title": "Mieingal Antehon draciate yi ament spectistruchor Std sy Crom Pakistan",
+          "title": "Timing Of Anterior Cruciate Ligament Reconstruction And Secondary Meniscal And Chondral Injury: A Retrospective Cohort Study From Pakistan",
           "page": 33,
           "speakers": [
             "asghar-khan"
@@ -2710,7 +2725,7 @@
         {
           "start": "08:24",
           "end": "08:28",
-          "title": "Comparative Effectiveness of Braided vs. Triplicate Hamstring Graft for Primary ACL Reconstruction: A Prospective Cohort Study",
+          "title": "Comparative Effectiveness of Braided Vs Triplicate Hamstring Graft For Primary ACL Reconstruction: A Prospective Cohort Study",
           "page": 33,
           "speakers": [
             "muhammad-suliman-sajid"
@@ -2794,7 +2809,7 @@
         {
           "start": "09:05",
           "end": "09:20",
-          "title": "Is Fusion Overused in Modern Spine Surgery?",
+          "title": "Is Fusion Overused in Modern Spine Surgery? Key Note:",
           "page": 22,
           "speakers": [
             "asad-qureshi"
@@ -2839,7 +2854,7 @@
         {
           "start": "10:00",
           "end": "10:10",
-          "title": "The Endoscopic Debate: Uniportal or Biportal - Is There a Superior Technique?",
+          "title": "The Endoscopic Debate: Uniportal or Biportal – Is There a Superior Technique?",
           "page": 22,
           "speakers": [
             "rizwan-akram"
@@ -2970,7 +2985,7 @@
         {
           "start": "09:50",
           "end": "10:00",
-          "title": "Revision ACL - Art of Perfection",
+          "title": "Revision ACL - Art of Perfection Muhammad",
           "page": 28,
           "speakers": [
             "umer-butt"
@@ -3228,7 +3243,7 @@
         {
           "start": "11:15",
           "end": "11:30",
-          "title": "The Alignment Paradox in Spinal deformity: Can Overcorrection Be as Harmful as Undercorrection?",
+          "title": "The Alignment Paradox in Spinal deformity: Can Overcorrection Be as Harmful as Undercorrection? Key Note:",
           "page": 23,
           "speakers": [
             "atiq-durrani"
@@ -3453,7 +3468,7 @@
         {
           "start": "12:40",
           "end": "12:45",
-          "title": "Why does it work? - Biomechanics",
+          "title": "Why does it work? — Biomechanics",
           "page": 30,
           "speakers": [
             "shoaib-javed"
@@ -3561,7 +3576,7 @@
         {
           "start": "12:00",
           "end": "12:10",
-          "title": "Restoration of Elbow Flexion Following Brachial Plexus Injury: Nerve Transfers, Muscle Transfers and Tendon Transfers - A Comprehensive Approach to Functional Reconstruction.",
+          "title": "Restoration of Elbow Flexion Following Brachial Plexus Injury: Nerve Transfers, Muscle Transfers and Tendon Transfers – A Comprehensive Approach to Functional Reconstruction.",
           "page": 35,
           "speakers": [
             "m-siraj"
@@ -3722,7 +3737,7 @@
         {
           "start": "14:00",
           "end": "14:15",
-          "title": "Thoracolumbar TB: Which approach is best? Posterior-only, Anterior or combined",
+          "title": "Thoracolumbar TB: Which approach is best? Posterior-only, Anterior or combined Key Note:",
           "page": 24,
           "speakers": [
             "amer-aziz"
@@ -3731,7 +3746,7 @@
         {
           "start": "14:15",
           "end": "14:30",
-          "title": "Implant Associated Spinal Infections: When to Retain, Revise or Remove Implants?",
+          "title": "Implant Associated Spinal Infections: When to Retain, Revise or Remove Implants? Key Note:",
           "page": 24,
           "speakers": [
             "tariq-sohail"
@@ -3797,7 +3812,7 @@
         {
           "start": "14:00",
           "end": "14:10",
-          "title": "uture Impact of Al longevity medicine and Regenerative Medicine o Irthroscopic Orthopedics- Evolution from Mechanical Surgery to Biologic joint Preservation",
+          "title": "Future Impact of AI longevity medicine and Regenerative Medicine on Arthroscopic Orthopedics- Evolution from Mechanical Surgery to Biological joint Preservation",
           "page": 31,
           "speakers": [
             "khalid-mehmud-shah"
@@ -4070,7 +4085,7 @@
         {
           "start": "14:55",
           "end": "15:10",
-          "title": "From Acute Injury to Neglected Deformity: Anterior-Only Surgical Strategies for Subaxial Cervical Spine Trauma.",
+          "title": "From Acute Injury to Neglected Deformity: Anterior-Only Surgical Strategies for Subaxial Cervical Spine Trauma. Key Note",
           "page": 24,
           "speakers": [
             "md-shah-alam"
@@ -4618,7 +4633,7 @@
         {
           "start": "08:08",
           "end": "08:12",
-          "title": "Association of Modified Frailty Index-5 (mFI-5) with Postoperative Complications in Lumbar Degenerative Surgery: A Study Ütilizing the NSQIP Database from a Tertiary Care Hospital in Pakistan",
+          "title": "Association of Modified Frailty Index-5 (mFI-5) with Postoperative Complications in Lumbar Degenerative Surgery: A Study Utilizing the NSQIP Database from a Tertiary Care Hospital in Pakistan",
           "page": 40,
           "speakers": [
             "mohammad-khozema-safri"
@@ -4627,7 +4642,7 @@
         {
           "start": "08:12",
           "end": "08:16",
-          "title": "utcome Of Central Laminectomy And Lateral Mass Screw Fixation lultilevel Cervical Spondylotic Myelopathy. Our Experience At Ghui Hospital Lahore",
+          "title": "Outcome Of Central Laminectomy And Lateral Mass Screw Fixation In Multilevel Cervical Spondylotic Myelopathy. Our Experience At Ghurki Hospital Lahore",
           "page": 40,
           "speakers": [
             "faraz-ahmad-khan"
@@ -4636,7 +4651,7 @@
         {
           "start": "08:16",
           "end": "08:20",
-          "title": "revalence of Lumbosacral Transitional Vertebrae Among Patient resented to Hayatabad Medical Complex, Peshawa",
+          "title": "Prevalence of Lumbosacral Transitional Vertebrae Among Patients Presented to Hayatabad Medical Complex, Peshawar",
           "page": 40,
           "speakers": [
             "muhammad-bilal-khan"
@@ -4645,7 +4660,7 @@
         {
           "start": "08:20",
           "end": "08:24",
-          "title": "Abdus Salam",
+          "title": "Diminishing Returns During Halo-Pelvic Traction For Severe Rigid Spinal Deformity: Weekly Correction Kinetics And An Optimal Reassessment Window",
           "page": 40,
           "speakers": [
             "abdus-salam"
@@ -4654,7 +4669,7 @@
         {
           "start": "08:24",
           "end": "08:28",
-          "title": "ore site aporoch rva siced reier ictienes ofeilaeal aproacti",
+          "title": "One-Sided Approach, Two-Sided Relief: Effectiveness of Bilateral Decompression with or without Discectomy Through a Unilateral Approach\"",
           "page": 40,
           "speakers": [
             "khalil-afridi"
@@ -4723,7 +4738,7 @@
         {
           "start": "08:08",
           "end": "08:12",
-          "title": "Combied anteierpostesipr oebridenentagd deentaes sion fer re approach.",
+          "title": "Combined anterio-posterior debridement and decompression for the treatment of tuberculous spondylitis through single stage posterior approach.",
           "page": 43,
           "speakers": [
             "tahir-khan"
@@ -4732,7 +4747,7 @@
         {
           "start": "08:12",
           "end": "08:16",
-          "title": "Who Actually Needs Fusion? A Preoperative Instability Phenotype Stratifies DiegeNerative SponsAlolistResisiaAPropensilyivered Coion for",
+          "title": "Who Actually Needs Fusion? A Preoperative Instability Phenotype Stratifies Five-Year Outcomes After Decompression Alone Versus Fusion for Degenerative Spondylolisthesis: A Propensity-Matched Cohort",
           "page": 43,
           "speakers": [
             "farhan-ullah"
@@ -4741,7 +4756,7 @@
         {
           "start": "08:16",
           "end": "08:20",
-          "title": "-ohort Stud",
+          "title": "Arthroscopic Fixation of ACL Avulsion Fractures Using FiberWire and Endobutton: Our Clinical Experience in Patients Aged 17–55 Years",
           "page": 43,
           "speakers": [
             "sajjad-hussain"
@@ -4750,7 +4765,7 @@
         {
           "start": "08:20",
           "end": "08:24",
-          "title": "Chronic Contralateral Knee Pain and Low Back Pain in Civilian Trans-Tibial Budten is Weomen and witrashorter Daily Prosthesis Wepeshawar: Higher",
+          "title": "Chronic Contralateral Knee Pain and Low Back Pain in Civilian Trans-Tibial and Trans-Femoral Unilateral Lower Limb Amputees in Peshawar: Higher Burden in Women and with Shorter Daily Prosthesis Wear",
           "page": 43,
           "speakers": [
             "zayan-arif"
@@ -4810,7 +4825,7 @@
         {
           "start": "08:00",
           "end": "08:04",
-          "title": "raumatic Limb Loss Following Accidental Injuries: Psychologic djustment And Implications For Orthopaedic Trauma Cal",
+          "title": "Traumatic Limb Loss Following Accidental Injuries: Psychological Adjustment And Implications For Orthopaedic Trauma Care",
           "page": 47,
           "speakers": [
             "zimran-arif"
@@ -4819,7 +4834,7 @@
         {
           "start": "08:04",
           "end": "08:08",
-          "title": "Neglected Fenton's Syndrome: A Report of Two Cases with 1-Year Clinical and Radiographic Follow-up",
+          "title": "Neglected Fenton’s Syndrome: A Report of Two Cases with 1-Year Clinical and Radiographic Follow-up",
           "page": 47,
           "speakers": [
             "zeeshan-talib"
@@ -4846,7 +4861,7 @@
         {
           "start": "08:16",
           "end": "08:20",
-          "title": "mparative Efficacy And Safety Of Surgical Approaches In Total H throplasty: A Systematic Review And Network Meta-Analysis ' Randomized Controlled Trials",
+          "title": "Comparative Efficacy And Safety Of Surgical Approaches In Total Hip Arthroplasty: A Systematic Review And Network Meta-Analysis Of Randomized Controlled Trials",
           "page": 47,
           "speakers": [
             "ameer-afzal-khan"
@@ -5034,13 +5049,14 @@
       "track": "Deformity Correction",
       "type": "Deformity Correction",
       "speakers": [
+        "mahmoud-felafel",
         "asad-ullah-makhdoom",
-        "m-shoaib",
         "fareedullah-zimri",
         "amanullah-khan",
         "vikash-kumar",
         "rashid-muhammad",
         "muhammad-mannan-ali-khan",
+        "m-shoaib",
         "shahzeb",
         "daniyal-javed",
         "amer-aziz",
@@ -5054,11 +5070,11 @@
       "faculty": [
         {
           "role": "Chair",
-          "speaker": "asad-ullah-makhdoom"
+          "speaker": "mahmoud-felafel"
         },
         {
           "role": "Co-Chair",
-          "speaker": "m-shoaib"
+          "speaker": "asad-ullah-makhdoom"
         },
         {
           "role": "Moderator",
@@ -5105,7 +5121,7 @@
         {
           "start": "08:54",
           "end": "09:00",
-          "title": "Bone substitutes - Filling the gap in skeletal reconstruction: A prospective case series",
+          "title": "Bone substitutes – Filling the gap in skeletal reconstruction: A prospective case series",
           "page": 44,
           "speakers": [
             "muhammad-mannan-ali-khan"
@@ -5150,7 +5166,7 @@
         {
           "start": "09:30",
           "end": "09:50",
-          "title": "Journey of Ilizarov in Pakistan by Amer Aziz",
+          "title": "Journey of Ilizarov in Pakistan by",
           "page": 44,
           "speakers": [
             "amer-aziz"
@@ -5294,7 +5310,7 @@
         {
           "start": "09:26",
           "end": "09:38",
-          "title": "Beyond the Stump: Complications of Amputation - Recognition, Management and the Rehabilitation Specialist's Role",
+          "title": "Beyond the Stump: Complications of Amputation - Recognition, Management and the Rehabilitation Specialist’s Role",
           "page": 48,
           "speakers": [
             "shoaib-mukhtar"
@@ -5409,7 +5425,7 @@
         {
           "start": "10:54",
           "end": "11:03",
-          "title": "Flat foot management - Modern Reconstruction",
+          "title": "Flat foot management – Modern Reconstruction",
           "page": 42,
           "speakers": [
             "sheraz-anjum"
@@ -5516,9 +5532,10 @@
       "track": "Deformity Correction",
       "type": "Deformity Correction",
       "speakers": [
-        "mahmoud-felafel",
+        "amer-aziz",
         "zamir-soomro",
         "saad-ilyas",
+        "mahmoud-felafel",
         "sikandar-hayat",
         "haroon-ur-rasheed",
         "muhammad-shoaib-khan",
@@ -5530,7 +5547,7 @@
       "faculty": [
         {
           "role": "Chair",
-          "speaker": "mahmoud-felafel"
+          "speaker": "amer-aziz"
         },
         {
           "role": "Co-Chair",
@@ -5694,7 +5711,7 @@
         {
           "start": "11:15",
           "end": "11:25",
-          "title": "History of YSF - Pakistan & where we stand today",
+          "title": "History of YSF – Pakistan & where we stand today",
           "page": 49,
           "speakers": [
             "syed-akmal-sultan"
@@ -5817,7 +5834,7 @@
       "role": "Foot and ankle surgery",
       "country": "Türkiye",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/10/Prof.-Bedri-Karaismailoglu.png",
+      "photo": "",
       "bio": "An orthopaedics and traumatology associate professor at Istanbul University–Cerrahpaşa, he leads the APOA Young Surgeons Forum and the Cerrahpaşa Research, Simulation and Design Laboratory. He is vice chair of the European Foot and Ankle Society Youth Committee."
     },
     {
@@ -5826,7 +5843,7 @@
       "role": "Spine surgery",
       "country": "Nepal",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/10/Prof.-Bimal-Kumar.png",
+      "photo": "",
       "bio": "An MS in orthopaedic surgery and spine fellow, he leads orthopaedics at Kathmandu Medical College and chairs its institutional review committee. He is Nepal Orthopaedic Association president and APOA country delegate for 2025–27, a past president and founding member of the Association of Spine Surgeons of Nepal, and AO faculty. He represented the Indian Subcontinent for AO Spine in 2020–23."
     },
     {
@@ -5835,7 +5852,7 @@
       "role": "Spine surgery",
       "country": "Indonesia",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/10/Prof.-Dr.-Yudha-Matan-Sakti.png",
+      "photo": "",
       "bio": "A spine surgeon at Sardjito General Hospital and a lecturer at Universitas Gadjah Mada, Yogyakarta, he leads its orthopaedics and traumatology programme and works on pain management and stem cell research. His leadership includes the APOA Young Surgeons Forum, Indonesian College of Orthopaedics and Traumatology, the Indonesian association’s education committee and the Asia Pacific Spine Society. His continuing education work includes the Indonesian Orthopaedic Association and an AO Spine course in endoscopic surgery."
     },
     {
@@ -5844,7 +5861,7 @@
       "role": "Limb lengthening, deformity correction and paediatric orthopaedics",
       "country": "Nigeria",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/10/Prof.-Mahmoud-Abdou-Mahmoud-Felafel.png",
+      "photo": "",
       "bio": "An orthopaedic consultant whose specialties include limb lengthening, correction of deformities and children’s orthopaedics."
     },
     {
@@ -5853,7 +5870,7 @@
       "role": "Foot and ankle surgery and hip arthroplasty",
       "country": "Norway",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/10/Prof.-Ole-Christian-L.-Brun.png",
+      "photo": "",
       "bio": "An orthopaedic consultant specialising in foot and ankle care and hip replacement."
     },
     {
@@ -5862,7 +5879,7 @@
       "role": "Spine surgery",
       "country": "China",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/10/Prof.-Zheng-Zhaomin.png",
+      "photo": "",
       "bio": "An MD and PhD, he holds deputy leadership roles in spine surgery at the First Affiliated Hospital of Sun Yat-sen University and at its pain research centre. He directs Guangdong’s spinal deformity engineering research centre, serves on the ISASS-AP and APSS boards, was the 24th PASSMISS president and is a deputy editor of Asia Spine Journal."
     },
     {
@@ -5871,7 +5888,7 @@
       "role": "Orthopaedic surgery",
       "country": "South Korea",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/11/Prof.-Yang-Guk-Chung.png",
+      "photo": "",
       "bio": "Emeritus orthopaedics professor at the Catholic University of Korea’s College of Medicine."
     },
     {
@@ -5880,7 +5897,7 @@
       "role": "Spinal deformity surgery",
       "country": "Hong Kong",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/11/Prof.-Kenneth-M-C-Cheung.png",
+      "photo": "",
       "bio": "The Jessie Ho Professor in Spine Surgery at the University of Hong Kong specialises in spinal deformities in children and adults. He headed its orthopaedics and traumatology department through December 2021 and took office as chief executive of HKU–Shenzhen Hospital in July 2022. He previously led the Hong Kong College of Orthopaedic Surgeons and was the first Chinese president of the Scoliosis Research Society (2016–17), which awarded him its Walter P. Blount Humanitarian Award in 2021."
     },
     {
@@ -5889,7 +5906,7 @@
       "role": "Shoulder and elbow surgery",
       "country": "South Korea",
       "category": "International",
-      "photo": "https://orthocon2026.com/wp-content/uploads/2026/11/Prof.-In-Ho-Jeon.png",
+      "photo": "",
       "bio": "Professor of orthopaedic surgery at Asan Medical Center and the University of Ulsan College of Medicine, he directs Asan’s International Office. The conference lists him as SICOT president-elect, a past president of the APOA Hand & Upper Limb Society, an associate editor of the Journal of Shoulder and Elbow Surgery and author of over 380 publications. His international work covers education, access to care and digital innovation."
     },
     {
@@ -7821,13 +7838,6 @@
       "bio": ""
     },
     {
-      "id": "shahia-noor",
-      "name": "Shahia Noor",
-      "category": "Programme",
-      "photo": "",
-      "bio": ""
-    },
-    {
       "id": "shabir-khattak",
       "name": "Shabir Khattak",
       "category": "Programme",
@@ -7837,7 +7847,302 @@
   ],
   "abstracts": [],
   "exhibitors": [],
-  "sponsors": [],
+  "sponsors": [
+    {
+      "id": "horizon-pharmaceuticals-pvt-ltd",
+      "name": "Horizon Pharmaceuticals (Pvt) Ltd.",
+      "tier": "Diamond",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "neutro-pharma",
+      "name": "Neutro Pharma",
+      "tier": "Platinum",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "cell-laboratories-pvt-ltd",
+      "name": "Cell Laboratories (Pvt) Ltd.",
+      "tier": "Platinum",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "med-life-pharmaceuticals",
+      "name": "Med Life Pharmaceuticals",
+      "tier": "Gold",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "hilton-pharma",
+      "name": "Hilton Pharma",
+      "tier": "Gold",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "genix",
+      "name": "Genix",
+      "tier": "Gold",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "solace-pharma",
+      "name": "Solace Pharma",
+      "tier": "Gold",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "cotton-craft",
+      "name": "Cotton Craft",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "getz-pharma",
+      "name": "Getz Pharma",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "pharmevo",
+      "name": "PharmEvo",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "hiranis-pharmaceuticals-pvt-limited",
+      "name": "Hiranis Pharmaceuticals (Pvt) Limited",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "nabiqasim-pharma",
+      "name": "Nabiqasim Pharma",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "agp",
+      "name": "AGP",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "shaigan",
+      "name": "Shaigan",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "chiesi",
+      "name": "Chiesi",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "atco",
+      "name": "ATCO",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "rech-international",
+      "name": "Rech International",
+      "tier": "Silver",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "ccl",
+      "name": "CCL",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "searle-pakistan-limited",
+      "name": "Searle Pakistan Limited",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "herbion-pharma",
+      "name": "Herbion Pharma",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "genetics-pharmaceuticals",
+      "name": "Genetics Pharmaceuticals",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "pfp",
+      "name": "PFP",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "matrix",
+      "name": "Matrix",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "scotmann",
+      "name": "Scotmann",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "helix-pharma",
+      "name": "Helix Pharma",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "tabros",
+      "name": "Tabros",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "macter",
+      "name": "Macter",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "allied",
+      "name": "Allied",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "bionix",
+      "name": "Bionix",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "martin-dow",
+      "name": "Martin Dow",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "ferozsons-laboratories-limited",
+      "name": "Ferozsons Laboratories Limited",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "sami-pharmaceuticals",
+      "name": "SAMI Pharmaceuticals",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "gentek-pharma",
+      "name": "GenTek Pharma",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "pharmedic",
+      "name": "Pharmedic",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "jenner-pharmaceuticals",
+      "name": "Jenner Pharmaceuticals",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "rifa-life-sciences",
+      "name": "Rifa Life Sciences",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "dyson-research-laboratories",
+      "name": "Dyson Research Laboratories",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "maq",
+      "name": "MAQ",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "aster-pharmacy",
+      "name": "Aster Pharmacy",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "mcolson-research-laboratories",
+      "name": "McOlson Research Laboratories",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "hi-zone-pharma-pvt-ltd",
+      "name": "Hi Zone Pharma (Pvt.) Ltd.",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    }
+  ],
   "announcements": [],
   "faqs": []
 }

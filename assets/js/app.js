@@ -1,26 +1,27 @@
 // ORTHOCON 2026 · App entry: layout, router and global interactions.
-import { icon, iconFilled } from './icons.js?v1.0.8';
-import { $, esc, toast } from './utils.js?v1.0.8';
-import { store, loadData, onChange, toggleSaved, toggleBookmark, isSaved, unreadCount, refresh } from './store.js?v1.0.8';
-import { CONFIG } from './config.js?v1.0.8';
-import { registerSW, onInstallChange } from './pwa.js?v1.0.8';
-import { home } from './views/home.js?v1.0.8';
-import { programme, session } from './views/programme.js?v1.0.8';
-import { speakers, speakerDetail, committee } from './views/people.js?v1.0.8';
-import { abstracts, abstractDetail } from './views/research.js?v1.0.8';
-import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js?v1.0.8';
-import { agenda, explore, venue, search, notifications, info, faq, install, profile } from './views/more.js?v1.0.8';
+import { icon, iconFilled } from './icons.js?v1.0.10';
+import { $, esc, toast } from './utils.js?v1.0.10';
+import { store, loadData, onChange, toggleSaved, toggleBookmark, isSaved, unreadCount, refresh } from './store.js?v1.0.10';
+import { CONFIG } from './config.js?v1.0.10';
+import { registerSW, onInstallChange } from './pwa.js?v1.0.10';
+import { home } from './views/home.js?v1.0.10';
+import { programme, session } from './views/programme.js?v1.0.10';
+import { speakers, speakerDetail, committee } from './views/people.js?v1.0.10';
+import { abstracts, abstractDetail } from './views/research.js?v1.0.10';
+import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js?v1.0.10';
+import { agenda, explore, venue, search, notifications, info, faq, install, profile, social } from './views/more.js?v1.0.10';
 
 /* ───────── Routes ─────────
    path → { view, title, tab (bottom-nav highlight), top (top-level screen) } */
 const ROUTES = [
   ['/', home, 'ORTHOCON 2026', 'home', true],
-  ['/programme', programme, 'Programme', 'programme', true],
+  ['/programme', programme, 'Scientific Program', 'programme', true],
   ['/session/:id', session, 'Session', 'programme'],
   ['/explore', explore, 'Explore', 'explore', true],
-  ['/speakers', speakers, 'Speakers', 'explore'],
+  ['/speakers', speakers, 'National / International Speakers', 'explore'],
   ['/speaker/:id', speakerDetail, 'Speaker', 'explore'],
   ['/committee', committee, 'Committee', 'explore'],
+  ['/social', social, 'Social Programme', 'explore'],
   ['/abstracts', abstracts, 'Abstracts', 'explore'],
   ['/abstract/:id', abstractDetail, 'Abstract', 'explore'],
   ['/exhibitors', exhibitors, 'Exhibitors', 'explore'],
@@ -38,14 +39,14 @@ const ROUTES = [
 
 const TABS = [
   ['home', 'home', 'Home', '#/'],
-  ['programme', 'calendar', 'Programme', '#/programme'],
+  ['programme', 'calendar', 'Scientific Program', '#/programme'],
   ['explore', 'compass', 'Explore', '#/explore'],
   ['agenda', 'star', 'My Agenda', '#/agenda'],
   ['profile', 'user', 'Profile', '#/profile'],
 ];
 
 const SIDEBAR = [
-  ['Conference', [['home', 'Home', '#/'], ['calendar', 'Scientific programme', '#/programme'], ['users', 'Faculty & speakers', '#/speakers'], ['file', 'Abstracts & posters', '#/abstracts'], ['store', 'Exhibitors', '#/exhibitors'], ['award', 'Sponsors', '#/sponsors'], ['pin', 'Venue & floor plans', '#/venue']]],
+  ['Conference', [['home', 'Home', '#/'], ['calendar', 'Scientific Program', '#/programme'], ['users', 'National / International Speakers', '#/speakers'], ['calendar', 'Social Programme', '#/social'], ['store', 'Exhibitors', '#/exhibitors'], ['award', 'Sponsors', '#/sponsors'], ['pin', 'Venue & floor plans', '#/venue']]],
   ['My conference', [['star', 'My Agenda', '#/agenda'], ['bell', 'Announcements', '#/notifications'], ['user', 'Profile & app', '#/profile']]],
   ['About', [['users', 'Organizing committee', '#/committee'], ['info', 'Conference information', '#/info'], ['help', 'FAQs', '#/faq']]],
 ];

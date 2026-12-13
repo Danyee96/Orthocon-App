@@ -1,7 +1,7 @@
 // Reusable UI pieces shared by several screens.
-import { icon, iconFilled } from './icons.js?v1.0.8';
-import { esc, avatar, fmt } from './utils.js?v1.0.8';
-import { isSaved, isBookmarked, speaker } from './store.js?v1.0.8';
+import { icon, iconFilled } from './icons.js?v1.0.10';
+import { esc, avatar, fmt } from './utils.js?v1.0.10';
+import { isSaved, isBookmarked, speaker } from './store.js?v1.0.10';
 
 const TRACK_TONE = { Trauma: 'gold', Arthroplasty: 'gold', Spine: 'blue', Research: 'purple', Paediatrics: 'pink' };
 export const tone = (track) => TRACK_TONE[track] || '';
@@ -27,11 +27,11 @@ export function sessionCard(s, { showDate = false } = {}) {
 
 export function personRow(p) {
   const sub = [p.role, p.country].filter(Boolean).join(' · ');
-  return `<a class="row-card" href="#/speaker/${esc(p.id)}">${avatar(p)}<span class="row-content"><b>${esc(p.name)}</b><small>${esc(sub)}</small></span>${icon('chevron', 'go')}</a>`;
+  return `<a class="row-card" href="#/speaker/${esc(p.id)}">${p.category === 'International' ? '' : avatar(p)}<span class="row-content"><b>${esc(p.name)}</b><small>${esc(sub)}</small></span>${icon('chevron', 'go')}</a>`;
 }
 
 export function personTile(p) {
-  return `<a class="person-tile" href="#/speaker/${esc(p.id)}">${avatar(p, 'lg')}<b>${esc(p.name)}</b><small>${esc([p.role, p.country].filter(Boolean).join(' · '))}</small></a>`;
+  return `<a class="person-tile" href="#/speaker/${esc(p.id)}">${p.category === 'International' ? '' : avatar(p, 'lg')}<b>${esc(p.name)}</b><small>${esc(p.category === 'International' ? p.country : [p.role, p.country].filter(Boolean).join(' · '))}</small></a>`;
 }
 
 export function abstractRow(a) {

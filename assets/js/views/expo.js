@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.8';
-import { esc, empty, $, debounce } from '../utils.js?v1.0.8';
-import { store } from '../store.js?v1.0.8';
-import { exhibitorRow, searchBox } from '../components.js?v1.0.8';
+import { icon } from '../icons.js?v1.0.10';
+import { esc, empty, $, debounce } from '../utils.js?v1.0.10';
+import { store } from '../store.js?v1.0.10';
+import { exhibitorRow, searchBox } from '../components.js?v1.0.10';
 
 const ui = { q: '' };
 
@@ -46,10 +46,11 @@ export function exhibitorDetail({ id }) {
   };
 }
 
-const TIERS = ['Platinum', 'Gold', 'Silver', 'Supporting'];
+const TIERS = ['Diamond', 'Platinum', 'Gold', 'Silver', 'Bronze', 'Supporting'];
 
 export function sponsors() {
   const list = store.data.sponsors;
+  const poster = store.data.event.sponsorPoster;
   const tiers = [...TIERS, ...new Set(list.map((s) => s.tier).filter((t) => !TIERS.includes(t)))];
   const body = list.length
     ? tiers.map((t) => {
@@ -57,5 +58,5 @@ export function sponsors() {
         return ss.length ? `<div class="card"><h3>${esc(t)} partners</h3><div class="logo-grid">${ss.map((s) => `<a class="logo-cell" ${s.website ? `href="${esc(s.website)}" target="_blank" rel="noopener"` : ''}>${s.logo ? `<img src="${esc(s.logo)}" alt="${esc(s.name)}" loading="lazy">` : `<b>${esc(s.name)}</b>`}</a>`).join('')}</div></div>` : '';
       }).join('')
     : `<div class="highlight-card center">${icon('award', 'big')}<h3>Sponsor list unavailable</h3><p>The conference site has not published a sponsor list.</p></div>`;
-  return { html: `<div class="page narrow"><h1 class="page-title">Sponsors & partners</h1><p class="lead">The organisations supporting ORTHOCON 2026.</p>${body}</div>` };
+  return { html: `<div class="page narrow"><h1 class="page-title">Sponsors & partners</h1><p class="lead">The organisations supporting ORTHOCON 2026.</p>${poster ? `<details class="accordion"><summary>Official sponsor poster${icon('chevron')}</summary><a href="${esc(poster)}" target="_blank" rel="noopener"><img src="${esc(poster)}" alt="Official ORTHOCON 2026 sponsor poster" loading="lazy"></a></details>` : ''}${body}</div>` };
 }

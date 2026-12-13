@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.8';
-import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.8';
-import { store, isSaved, speaker, sessionMatches } from '../store.js?v1.0.8';
-import { sessionCard, personRow, searchBox } from '../components.js?v1.0.8';
+import { icon } from '../icons.js?v1.0.10';
+import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.10';
+import { store, isSaved, speaker, sessionMatches } from '../store.js?v1.0.10';
+import { sessionCard, personRow, searchBox } from '../components.js?v1.0.10';
 
 // Filter state survives navigation (back to programme keeps your filters).
 const ui = { day: null, track: 'All', hall: 'All', q: '' };
@@ -9,7 +9,7 @@ const ui = { day: null, track: 'All', hall: 'All', q: '' };
 function list() {
   const q = ui.q.toLowerCase().trim();
   const items = store.data.sessions.filter((s) =>
-    s.date === ui.day &&
+    s.track !== 'Social' && s.date === ui.day &&
     (ui.track === 'All' || s.track === ui.track) &&
     (ui.hall === 'All' || s.hall === ui.hall) &&
     (!q || sessionMatches(s, q))
@@ -25,13 +25,13 @@ export function programme() {
     const today = new Date().toISOString().slice(0, 10);
     ui.day = days.includes(today) ? today : days[0];
   }
-  const tracks = ['All', ...new Set(d.sessions.map((s) => s.track).filter(Boolean))];
-  const halls = ['All', ...new Set(d.sessions.map((s) => s.hall).filter(Boolean))];
+  const tracks = ['All', ...new Set(d.sessions.filter((s) => s.track !== 'Social').map((s) => s.track).filter(Boolean))];
+  const halls = ['All', ...new Set(d.sessions.filter((s) => s.track !== 'Social').map((s) => s.hall).filter(Boolean))];
   const pdf = d.event.programmePdf;
   return {
     html: `<div class="page">
       <div class="page-head">
-        <div><h1 class="page-title">Scientific programme</h1><p class="lead">All times are in Pakistan Standard Time. Star a session to add it to My Agenda.</p></div>
+        <div><h1 class="page-title">Scientific Program</h1><p class="lead">All times are in Pakistan Standard Time. Star a session to add it to My Agenda.</p></div>
         ${pdf ? `<a class="btn outline" href="${esc(pdf)}" target="_blank" rel="noopener">${icon('download')} Full programme (PDF)</a>` : ''}
       </div>
       <div class="chips" role="tablist">${days.map((x) => `<button class="chip day ${x === ui.day ? 'active' : ''}" data-day="${x}" role="tab" aria-selected="${x === ui.day}"><small>${fmt.dayName(x)}</small><b>${fmt.dayNum(x)}</b></button>`).join('')}</div>
@@ -102,7 +102,8 @@ export function session({ id }) {
       ${items.length ? sectionTitle('Presentations') + presentationList(items) : ''}
       ${source ? `<a class="btn outline mt" href="${esc(source)}" target="_blank" rel="noopener">${icon('file')} View in programme PDF</a>` : ''}
       ${sameSlot.length ? sectionTitle('Running at the same time') + sameSlot.map((x) => sessionCard(x)).join('') : ''}
-      <a class="btn outline block mt" href="#/venue">${icon('pin')} View venue map</a>
+      ${s.mapsUrl ? `<a class="btn outline block mt" href="${esc(s.mapsUrl)}" target="_blank" rel="noopener">${icon('pin')} Open in Maps</a>`
+        : `<a class="btn outline block mt" href="#/venue">${icon('pin')} View venue map</a>`}
     </div>`,
   };
 }

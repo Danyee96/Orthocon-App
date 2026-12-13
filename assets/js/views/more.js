@@ -1,39 +1,100 @@
-import { icon } from '../icons.js?v1.0.8';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.8';
-import { store, clearSaved, markNoticesSeen, refresh, sessionMatches } from '../store.js?v1.0.8';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox } from '../components.js?v1.0.8';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.8';
+import { icon } from '../icons.js?v1.0.10';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.10';
+import { store, clearSaved, markNoticesSeen, refresh, sessionMatches, speaker } from '../store.js?v1.0.10';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox, starBtn } from '../components.js?v1.0.10';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.10';
 
 /* ───────── My Agenda ───────── */
-const agendaUi = { day: 'All' };
+const agendaUi = { day: 'All', query: '' };
+
+function agendaResults(mine) {
+  const query = agendaUi.query.toLowerCase().trim();
+  if (query) {
+    const terms = query.split(/\s+/);
+    const groups = [['Saved sessions', mine], ['Other sessions', store.data.sessions.filter((s) => !store.saved.includes(String(s.id)))]];
+    const results = groups.map(([title, sessions]) => {
+      const matches = sessions.map((s) => {
+        const roles = new Map();
+        const addRole = (id, role) => {
+          if (!roles.has(id)) roles.set(id, new Set());
+          if (role) roles.get(id).add(role);
+        };
+        (s.speakers || []).forEach((id) => addRole(id));
+        (s.faculty || []).forEach((entry) => addRole(entry.speaker, entry.role));
+        (s.presentations || []).forEach((item) => {
+          (item.speakers || []).forEach((id) => addRole(id, 'Presenter'));
+          if (item.moderator) addRole(item.moderator, 'Moderator');
+        });
+        const people = [...roles].map(([id, labels]) => ({
+          person: speaker(id), roles: [...labels].join(', '),
+        })).filter(({ person, roles }) => person && terms.every((term) =>
+          `${person.name} ${person.role || ''} ${roles}`.toLowerCase().includes(term)));
+        if (!people.length && !sessionMatches(s, query)) return '';
+        return sessionCard(s, { showDate: true }) + (people.length ? `<ul class="agenda-people">
+          ${people.map(({ person, roles }) => `<li><a href="#/speaker/${esc(person.id)}">${esc(person.name)}</a>${roles ? ` · ${esc(roles)}` : ''}${person.role ? ` · ${esc(person.role)}` : ''}</li>`).join('')}
+        </ul>` : '');
+      }).join('');
+      return matches ? sectionTitle(title) + matches : '';
+    }).join('');
+    return results || empty('No matching sessions', 'Try a full name, session role, or talk title.', 'search');
+  }
+  const byDay = {};
+  mine.filter((s) => agendaUi.day === 'All' || s.date === agendaUi.day)
+    .forEach((s) => (byDay[s.date] ||= []).push(s));
+  const clash = (s) => mine.some((x) => x.id !== s.id && x.date === s.date && s.end && x.end && x.start < s.end && x.end > s.start);
+  return Object.entries(byDay).map(([day, ss]) => `<p class="subheader">${esc(fmt.long(day))}</p>${ss.map((s) => (clash(s) ? `<div class="clash">${icon('clock')} Overlaps with another saved session</div>` : '') + sessionCard(s)).join('')}`).join('')
+    || empty('Your agenda is empty', 'Star a session to add it to your agenda.', 'star');
+}
+
 export function agenda() {
-  const d = store.data;
-  const mine = d.sessions.filter((s) => store.saved.includes(String(s.id)));
+  const mine = store.data.sessions.filter((s) => store.saved.includes(String(s.id)));
   const days = [...new Set(mine.map((s) => s.date))].sort();
   if (agendaUi.day !== 'All' && !days.includes(agendaUi.day)) agendaUi.day = 'All';
-  const shown = mine.filter((s) => agendaUi.day === 'All' || s.date === agendaUi.day);
-  // Group by day
-  const byDay = {};
-  shown.forEach((s) => (byDay[s.date] ||= []).push(s));
-  const clash = (s) => mine.some((x) => x.id !== s.id && x.date === s.date && s.end && x.end && x.start < s.end && x.end > s.start);
   return {
     html: `<div class="page narrow">
       <h1 class="page-title">My Agenda</h1>
-      <p class="lead">Your personal conference plan. Star any session to add it here. It's saved on this device.</p>
+      <p class="lead">Search by full name, session role, or talk title. Star a session to save it on this device.</p>
+      <div class="filters">${searchBox('agenda-query', 'Search name, role or talk title…', agendaUi.query)}</div>
       <div class="stat-row"><div class="stat"><b>${mine.length}</b><span>Saved sessions</span></div><div class="stat"><b>${days.length}</b><span>Conference days</span></div></div>
-      ${mine.length ? `<div class="chips"><button class="chip ${agendaUi.day === 'All' ? 'active' : ''}" data-aday="All">All days</button>${days.map((x) => `<button class="chip ${agendaUi.day === x ? 'active' : ''}" data-aday="${x}">${esc(fmt.short(x))}</button>`).join('')}</div>` : ''}
-      ${Object.entries(byDay).map(([day, ss]) => `<p class="subheader">${esc(fmt.long(day))}</p>${ss.map((s) => (clash(s) ? `<div class="clash">${icon('clock')} Overlaps with another saved session</div>` : '') + sessionCard(s)).join('')}`).join('') || empty('Your agenda is empty', 'Open the programme and star the sessions you would like to attend.', 'star')}
-      <a class="btn outline block mt" href="#/programme">${icon('plus')} Explore programme</a>
+      <div class="chips" id="agenda-days" ${!mine.length || agendaUi.query.trim() ? 'hidden' : ''}><button class="chip ${agendaUi.day === 'All' ? 'active' : ''}" data-aday="All">All days</button>${days.map((x) => `<button class="chip ${agendaUi.day === x ? 'active' : ''}" data-aday="${x}">${esc(fmt.short(x))}</button>`).join('')}</div>
+      <div id="agenda-results">${agendaResults(mine)}</div>
+      <a class="btn outline block mt" href="#/programme">${icon('plus')} Explore Scientific Program</a>
     </div>`,
-    mount(root) { root.querySelectorAll('[data-aday]').forEach((b) => (b.onclick = () => { agendaUi.day = b.dataset.aday; window.__rerender(); })); },
+    mount(root) {
+      const input = $('#agenda-query', root);
+      input.addEventListener('input', debounce(() => {
+        agendaUi.query = input.value;
+        $('#agenda-days', root).hidden = !mine.length || Boolean(agendaUi.query.trim());
+        $('#agenda-results', root).innerHTML = agendaResults(mine);
+      }));
+      root.querySelectorAll('[data-aday]').forEach((b) => (b.onclick = () => { agendaUi.day = b.dataset.aday; window.__rerender(); }));
+    },
   };
+}
+
+export function social() {
+  const events = store.data.sessions.filter((s) => s.track === 'Social');
+  return { html: `<div class="page narrow"><h1 class="page-title">Social Programme</h1>
+    ${events.map((event) => {
+      const [hours, minutes] = event.start.split(':').map(Number);
+      const time = `${hours % 12 || 12}:${String(minutes).padStart(2, '0')} ${hours < 12 ? 'AM' : 'PM'}`;
+      return `<article class="card social-event">
+        ${starBtn(event.id)}
+        <h2>${esc(event.title)}</h2>
+        <p>${icon('calendar')} ${esc(fmt.long(event.date))}</p>
+        <p>${icon('clock')} ${esc(time)} PKT</p>
+        <p>${icon('pin')} ${esc([event.hall, event.venue].filter(Boolean).join(', '))}</p>
+        ${event.mapsUrl ? `<a class="btn outline" href="${esc(event.mapsUrl)}" target="_blank" rel="noopener">Open in Maps</a>` : ''}
+      </article>`;
+    }).join('') || empty('Social events unavailable', 'Check back for updates.', 'calendar')}
+  </div>` };
 }
 
 /* ───────── Explore (hub) ───────── */
 export function explore() {
   const items = [
-    ['users', 'Faculty & speakers', 'National and international experts', '#/speakers'],
-    ['file', 'Abstracts & posters', 'Scientific research and e-posters', '#/abstracts'],
+    ['users', 'National / International Speakers', 'Browse conference speakers', '#/speakers'],
+    ['calendar', 'Social Programme', 'Conference dinners and venues', '#/social'],
     ['store', 'Exhibition', 'Explore the exhibitor area', '#/exhibitors'],
     ['award', 'Sponsors & partners', 'Meet our event partners', '#/sponsors'],
     ['pin', 'Venue & floor plans', 'Find your way around Serena Hotel', '#/venue'],
@@ -60,7 +121,12 @@ export function venue() {
       ${sectionTitle('Floor plans')}
       ${plans.length
         ? plans.map((p) => `<figure class="card plan"><figcaption>${esc(p.name)}</figcaption><a href="${esc(p.image)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.name)} floor plan" loading="lazy"></a></figure>`).join('')
-        : empty('Floor plans unavailable', 'The conference site has not published a floor plan.', 'pin')}
+        : `<div class="card">
+          <h3>Conference hall directory</h3>
+          <ul><li>Sheesh Mahal · Inaugural Ceremony</li><li>Kehkashan Hall 3 · Breakfast Sessions</li><li>Halls A, B and C · Scientific sessions</li></ul>
+          <p>The conference floor map is pending.</p>
+          <a class="btn outline" href="https://www.serenahotels.com/islamabad/" target="_blank" rel="noopener">Serena Hotel venue information</a>
+        </div>`}
     </div>`,
   };
 }

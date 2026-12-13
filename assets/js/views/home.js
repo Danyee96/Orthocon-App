@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.8';
-import { esc, fmt, sectionTitle } from '../utils.js?v1.0.8';
-import { store } from '../store.js?v1.0.8';
-import { isInstalled } from '../pwa.js?v1.0.8';
-import { sessionCard, personTile } from '../components.js?v1.0.8';
+import { icon } from '../icons.js?v1.0.10';
+import { esc, fmt, sectionTitle } from '../utils.js?v1.0.10';
+import { store } from '../store.js?v1.0.10';
+import { isInstalled } from '../pwa.js?v1.0.10';
+import { sessionCard, personTile } from '../components.js?v1.0.10';
 
 function countdown(start) {
   const [y, m, d] = start.split('-').map(Number);
@@ -53,10 +53,10 @@ export function home() {
         <div>
           ${sectionTitle('Explore the conference')}
           <div class="quick-grid">
-            ${quick('calendar', 'Programme', '#/programme')}
-            ${quick('users', 'Speakers', '#/speakers')}
-            ${quick('file', 'Abstracts', '#/abstracts')}
-            ${quick('store', 'Exhibitors', '#/exhibitors')}
+            ${quick('calendar', 'Scientific Program', '#/programme')}
+            ${quick('users', 'National / International Speakers', '#/speakers')}
+            ${quick('calendar', 'Social Programme', '#/social')}
+            ${quick('award', 'Sponsors', '#/sponsors')}
             ${quick('pin', 'Venue', '#/venue')}
             ${quick('star', 'My Agenda', '#/agenda')}
           </div>
@@ -65,7 +65,7 @@ export function home() {
         </div>
         <div>
           ${sectionTitle('International faculty', 'View all', '#/speakers')}
-          <div class="tile-grid">${intl.slice(0, 6).map(personTile).join('')}</div>
+          <div class="tile-grid">${intl.map(personTile).join('')}</div>
           <div class="highlight-card">
             <span class="topic">${icon('sparkle')} 2026 highlights</span>
             <h3>Conference highlights</h3>

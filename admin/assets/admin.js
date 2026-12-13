@@ -7,7 +7,7 @@
 
   /* ───────── Schema ───────── */
   const CATEGORIES = ['International', 'National', 'Committee', 'Programme'];
-  const TIERS = ['Platinum', 'Gold', 'Silver', 'Supporting'];
+  const TIERS = ['Diamond', 'Platinum', 'Gold', 'Silver', 'Bronze', 'Supporting'];
 
   const SECTIONS = [
     { key: 'dashboard', label: 'Dashboard', icon: '◧' },

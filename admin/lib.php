@@ -84,9 +84,13 @@ function load_content(): array {
 }
 
 function update_bundled_programme(array $content): array {
-    // Replace the previous bundled timetable only when its saved copy is intact.
+    // Replace earlier bundled timetables only when the saved copy is intact.
     $old = json_encode($content['sessions'] ?? null, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-    if (hash('sha256', $old) !== 'd99cdd7861eb1999763afe29baa20e4f7673690fc0c783259ecaf88005c1dc62') {
+    $previous = [
+        'd99cdd7861eb1999763afe29baa20e4f7673690fc0c783259ecaf88005c1dc62',
+        '2ed93bcb3176ab673e455ebabdbb7de223410700f054d6d9826872962a474336',
+    ];
+    if (!in_array(hash('sha256', $old), $previous, true)) {
         return $content;
     }
 
@@ -96,9 +100,19 @@ function update_bundled_programme(array $content): array {
         $id = $speaker['id'];
         $speakers[$id] = array_replace($speakers[$id] ?? [], $speaker);
     }
+    foreach ($speakers as &$speaker) {
+        if (($speaker['category'] ?? '') === 'International') {
+            $speaker['photo'] = '';
+        }
+    }
+    unset($speaker);
     $content['speakers'] = array_values($speakers);
     $content['sessions'] = $official['sessions'];
     $content['event']['programmePdf'] = $official['event']['programmePdf'];
+    if (empty($content['sponsors'])) {
+        $content['sponsors'] = $official['sponsors'];
+        $content['event']['sponsorPoster'] = $official['event']['sponsorPoster'];
+    }
     return $content;
 }
 
