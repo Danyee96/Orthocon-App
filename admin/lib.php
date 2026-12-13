@@ -77,6 +77,10 @@ function load_content(): array {
     if (is_file(CONTENT_FILE)) {
         $content = json_decode((string) file_get_contents(CONTENT_FILE), true);
         if (is_array($content['event'] ?? null) && empty($content['isDemo'])) {
+            if (empty($content['event']['floorPlans'])) {
+                $official = json_decode((string) file_get_contents(OFFICIAL_FILE), true);
+                $content['event']['floorPlans'] = $official['event']['floorPlans'] ?? [];
+            }
             return update_bundled_programme($content);
         }
     }

@@ -2,17 +2,17 @@
    ▸ Bump VERSION and the matching asset URL versions when shipping app changes.
      Installed apps then show "A new version is available → Update".
    ▸ Content edits made in /admin do NOT need a version bump. */
-const VERSION = 'v1.0.13';
+const VERSION = 'v1.0.14';
 const SHELL = `orthocon-shell-${VERSION}`;
 const RUNTIME = 'orthocon-runtime';
 
 const ASSETS = [
-  './', './index.html', './manifest.webmanifest', './data/official.json', './data/sponsors-2026.jpg',
-  './assets/css/app.css?v1.0.13',
-  './assets/js/app.js?v1.0.13', './assets/js/config.js?v1.0.13', './assets/js/icons.js?v1.0.13', './assets/js/store.js?v1.0.13',
-  './assets/js/utils.js?v1.0.13', './assets/js/components.js?v1.0.13', './assets/js/pwa.js?v1.0.13',
-  './assets/js/views/home.js?v1.0.13', './assets/js/views/programme.js?v1.0.13', './assets/js/views/people.js?v1.0.13',
-  './assets/js/views/research.js?v1.0.13', './assets/js/views/expo.js?v1.0.13', './assets/js/views/more.js?v1.0.13',
+  './', './index.html', './manifest.webmanifest', './data/official.json', './data/sponsors-2026.jpg', './data/orthocon-floor-plan.jpg',
+  './assets/css/app.css?v1.0.14',
+  './assets/js/app.js?v1.0.14', './assets/js/config.js?v1.0.14', './assets/js/icons.js?v1.0.14', './assets/js/store.js?v1.0.14',
+  './assets/js/utils.js?v1.0.14', './assets/js/components.js?v1.0.14', './assets/js/pwa.js?v1.0.14',
+  './assets/js/views/home.js?v1.0.14', './assets/js/views/programme.js?v1.0.14', './assets/js/views/people.js?v1.0.14',
+  './assets/js/views/research.js?v1.0.14', './assets/js/views/expo.js?v1.0.14', './assets/js/views/more.js?v1.0.14',
   './assets/install/safari-menu.jpg', './assets/install/safari-share.jpg', './assets/install/safari-home-screen.jpg',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/icons/favicon.png', './assets/icons/apple-touch-icon.png',
   './assets/fonts/dm-sans-latin-400-normal.woff2', './assets/fonts/dm-sans-latin-500-normal.woff2',

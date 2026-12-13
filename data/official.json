@@ -23,7 +23,13 @@
       ],
       "email": "chairscientific@orthocon2026.com"
     },
-    "floorPlans": [],
+    "floorPlans": [
+      {
+        "id": "orthocon-serena-islamabad",
+        "name": "ORTHOCON 2026 · Serena Islamabad",
+        "image": "data/orthocon-floor-plan.jpg"
+      }
+    ],
     "abstractStatus": "Abstract submissions are closed.",
     "links": [
       {

@@ -425,13 +425,3 @@ body.is-install { background: #263c40; }
 .logo-cell { gap: 8px; align-content: center; }
 .sponsor-logo-crop { display: block; position: relative; width: min(100%, var(--crop-width)); overflow: hidden; border-radius: 6px; }
 .sponsor-logo-crop img { position: absolute; max-width: none; max-height: none; height: auto; }
-
-.venue-schematic { margin-inline: 0; }
-.venue-schematic figcaption { margin-bottom: 14px; }
-.venue-level { padding: 14px; margin-top: 12px; border: 1px solid #c6dfd5; border-radius: 12px; background: #eef8f3; }
-.venue-level h4 { margin: 0 0 10px; }
-.venue-rooms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 8px; }
-.venue-rooms > div { display: grid; gap: 4px; padding: 10px; background: white; border: 1px solid var(--line); border-radius: 8px; }
-.venue-rooms span { color: var(--muted); font-size: .875rem; }
-.venue-unconfirmed { background: var(--pale); border: 1px dashed #9caebc; }
-.venue-unconfirmed p { margin-bottom: 0; }
