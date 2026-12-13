@@ -77,9 +77,24 @@ function load_content(): array {
     if (is_file(CONTENT_FILE)) {
         $content = json_decode((string) file_get_contents(CONTENT_FILE), true);
         if (is_array($content['event'] ?? null) && empty($content['isDemo'])) {
-            if (empty($content['event']['floorPlans'])) {
+            $fees = $content['event']['registration']['fees'] ?? [];
+            $previousFees = [
+                'POA member' => 'PKR 20,000',
+                'Non-POA member' => 'PKR 25,000',
+                'PGs / RMO' => 'PKR 10,000',
+                'Foreign delegates' => 'USD 300',
+                'Allied health' => 'PKR 10,000',
+                'Exhibitor' => 'PKR 15,000',
+            ];
+            $refreshFees = !$fees || (is_array($fees) && array_column($fees, 'amount', 'category') == $previousFees);
+            if (empty($content['event']['floorPlans']) || $refreshFees) {
                 $official = json_decode((string) file_get_contents(OFFICIAL_FILE), true);
-                $content['event']['floorPlans'] = $official['event']['floorPlans'] ?? [];
+                if (empty($content['event']['floorPlans'])) {
+                    $content['event']['floorPlans'] = $official['event']['floorPlans'] ?? [];
+                }
+                if ($refreshFees) {
+                    $content['event']['registration']['fees'] = $official['event']['registration']['fees'] ?? [];
+                }
             }
             return update_bundled_programme($content);
         }

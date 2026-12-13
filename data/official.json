@@ -112,28 +112,28 @@
     "registration": {
       "fees": [
         {
-          "category": "POA member",
-          "amount": "PKR 20,000"
+          "category": "POA Member",
+          "amount": "Rs. 40,000"
         },
         {
-          "category": "Non-POA member",
-          "amount": "PKR 25,000"
+          "category": "Non-POA Member",
+          "amount": "Rs. 50,000"
         },
         {
-          "category": "PGs / RMO",
-          "amount": "PKR 10,000"
+          "category": "PGs/RMO",
+          "amount": "Rs. 20,000"
         },
         {
-          "category": "Foreign delegates",
-          "amount": "USD 300"
+          "category": "Foreign Delegates",
+          "amount": "USD $600"
         },
         {
-          "category": "Allied health",
-          "amount": "PKR 10,000"
+          "category": "Allied Health",
+          "amount": "Rs. 20,000"
         },
         {
-          "category": "Exhibitor",
-          "amount": "PKR 15,000"
+          "category": "Exhibitor (Without Bags & Gala Dinner Passes)",
+          "amount": "Rs. 30,000"
         }
       ],
       "package": "Registration includes scientific sessions, a badge, certificate, lunch and dinner, and tea or coffee breaks. Conference bags are excluded for accompanying persons and exhibitors. Exhibitor registration excludes gala dinner passes.",

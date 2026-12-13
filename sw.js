@@ -2,7 +2,7 @@
    ▸ Bump VERSION and the matching asset URL versions when shipping app changes.
      Installed apps then show "A new version is available → Update".
    ▸ Content edits made in /admin do NOT need a version bump. */
-const VERSION = 'v1.0.14';
+const VERSION = 'v1.0.15';
 const SHELL = `orthocon-shell-${VERSION}`;
 const RUNTIME = 'orthocon-runtime';
 
