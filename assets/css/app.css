@@ -425,3 +425,10 @@ body.is-install { background: #263c40; }
 .logo-cell { gap: 8px; align-content: center; }
 .sponsor-logo-crop { display: block; position: relative; width: min(100%, var(--crop-width)); overflow: hidden; border-radius: 6px; }
 .sponsor-logo-crop img { position: absolute; max-width: none; max-height: none; height: auto; }
+
+.plan-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 10px; }
+.plan-controls button { min-width: 44px; min-height: 44px; font-size: 20px; }
+.plan-controls button:disabled { opacity: .45; cursor: default; }
+.plan-scale { min-width: 4.5em; text-align: center; font-variant-numeric: tabular-nums; }
+.plan-viewport { height: min(62vh, 600px); overflow: auto; background: var(--pale); border: 1px solid var(--line); border-radius: 10px; }
+.plan-viewport img { width: auto; max-width: none; margin-inline: auto; border-radius: 0; }

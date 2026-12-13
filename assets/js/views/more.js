@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.14';
-import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.14';
-import { store, clearSaved, markNoticesSeen, refresh, sessionMatches, speaker } from '../store.js?v1.0.14';
-import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox, starBtn } from '../components.js?v1.0.14';
-import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.14';
+import { icon } from '../icons.js?v1.0.16';
+import { esc, fmt, empty, sectionTitle, $, debounce, confirmSheet, toast } from '../utils.js?v1.0.16';
+import { store, clearSaved, markNoticesSeen, refresh, sessionMatches, speaker } from '../store.js?v1.0.16';
+import { sessionCard, personRow, abstractRow, exhibitorRow, linkRow, searchBox, starBtn } from '../components.js?v1.0.16';
+import { isInstalled, canPrompt, promptInstall } from '../pwa.js?v1.0.16';
 
 /* ───────── My Agenda ───────── */
 const agendaUi = { day: 'All', query: '' };
@@ -120,9 +120,52 @@ export function venue() {
       </div>
       ${sectionTitle('Floor plans')}
       ${plans.length
-        ? plans.map((p) => `<figure class="card plan"><figcaption>${esc(p.name)}</figcaption><a href="${esc(p.image)}" target="_blank" rel="noopener"><img src="${esc(p.image)}" alt="${esc(p.name)} floor plan" loading="lazy"></a><a class="btn outline mt" href="${esc(p.image)}" target="_blank" rel="noopener">Open full-size floor plan</a></figure>`).join('')
+        ? plans.map((p) => `<figure class="card plan">
+          <figcaption>${esc(p.name)}</figcaption>
+          <div class="plan-controls" role="group" aria-label="Floor plan zoom">
+            <button class="btn outline small" type="button" data-plan-zoom="-1" aria-label="Zoom out" disabled>−</button>
+            <output class="plan-scale" aria-live="polite">100%</output>
+            <button class="btn outline small" type="button" data-plan-zoom="1" aria-label="Zoom in" disabled>+</button>
+          </div>
+          <div class="plan-viewport" tabindex="0" role="region" aria-label="${esc(p.name)} floor plan. Scroll to explore when zoomed in.">
+            <img src="${esc(p.image)}" alt="${esc(p.name)} floor plan" loading="lazy">
+          </div>
+        </figure>`).join('')
         : empty('Floor plan unavailable', 'Reload the venue page to try again.', 'pin')}
     </div>`,
+    mount(root) {
+      root.querySelectorAll('.plan').forEach((plan) => {
+        const viewport = plan.querySelector('.plan-viewport');
+        const image = plan.querySelector('img');
+        const level = plan.querySelector('.plan-scale');
+        const minus = plan.querySelector('[data-plan-zoom="-1"]');
+        const plus = plan.querySelector('[data-plan-zoom="1"]');
+        const scales = [1, 1.5, 2, 3, 4, 5];
+        let index = 0;
+
+        function resize() {
+          if (!image.naturalWidth) return;
+          const { clientWidth, clientHeight } = viewport;
+          const before = image.getBoundingClientRect();
+          const frame = viewport.getBoundingClientRect();
+          const x = (frame.left + clientWidth / 2 - before.left) / before.width;
+          const y = (frame.top + clientHeight / 2 - before.top) / before.height;
+          const fit = Math.min(clientWidth / image.naturalWidth, clientHeight / image.naturalHeight);
+          const scale = scales[index];
+          image.style.width = `${image.naturalWidth * fit * scale}px`;
+          viewport.scrollLeft = Math.round(image.offsetWidth * x - clientWidth / 2);
+          viewport.scrollTop = Math.round(image.offsetHeight * y - clientHeight / 2);
+          level.textContent = `${Math.round(scale * 100)}%`;
+          minus.disabled = index === 0;
+          plus.disabled = index === scales.length - 1;
+        }
+
+        minus.onclick = () => { index -= 1; resize(); };
+        plus.onclick = () => { index += 1; resize(); };
+        image.addEventListener('load', resize, { once: true });
+        resize();
+      });
+    },
   };
 }
 

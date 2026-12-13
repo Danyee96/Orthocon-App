@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.14';
-import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.14';
-import { store } from '../store.js?v1.0.14';
-import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.14';
+import { icon } from '../icons.js?v1.0.16';
+import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.16';
+import { store } from '../store.js?v1.0.16';
+import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.16';
 
 const ui = { cat: 'All', q: '' };
 
