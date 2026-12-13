@@ -96,10 +96,51 @@ function load_content(): array {
                     $content['event']['registration']['fees'] = $official['event']['registration']['fees'] ?? [];
                 }
             }
-            return update_bundled_programme($content);
+            return update_international_roster(update_bundled_programme($content));
         }
     }
     return json_decode((string) file_get_contents(OFFICIAL_FILE), true) ?? ['event' => []];
+}
+
+function update_international_roster(array $content): array {
+    if (($content['internationalRosterVersion'] ?? 0) >= 1) {
+        return $content;
+    }
+
+    $official = json_decode((string) file_get_contents(OFFICIAL_FILE), true);
+    $speakers = array_column($content['speakers'] ?? [], null, 'id');
+    $aliases = ['faisal-butt-2' => 'faisal-butt', 'margret-fok' => 'margaret-fok'];
+    foreach ($aliases as $old => $id) {
+        if (isset($speakers[$old])) {
+            $speakers[$id] = array_replace($speakers[$id] ?? [], $speakers[$old], ['id' => $id]);
+            unset($speakers[$old]);
+        }
+    }
+    foreach ($official['speakers'] as $person) {
+        if ($person['category'] === 'International') {
+            $id = $person['id'];
+            $identity = array_intersect_key($person, array_flip(['name', 'country', 'category', 'photo']));
+            $speakers[$id] = array_replace($person, $speakers[$id] ?? [], $identity);
+        }
+    }
+    $canonical = static fn ($id) => $aliases[$id] ?? $id;
+    $remap = static fn (array $ids): array => array_values(array_unique(array_map($canonical, $ids)));
+    foreach ($content['sessions'] ?? [] as $index => $session) {
+        $session['speakers'] = $remap($session['speakers'] ?? []);
+        foreach ($session['faculty'] ?? [] as $i => $entry) {
+            $session['faculty'][$i]['speaker'] = $canonical($entry['speaker']);
+        }
+        foreach ($session['presentations'] ?? [] as $i => $item) {
+            $session['presentations'][$i]['speakers'] = $remap($item['speakers'] ?? []);
+            if (isset($item['moderator'])) {
+                $session['presentations'][$i]['moderator'] = $canonical($item['moderator']);
+            }
+        }
+        $content['sessions'][$index] = $session;
+    }
+    $content['speakers'] = array_values($speakers);
+    $content['internationalRosterVersion'] = 1;
+    return $content;
 }
 
 function update_bundled_programme(array $content): array {

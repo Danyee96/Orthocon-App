@@ -3033,7 +3033,7 @@
         "haseeb-hassan",
         "shoaib-javed",
         "haroon-rashid",
-        "margret-fok",
+        "margaret-fok",
         "alamzaib",
         "rafeeq"
       ],
@@ -3097,7 +3097,7 @@
           "title": "Scaphoid non-union: how do I do it",
           "page": 34,
           "speakers": [
-            "margret-fok"
+            "margaret-fok"
           ]
         },
         {
@@ -3106,7 +3106,7 @@
           "title": "Ligament injuries in distal radius fractures",
           "page": 34,
           "speakers": [
-            "margret-fok"
+            "margaret-fok"
           ]
         },
         {
@@ -5838,14 +5838,14 @@
       "id": "bedri-karaismailoglu",
       "name": "Prof. Bedri Karaismailoglu",
       "role": "Foot and ankle surgery",
-      "country": "Türkiye",
+      "country": "Turkey",
       "category": "International",
       "photo": "",
       "bio": "An orthopaedics and traumatology associate professor at Istanbul University–Cerrahpaşa, he leads the APOA Young Surgeons Forum and the Cerrahpaşa Research, Simulation and Design Laboratory. He is vice chair of the European Foot and Ankle Society Youth Committee."
     },
     {
       "id": "bimal-kumar",
-      "name": "Prof. Bimal Kumar",
+      "name": "Prof. Bimal Kumar Pandey",
       "role": "Spine surgery",
       "country": "Nepal",
       "category": "International",
@@ -5865,7 +5865,7 @@
       "id": "mahmoud-felafel",
       "name": "Prof. Mahmoud Abdou Mahmoud Felafel",
       "role": "Limb lengthening, deformity correction and paediatric orthopaedics",
-      "country": "Nigeria",
+      "country": "Egypt",
       "category": "International",
       "photo": "",
       "bio": "An orthopaedic consultant whose specialties include limb lengthening, correction of deformities and children’s orthopaedics."
@@ -6354,10 +6354,11 @@
     },
     {
       "id": "tahir-khan",
-      "name": "Tahir Khan",
-      "category": "Programme",
+      "name": "Prof. M. Tahir Khan",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "United Kingdom"
     },
     {
       "id": "farhan-ullah",
@@ -6487,10 +6488,11 @@
     },
     {
       "id": "amir-qureshi",
-      "name": "Amir Qureshi",
-      "category": "Programme",
+      "name": "Prof. Amir Ali Qureshi",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "United Kingdom"
     },
     {
       "id": "faisal-qamar",
@@ -6571,10 +6573,11 @@
     },
     {
       "id": "bintang-soetjahjo",
-      "name": "Bintang Soetjahjo",
-      "category": "Programme",
+      "name": "Prof. Dr. Bintang Soetjahjo",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Indonesia"
     },
     {
       "id": "awal-hakeem",
@@ -6648,17 +6651,19 @@
     },
     {
       "id": "ismail-hadisoebroto",
-      "name": "Ismail Hadisoebroto",
-      "category": "Programme",
+      "name": "Prof. Ismail Hadisoebroto",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Indonesia"
     },
     {
       "id": "aa-dolgov",
-      "name": "AA Dolgov",
-      "category": "Programme",
+      "name": "Prof. Alexey Dolgov",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Kazakhstan"
     },
     {
       "id": "muhammad-mudassir-jamal",
@@ -6907,10 +6912,11 @@
     },
     {
       "id": "sarwar-ibne-salam",
-      "name": "Sarwar Ibne Salam",
-      "category": "Programme",
+      "name": "Prof. Sarwar Ibne Salam",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Bangladesh"
     },
     {
       "id": "abdul-latif-shahid",
@@ -6970,10 +6976,11 @@
     },
     {
       "id": "md-shah-alam",
-      "name": "Md Shah Alam",
-      "category": "Programme",
+      "name": "Prof. M Shah Aalam",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Bangladesh"
     },
     {
       "id": "asad-qureshi",
@@ -7299,10 +7306,11 @@
     },
     {
       "id": "margaret-fok",
-      "name": "Margaret Fok",
-      "category": "Programme",
+      "name": "Prof. Margaret Fok",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Hong Kong"
     },
     {
       "id": "imran-ali-shah",
@@ -7356,13 +7364,6 @@
     {
       "id": "haroon-rashid",
       "name": "Haroon Rashid",
-      "category": "Programme",
-      "photo": "",
-      "bio": ""
-    },
-    {
-      "id": "margret-fok",
-      "name": "Margret fok",
       "category": "Programme",
       "photo": "",
       "bio": ""
@@ -7537,10 +7538,11 @@
     },
     {
       "id": "yaser-hassan",
-      "name": "Yaser Hassan",
-      "category": "Programme",
+      "name": "Prof. Yaser Hassan",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Singapore"
     },
     {
       "id": "haroon-ahmed-khan",
@@ -7558,38 +7560,43 @@
     },
     {
       "id": "syed-mohsin-ali",
-      "name": "Syed Mohsin Ali",
-      "category": "Programme",
+      "name": "Prof. Syed Mohsin Ali",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": ""
     },
     {
       "id": "mohd-yazid-bin-bajuri",
-      "name": "Mohd Yazid Bin Bajuri",
-      "category": "Programme",
+      "name": "Prof. Dr. Inv Mohd Yazid Bajuri",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Malaysia"
     },
     {
       "id": "khalid-sarwar-khan",
-      "name": "Khalid Sarwar Khan",
-      "category": "Programme",
+      "name": "Prof. Khalid Sarwar Khan",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": ""
     },
     {
       "id": "sheraz-anjum",
-      "name": "Sheraz Anjum",
-      "category": "Programme",
+      "name": "Prof. Sheraz Anjum",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": ""
     },
     {
       "id": "sohail-yousaf",
-      "name": "Sohail Yousaf",
-      "category": "Programme",
+      "name": "Prof. Sohail Yousaf",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": ""
     },
     {
       "id": "rizwan-haider",
@@ -7614,10 +7621,11 @@
     },
     {
       "id": "faisal-butt",
-      "name": "Faisal Butt",
-      "category": "Programme",
+      "name": "Prof. Faisal Butt",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "United Kingdom"
     },
     {
       "id": "daniel-seng",
@@ -7768,10 +7776,11 @@
     },
     {
       "id": "oreshkov-a-d-md",
-      "name": "Oreshkov A.D. MD",
-      "category": "Programme",
+      "name": "Prof. Anatoly Oreshkov",
+      "category": "International",
       "photo": "",
-      "bio": ""
+      "bio": "",
+      "country": "Russia"
     },
     {
       "id": "syed-akmal-sultan",
@@ -8150,5 +8159,6 @@
     }
   ],
   "announcements": [],
-  "faqs": []
+  "faqs": [],
+  "internationalRosterVersion": 1
 }

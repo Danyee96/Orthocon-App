@@ -1,15 +1,15 @@
 // ORTHOCON 2026 · App entry: layout, router and global interactions.
-import { icon, iconFilled } from './icons.js?v1.0.16';
-import { $, esc, toast } from './utils.js?v1.0.16';
-import { store, loadData, onChange, toggleSaved, toggleBookmark, isSaved, unreadCount, refresh } from './store.js?v1.0.16';
-import { CONFIG } from './config.js?v1.0.16';
-import { registerSW, onInstallChange } from './pwa.js?v1.0.16';
-import { home } from './views/home.js?v1.0.16';
-import { programme, session } from './views/programme.js?v1.0.16';
-import { speakers, speakerDetail, committee } from './views/people.js?v1.0.16';
-import { abstracts, abstractDetail } from './views/research.js?v1.0.16';
-import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js?v1.0.16';
-import { agenda, explore, venue, search, notifications, info, faq, install, profile, social } from './views/more.js?v1.0.16';
+import { icon, iconFilled } from './icons.js?v1.0.17';
+import { $, esc, toast } from './utils.js?v1.0.17';
+import { store, loadData, onChange, toggleSaved, toggleBookmark, isSaved, unreadCount, refresh } from './store.js?v1.0.17';
+import { CONFIG } from './config.js?v1.0.17';
+import { registerSW, onInstallChange } from './pwa.js?v1.0.17';
+import { home } from './views/home.js?v1.0.17';
+import { programme, session } from './views/programme.js?v1.0.17';
+import { speakers, speakerDetail, committee } from './views/people.js?v1.0.17';
+import { abstracts, abstractDetail } from './views/research.js?v1.0.17';
+import { exhibitors, exhibitorDetail, sponsors } from './views/expo.js?v1.0.17';
+import { agenda, explore, venue, search, notifications, info, faq, install, profile, social } from './views/more.js?v1.0.17';
 
 /* ───────── Routes ─────────
    path → { view, title, tab (bottom-nav highlight), top (top-level screen) } */

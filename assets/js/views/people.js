@@ -1,20 +1,25 @@
-import { icon } from '../icons.js?v1.0.16';
-import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.16';
-import { store } from '../store.js?v1.0.16';
-import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.16';
+import { icon } from '../icons.js?v1.0.17';
+import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.17';
+import { store } from '../store.js?v1.0.17';
+import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.17';
 
 const ui = { cat: 'All', q: '' };
 
 function results() {
   const q = ui.q.toLowerCase().trim();
   const scheduled = new Set(store.data.sessions.flatMap((session) => session.speakers || []));
-  const list = store.data.speakers.filter((s) => (ui.cat === 'All' || (ui.cat === 'National' ? s.category === 'National' || (s.country === 'Pakistan' && scheduled.has(s.id)) : s.category === ui.cat)) && (!q || `${s.name} ${s.role} ${s.country}`.toLowerCase().includes(q)));
+  const list = store.data.speakers.filter((s) => {
+    const national = s.category === 'National' || (s.category === 'Programme' && s.country === 'Pakistan' && scheduled.has(s.id));
+    const matchesCategory = ui.cat === 'National' ? national
+      : ui.cat === 'All' ? national || s.category === 'International' : s.category === ui.cat;
+    return matchesCategory && (!q || `${s.name} ${s.role || ''} ${s.country || ''}`.toLowerCase().includes(q));
+  });
   return list.length ? `<div class="tile-grid wide">${list.map(personTile).join('')}</div>` : empty('No speakers found', 'Try a different name or filter.', 'users');
 }
 
 export function speakers() {
-  const cats = ['All', 'National', 'International', 'Programme', 'Committee'];
-  const label = (c) => (c === 'Committee' ? 'Organizing committee' : c === 'All' ? 'All' : c === 'Programme' ? 'Programme participants' : `${c} faculty`);
+  const cats = ['All', 'National', 'International', 'Committee'];
+  const label = (c) => (c === 'Committee' ? 'Organizing committee' : c === 'All' ? 'All' : `${c} faculty`);
   return {
     html: `<div class="page">
       <h1 class="page-title">National / International Speakers</h1>
