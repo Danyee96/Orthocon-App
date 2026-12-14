@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.18';
-import { esc, empty, $, debounce } from '../utils.js?v1.0.18';
-import { store } from '../store.js?v1.0.18';
-import { exhibitorRow, searchBox } from '../components.js?v1.0.18';
+import { icon } from '../icons.js?v1.0.19';
+import { esc, empty, $, debounce } from '../utils.js?v1.0.19';
+import { store } from '../store.js?v1.0.19';
+import { exhibitorRow, searchBox } from '../components.js?v1.0.19';
 
 const ui = { q: '' };
 
@@ -9,7 +9,9 @@ function results() {
   const q = ui.q.toLowerCase().trim();
   const list = store.data.exhibitors.filter((x) => !q || `${x.name} ${x.category} ${x.booth}`.toLowerCase().includes(q));
   if (!store.data.exhibitors.length) return empty('Exhibitor list unavailable', 'The conference site has not published an exhibitor list.', 'store');
-  return list.length ? `<div class="card-grid">${list.map(exhibitorRow).join('')}</div>` : empty('No exhibitors found', 'Try another search.', 'store');
+  return list.length ? `<div class="logo-grid">${list.map((x) => x.sponsorId
+    ? `<a class="logo-cell" href="#/exhibitor/${esc(x.id)}">${sponsorLogo(x)}<b>${esc(x.name)}</b>${x.booth ? `<small>${esc(x.booth)}</small>` : ''}</a>`
+    : exhibitorRow(x)).join('')}</div>` : empty('No exhibitors found', 'Try another search.', 'store');
 }
 
 export function exhibitors() {
@@ -31,7 +33,7 @@ export function exhibitorDetail({ id }) {
     title: 'Exhibitor',
     html: `<div class="page narrow">
       <section class="detail-hero">
-        ${x.logo ? `<div class="logo-box"><img src="${esc(x.logo)}" alt="${esc(x.name)} logo"></div>` : ''}
+        ${x.sponsorId || x.logo ? `<div class="exhibitor-logo">${sponsorLogo(x, 80)}</div>` : ''}
         <span class="tag on-dark">Exhibition</span>
         <h1>${esc(x.name)}</h1>
         ${x.booth ? `<p>${icon('pin')} ${esc(x.booth)}</p>` : ''}
@@ -49,66 +51,72 @@ export function exhibitorDetail({ id }) {
 const TIERS = ['Diamond', 'Platinum', 'Gold', 'Silver', 'Bronze', 'Supporting'];
 
 // Crop bounds in the original 1787 × 2560 sponsor poster.
+const SPONSOR_POSTER = 'data/sponsors-2026.jpg?20261214';
 const POSTER_LOGOS = new Map([
-  ['horizon-pharmaceuticals-pvt-ltd', [498, 454, 1292, 590]],
-  ['neutro-pharma', [549, 730, 778, 856]],
-  ['cell-laboratories-pvt-ltd', [935, 732, 1241, 851]],
-  ['med-life-pharmaceuticals', [311, 1004, 575, 1144]],
-  ['hilton-pharma', [671, 998, 820, 1145]],
-  ['genix', [918, 1020, 1171, 1121]],
-  ['solace-pharma', [1246, 1004, 1446, 1141]],
-  ['cotton-craft', [314, 1311, 535, 1413]],
-  ['getz-pharma', [563, 1324, 758, 1398]],
-  ['pharmevo', [786, 1309, 998, 1414]],
-  ['hiranis-pharmaceuticals-pvt-limited', [1033, 1315, 1218, 1410]],
-  ['nabiqasim-pharma', [1266, 1325, 1464, 1399]],
-  ['agp', [333, 1499, 507, 1584]],
-  ['shaigan', [603, 1477, 711, 1611]],
-  ['chiesi', [796, 1515, 998, 1575]],
-  ['atco', [1044, 1482, 1183, 1608]],
-  ['rech-international', [1278, 1500, 1455, 1589]],
-  ['ccl', [100, 1820, 279, 1889]],
-  ['searle-pakistan-limited', [340, 1826, 504, 1881]],
-  ['herbion-pharma', [573, 1821, 744, 1890]],
-  ['genetics-pharmaceuticals', [839, 1789, 945, 1917]],
-  ['pfp', [1098, 1834, 1161, 1869]],
-  ['matrix', [1294, 1796, 1436, 1911]],
-  ['scotmann', [1507, 1818, 1695, 1893]],
-  ['helix-pharma', [224, 1993, 386, 2060]],
-  ['tabros', [473, 1974, 585, 2085]],
-  ['macter', [699, 1974, 840, 2086]],
-  ['allied', [956, 2008, 1048, 2045]],
-  ['bionix', [1188, 2009, 1287, 2045]],
-  ['martin-dow', [1386, 1977, 1558, 2080]],
-  ['ferozsons-laboratories-limited', [77, 2179, 269, 2229]],
-  ['sami-pharmaceuticals', [378, 2149, 472, 2255]],
-  ['gentek-pharma', [553, 2163, 779, 2242]],
-  ['pharmedic', [789, 2174, 980, 2229]],
-  ['bosch', [1045, 2144, 1193, 2260]],
-  ['jenner-pharmaceuticals', [1290, 2146, 1440, 2259]],
-  ['rifa-life-sciences', [1515, 2168, 1689, 2236]],
-  ['dyson-research-laboratories', [333, 2334, 541, 2413]],
-  ['maq', [572, 2340, 747, 2412]],
-  ['aster-pharmacy', [804, 2341, 990, 2413]],
-  ['mcolson-research-laboratories', [1037, 2342, 1230, 2412]],
-  ['hi-zone-pharma-pvt-ltd', [1296, 2317, 1442, 2435]],
+  ['horizon-pharmaceuticals-pvt-ltd', [500, 471, 1290, 608]],
+  ['neutro-pharma', [549, 744, 778, 872]],
+  ['cell-laboratories-pvt-ltd', [935, 747, 1241, 865]],
+  ['med-life-pharmaceuticals', [311, 1019, 575, 1158]],
+  ['hilton-pharma', [671, 1012, 820, 1161]],
+  ['genix', [918, 1035, 1171, 1134]],
+  ['solace-pharma', [1216, 1033, 1475, 1140]],
+  ['cotton-craft', [314, 1326, 535, 1429]],
+  ['getz-pharma', [563, 1339, 758, 1413]],
+  ['pharmevo', [786, 1323, 998, 1427]],
+  ['hiranis-pharmaceuticals-pvt-limited', [1033, 1330, 1226, 1424]],
+  ['nabiqasim-pharma', [1266, 1339, 1464, 1413]],
+  ['agp', [333, 1514, 507, 1598]],
+  ['shaigan', [603, 1492, 711, 1624]],
+  ['chiesi', [796, 1530, 998, 1591]],
+  ['atco', [1044, 1497, 1183, 1622]],
+  ['rech-international', [1278, 1515, 1455, 1603]],
+  ['ccl', [100, 1833, 279, 1903]],
+  ['searle-pakistan-limited', [340, 1840, 504, 1898]],
+  ['herbion-pharma', [573, 1835, 744, 1904]],
+  ['genetics-pharmaceuticals', [792, 1846, 994, 1891]],
+  ['pfp', [1052, 1813, 1206, 1924]],
+  ['matrix', [1294, 1810, 1436, 1926]],
+  ['scotmann', [1507, 1832, 1695, 1907]],
+  ['helix-pharma', [280, 2010, 449, 2075]],
+  ['tabros', [532, 1986, 645, 2101]],
+  ['macter', [758, 1987, 889, 2100]],
+  ['allied', [967, 1998, 1177, 2083]],
+  ['bionix', [1201, 2006, 1408, 2077]],
+  ['martin-dow', [1445, 1991, 1618, 2094]],
+  ['ferozsons-laboratories-limited', [135, 2192, 327, 2244]],
+  ['sami-pharmaceuticals', [437, 2163, 531, 2271]],
+  ['gentek-pharma', [614, 2178, 821, 2257]],
+  ['pharmedic', [848, 2190, 1040, 2244]],
+  ['bosch', [1107, 2159, 1253, 2276]],
+  ['jenner-pharmaceuticals', [1350, 2160, 1499, 2274]],
+  ['dyson-research-laboratories', [270, 2348, 460, 2427]],
+  ['maq', [510, 2355, 685, 2426]],
+  ['aster-pharmacy', [741, 2355, 927, 2428]],
+  ['mcolson-research-laboratories', [972, 2355, 1166, 2428]],
+  ['hi-zone-pharma-pvt-ltd', [1233, 2331, 1379, 2449]],
+  ['metier', [1447, 2334, 1637, 2402]],
+  ['brookes', [1447, 2403, 1637, 2454]],
 ]);
 
+function sponsorLogo(sponsor, maxHeight = 64) {
+  if (sponsor.logo) return `<img src="${esc(sponsor.logo)}" alt="" loading="lazy">`;
+  const bounds = POSTER_LOGOS.get(sponsor.sponsorId || sponsor.id);
+  if (!bounds) return '';
+  const [left, top, right, bottom] = bounds;
+  const width = right - left;
+  const height = bottom - top;
+  const style = [
+    `--crop-width:${width / height * maxHeight}px`,
+    `aspect-ratio:${width} / ${height}`,
+    `background-size:${1787 / width * 100}% ${2560 / height * 100}%`,
+    `background-position:${left / (1787 - width) * 100}% ${top / (2560 - height) * 100}%`,
+  ].join(';');
+  return `<span class="sponsor-logo-crop" style="${style};background-image:url('${SPONSOR_POSTER}')" aria-hidden="true"></span>`;
+}
+
 function sponsorCard(sponsor) {
-  const { id, name, website, logo } = sponsor;
-  const bounds = POSTER_LOGOS.get(id);
-  let graphic = '';
-  if (logo) {
-    graphic = `<img src="${esc(logo)}" alt="" loading="lazy">`;
-  } else if (bounds) {
-    const [left, top, right, bottom] = bounds;
-    const width = right - left;
-    const height = bottom - top;
-    const crop = `--crop-width:${width / height * 64}px;aspect-ratio:${width} / ${height}`;
-    const position = `width:${1787 / width * 100}%;left:${-left / width * 100}%;top:${-top / height * 100}%`;
-    graphic = `<span class="sponsor-logo-crop" style="${crop}"><img src="data/sponsors-2026.jpg" alt="" style="${position}" loading="lazy"></span>`;
-  }
-  const content = `${graphic}<b>${esc(name)}</b>`;
+  const { name, website } = sponsor;
+  const content = `${sponsorLogo(sponsor)}<b>${esc(name)}</b>`;
   return website
     ? `<a class="logo-cell" href="${esc(website)}" target="_blank" rel="noopener">${content}</a>`
     : `<div class="logo-cell">${content}</div>`;
@@ -116,7 +124,7 @@ function sponsorCard(sponsor) {
 
 export function sponsors() {
   const list = store.data.sponsors;
-  const poster = store.data.event.sponsorPoster;
+  const poster = store.data.event.sponsorPoster || SPONSOR_POSTER;
   const tiers = [...TIERS, ...new Set(list.map((s) => s.tier).filter((t) => !TIERS.includes(t)))];
   const body = list.length
     ? tiers.map((t) => {

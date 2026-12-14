@@ -582,7 +582,7 @@
         "description": "The hospital is a postgraduate training centre serving Peshawar, the surrounding region and patients from Afghanistan. Its Department of Orthopaedic and Spine Surgery, founded in 1996, lists 110 inpatient beds and dedicated services for trauma, spine, arthroplasty, oncology, paediatric orthopaedics and sports injuries. It also provides undergraduate and postgraduate training, post-FCPS fellowships and courses."
       }
     ],
-    "sponsorPoster": "data/sponsors-2026.jpg"
+    "sponsorPoster": "data/sponsors-2026.jpg?20261214"
   },
   "sessions": [
     {
@@ -8054,14 +8054,14 @@
     },
     {
       "id": "allied",
-      "name": "Allied",
+      "name": "Allied Surgicals",
       "tier": "Bronze",
       "logo": "",
       "website": ""
     },
     {
       "id": "bionix",
-      "name": "Bionix",
+      "name": "Bioniks",
       "tier": "Bronze",
       "logo": "",
       "website": ""
@@ -8116,13 +8116,6 @@
       "website": ""
     },
     {
-      "id": "rifa-life-sciences",
-      "name": "Rifa Life Sciences",
-      "tier": "Bronze",
-      "logo": "",
-      "website": ""
-    },
-    {
       "id": "dyson-research-laboratories",
       "name": "Dyson Research Laboratories",
       "tier": "Bronze",
@@ -8156,9 +8149,24 @@
       "tier": "Bronze",
       "logo": "",
       "website": ""
+    },
+    {
+      "id": "metier",
+      "name": "Métier",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
+    },
+    {
+      "id": "brookes",
+      "name": "Brookes",
+      "tier": "Bronze",
+      "logo": "",
+      "website": ""
     }
   ],
   "announcements": [],
   "faqs": [],
-  "internationalRosterVersion": 1
+  "internationalRosterVersion": 1,
+  "sponsorRosterVersion": 1
 }

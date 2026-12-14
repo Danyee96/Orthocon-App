@@ -1,7 +1,7 @@
 // Data + on-device state.
 // Flow: show cached copy instantly → fetch the live content API in background →
 // re-render if anything changed. Falls back to bundled official content.
-import { CONFIG } from './config.js?v1.0.18';
+import { CONFIG } from './config.js?v1.0.19';
 
 const K = (k) => CONFIG.STORAGE_PREFIX + k;
 const read = (k, d) => { try { const v = localStorage.getItem(K(k)); return v ? JSON.parse(v) : d; } catch { return d; } };
@@ -22,6 +22,19 @@ function emit() { store.listeners.forEach((fn) => fn()); }
 function normalise(d) {
   d.speakers ||= []; d.sessions ||= []; d.abstracts ||= []; d.exhibitors ||= [];
   d.sponsors ||= []; d.announcements ||= []; d.faqs ||= []; d.event ||= {};
+  const exhibitorsByName = new Map(d.exhibitors.map((entry) => [entry.name.trim().toLowerCase(), entry]));
+  const exhibitorsById = new Map(d.exhibitors.map((entry) => [String(entry.id), entry]));
+  for (const sponsor of d.sponsors) {
+    const name = sponsor.name.trim().toLowerCase();
+    const exhibitor = exhibitorsByName.get(name) || exhibitorsById.get(String(sponsor.id));
+    if (exhibitor) {
+      exhibitor.sponsorId = sponsor.id;
+      exhibitor.logo ||= sponsor.logo;
+      exhibitor.website ||= sponsor.website;
+    } else {
+      d.exhibitors.push({ ...sponsor, sponsorId: sponsor.id, category: sponsor.tier });
+    }
+  }
   d.sessions.sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
   d._speakerMap = Object.fromEntries(d.speakers.map((s) => [String(s.id), s]));
   return d;

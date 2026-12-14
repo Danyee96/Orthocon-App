@@ -96,10 +96,27 @@ function load_content(): array {
                     $content['event']['registration']['fees'] = $official['event']['registration']['fees'] ?? [];
                 }
             }
-            return update_international_roster(update_bundled_programme($content));
+            return update_sponsor_roster(update_international_roster(update_bundled_programme($content)));
         }
     }
     return json_decode((string) file_get_contents(OFFICIAL_FILE), true) ?? ['event' => []];
+}
+
+function update_sponsor_roster(array $content): array {
+    if (($content['sponsorRosterVersion'] ?? 0) >= 1) {
+        return $content;
+    }
+    $official = json_decode((string) file_get_contents(OFFICIAL_FILE), true);
+    $sponsors = array_column($content['sponsors'] ?? [], null, 'id');
+    unset($sponsors['rifa-life-sciences']);
+    foreach ($official['sponsors'] as $sponsor) {
+        $id = $sponsor['id'];
+        $sponsors[$id] = array_replace($sponsor, $sponsors[$id] ?? [], ['name' => $sponsor['name']]);
+    }
+    $content['sponsors'] = array_values($sponsors);
+    $content['event']['sponsorPoster'] = $official['event']['sponsorPoster'];
+    $content['sponsorRosterVersion'] = 1;
+    return $content;
 }
 
 function update_international_roster(array $content): array {

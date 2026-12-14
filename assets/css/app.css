@@ -423,8 +423,9 @@ body.is-install { background: #263c40; }
 .tab span { text-align: center; line-height: 1.15; }
 
 .logo-cell { gap: 8px; align-content: center; }
-.sponsor-logo-crop { display: block; position: relative; width: min(100%, var(--crop-width)); overflow: hidden; border-radius: 6px; }
-.sponsor-logo-crop img { position: absolute; max-width: none; max-height: none; height: auto; }
+.sponsor-logo-crop { display: block; width: min(100%, var(--crop-width)); border-radius: 6px; background-repeat: no-repeat; }
+.exhibitor-logo { margin-bottom: 12px; }
+.exhibitor-logo img { max-height: 80px; object-fit: contain; }
 
 .plan-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 10px; }
 .plan-controls button { min-width: 44px; min-height: 44px; font-size: 20px; }
