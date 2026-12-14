@@ -1,8 +1,8 @@
-import { icon } from '../icons.js?v1.0.17';
-import { esc, fmt, sectionTitle } from '../utils.js?v1.0.17';
-import { store } from '../store.js?v1.0.17';
-import { isInstalled } from '../pwa.js?v1.0.17';
-import { sessionCard, personTile } from '../components.js?v1.0.17';
+import { icon } from '../icons.js?v1.0.18';
+import { esc, fmt, sectionTitle } from '../utils.js?v1.0.18';
+import { store } from '../store.js?v1.0.18';
+import { isInstalled } from '../pwa.js?v1.0.18';
+import { sessionCard, personTile } from '../components.js?v1.0.18';
 
 function countdown(start) {
   const [y, m, d] = start.split('-').map(Number);
@@ -65,7 +65,7 @@ export function home() {
         </div>
         <div>
           ${sectionTitle('International faculty', 'View all', '#/speakers')}
-          <div class="tile-grid">${intl.map(personTile).join('')}</div>
+          <div class="tile-grid">${intl.map((person) => personTile(person)).join('')}</div>
           <div class="highlight-card">
             <span class="topic">${icon('sparkle')} 2026 highlights</span>
             <h3>Conference highlights</h3>

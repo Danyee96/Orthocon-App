@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.17';
-import { esc, empty, $, debounce } from '../utils.js?v1.0.17';
-import { store } from '../store.js?v1.0.17';
-import { exhibitorRow, searchBox } from '../components.js?v1.0.17';
+import { icon } from '../icons.js?v1.0.18';
+import { esc, empty, $, debounce } from '../utils.js?v1.0.18';
+import { store } from '../store.js?v1.0.18';
+import { exhibitorRow, searchBox } from '../components.js?v1.0.18';
 
 const ui = { q: '' };
 

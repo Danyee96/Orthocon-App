@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.17';
-import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.17';
-import { store } from '../store.js?v1.0.17';
-import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.17';
+import { icon } from '../icons.js?v1.0.18';
+import { esc, empty, sectionTitle, avatar, $, debounce } from '../utils.js?v1.0.18';
+import { store } from '../store.js?v1.0.18';
+import { sessionCard, personRow, personTile, searchBox } from '../components.js?v1.0.18';
 
 const ui = { cat: 'All', q: '' };
 
@@ -9,16 +9,18 @@ function results() {
   const q = ui.q.toLowerCase().trim();
   const scheduled = new Set(store.data.sessions.flatMap((session) => session.speakers || []));
   const list = store.data.speakers.filter((s) => {
-    const national = s.category === 'National' || (s.category === 'Programme' && s.country === 'Pakistan' && scheduled.has(s.id));
+    const national = scheduled.has(s.id) && s.category !== 'International' && s.category !== 'Committee';
     const matchesCategory = ui.cat === 'National' ? national
       : ui.cat === 'All' ? national || s.category === 'International' : s.category === ui.cat;
     return matchesCategory && (!q || `${s.name} ${s.role || ''} ${s.country || ''}`.toLowerCase().includes(q));
   });
-  return list.length ? `<div class="tile-grid wide">${list.map(personTile).join('')}</div>` : empty('No speakers found', 'Try a different name or filter.', 'users');
+  return list.length ? `<div class="tile-grid wide">${list.map((person) => personTile(person, ui.cat === 'All'
+    ? person.category === 'International' ? 'International Speaker' : 'National Speaker'
+    : '')).join('')}</div>` : empty('No speakers found', 'Try a different name or filter.', 'users');
 }
 
 export function speakers() {
-  const cats = ['All', 'National', 'International', 'Committee'];
+  const cats = ['All', 'Committee', 'International', 'National'];
   const label = (c) => (c === 'Committee' ? 'Organizing committee' : c === 'All' ? 'All' : `${c} faculty`);
   return {
     html: `<div class="page">
