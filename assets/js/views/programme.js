@@ -1,7 +1,7 @@
-import { icon } from '../icons.js?v1.0.19';
-import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.19';
-import { store, isSaved, speaker, sessionMatches } from '../store.js?v1.0.19';
-import { sessionCard, personRow, searchBox } from '../components.js?v1.0.19';
+import { icon } from '../icons.js?v1.0.20';
+import { esc, fmt, eventDays, empty, sectionTitle, $, debounce } from '../utils.js?v1.0.20';
+import { store, isSaved, speaker, sessionMatches } from '../store.js?v1.0.20';
+import { sessionCard, personRow, searchBox } from '../components.js?v1.0.20';
 
 // Filter state survives navigation (back to programme keeps your filters).
 const ui = { day: null, track: 'All', hall: 'All', q: '' };
@@ -27,12 +27,11 @@ export function programme() {
   }
   const tracks = ['All', ...new Set(d.sessions.filter((s) => s.track !== 'Social').map((s) => s.track).filter(Boolean))];
   const halls = ['All', ...new Set(d.sessions.filter((s) => s.track !== 'Social').map((s) => s.hall).filter(Boolean))];
-  const pdf = d.event.programmePdf;
   return {
     html: `<div class="page">
       <div class="page-head">
         <div><h1 class="page-title">Scientific Program</h1><p class="lead">All times are in Pakistan Standard Time. Star a session to add it to My Agenda.</p></div>
-        ${pdf ? `<a class="btn outline" href="${esc(pdf)}" target="_blank" rel="noopener">${icon('download')} Full programme (PDF)</a>` : ''}
+        <a class="btn outline" href="data/orthocon-scientific-program.pdf" download="ORTHOCON 2026 Scientific Program.pdf">${icon('download')} Download Programme (PDF)</a>
       </div>
       <div class="chips" role="tablist">${days.map((x) => `<button class="chip day ${x === ui.day ? 'active' : ''}" data-day="${x}" role="tab" aria-selected="${x === ui.day}"><small>${fmt.dayName(x)}</small><b>${fmt.dayNum(x)}</b></button>`).join('')}</div>
       <div class="filters">

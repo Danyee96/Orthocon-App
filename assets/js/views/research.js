@@ -1,7 +1,7 @@
-import { icon, iconFilled } from '../icons.js?v1.0.19';
-import { esc, empty, $, debounce } from '../utils.js?v1.0.19';
-import { store, isBookmarked } from '../store.js?v1.0.19';
-import { abstractRow, searchBox } from '../components.js?v1.0.19';
+import { icon, iconFilled } from '../icons.js?v1.0.20';
+import { esc, empty, $, debounce } from '../utils.js?v1.0.20';
+import { store, isBookmarked } from '../store.js?v1.0.20';
+import { abstractRow, searchBox } from '../components.js?v1.0.20';
 
 const ui = { q: '', kind: 'All' };
 
